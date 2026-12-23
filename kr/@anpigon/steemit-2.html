@@ -61,10 +61,10 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:image" content="https://i.imgur.com/YbaYbgQ.png">
 <meta property="og:image" content="https://i.imgur.com/KHenBJI.png">
-<meta property="og:image" content="https://steemitimages.com/300x0/https://i.imgur.com/1pn8TFu.png">
-<meta property="og:image" content="https://steemitimages.com/300x0/https://i.imgur.com/f5Z45OW.png">
+<meta property="og:image" content="https://i.imgur.com/1pn8TFu.png">
+<meta property="og:image" content="https://i.imgur.com/f5Z45OW.png">
 <meta property="og:image" content="https://i.imgur.com/lbs2WEY.png">
-<meta property="og:image" content="https://steemitimages.com/300x0/https://i.imgur.com/lJ49TL7.png">
+<meta property="og:image" content="https://i.imgur.com/lJ49TL7.png">
 <meta property="article:published_time" content="2018-07-31T19:40:00.000Z">
 <meta property="article:modified_time" content="2021-08-14T10:47:06.076Z">
 <meta property="article:author" content="안피곤">
@@ -406,11 +406,11 @@
 <figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">steem.api.getDiscussionsByCreated(query, <span class="function">(<span class="params">err, result</span>) =&gt;</span> ｛</span><br><span class="line">  <span class="built_in">console</span>.log(err, result)</span><br><span class="line">  <span class="keyword">if</span> (!err) <span class="built_in">this</span>.discussions = result</span><br><span class="line">｝)</span><br></pre></td></tr></table></figure>
 <p><code>steem.api.getDiscussionsByCreated</code> 함수로 가져온 <code>result</code> 데이터를 <code>this.discussions</code>에 넣어주고 있습니다.</p>
 <p>아래와 같이 출력됩니다. 하지만 못생기게 출력되었어요.ㅠㅠ</p>
-<p><img alt="img" data-src="https://steemitimages.com/300x0/https://i.imgur.com/1pn8TFu.png"></p>
+<p><img alt="img" data-src="https://i.imgur.com/1pn8TFu.png"></p>
 <p>그래서 제목과 내용을 출력하는 부분에 style를 추가하고 아래와 같이 수정하였습니다.</p>
 <figure class="highlight html"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br></pre></td><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">template</span>&gt;</span></span><br><span class="line">  ...</span><br><span class="line">	<span class="tag">&lt;<span class="name">v-list</span> <span class="attr">three-line</span>&gt;</span></span><br><span class="line">    <span class="tag">&lt;<span class="name">v-list-tile</span>&gt;</span></span><br><span class="line">      <span class="tag">&lt;<span class="name">v-list-tile-content</span>&gt;</span></span><br><span class="line">        <span class="tag">&lt;<span class="name">v-list-tile-title</span>&gt;</span>｛｛ d.title ｝｝<span class="tag">&lt;/<span class="name">v-list-tile-title</span>&gt;</span></span><br><span class="line">        <span class="tag">&lt;<span class="name">v-list-tile-sub-title</span> <span class="attr">class</span>=<span class="string">&#x27;text-ellipsis&#x27;</span>&gt;</span>｛｛ d.body ｝｝<span class="tag">&lt;/<span class="name">v-list-tile-sub-title</span>&gt;</span></span><br><span class="line">      <span class="tag">&lt;/<span class="name">v-list-tile-content</span>&gt;</span></span><br><span class="line">    <span class="tag">&lt;/<span class="name">v-list-tile</span>&gt;</span></span><br><span class="line">  <span class="tag">&lt;/<span class="name">v-list</span>&gt;</span></span><br><span class="line">...</span><br><span class="line"><span class="tag">&lt;/<span class="name">template</span>&gt;</span></span><br><span class="line"></span><br><span class="line"><span class="tag">&lt;<span class="name">style</span>&gt;</span><span class="css"></span></span><br><span class="line"><span class="css"><span class="selector-class">.text-ellipsis</span> ｛</span></span><br><span class="line"><span class="css">  <span class="attribute">overflow</span>: hidden;</span></span><br><span class="line"><span class="css">  <span class="attribute">text-overflow</span>: ellipsis;</span></span><br><span class="line"><span class="css">  -webkit-line-clamp: <span class="number">3</span>;</span></span><br><span class="line"><span class="css">  <span class="attribute">display</span>: -moz-box;</span></span><br><span class="line"><span class="css">  <span class="attribute">display</span>: -webkit-box;</span></span><br><span class="line"><span class="css">  <span class="attribute">display</span>: box;</span></span><br><span class="line"><span class="css">  <span class="comment">/*! autoprefixer: off */</span></span></span><br><span class="line"><span class="css">  -moz-box-orient: vertical;</span></span><br><span class="line"><span class="css">  -webkit-box-orient: vertical;</span></span><br><span class="line"><span class="css">  <span class="comment">/*! autoprefixer: on */</span></span></span><br><span class="line"><span class="css">｝</span></span><br><span class="line"><span class="css"></span><span class="tag">&lt;/<span class="name">style</span>&gt;</span></span><br></pre></td></tr></table></figure>
 <p>수정하고 나면 아래와 같이 나타납니다. 짠~<br>
-<img alt="img" data-src="https://steemitimages.com/300x0/https://i.imgur.com/f5Z45OW.png"></p>
+<img alt="img" data-src="https://i.imgur.com/f5Z45OW.png"></p>
 <br>
 <h4 id="이미지-출력하기"><a class="markdownIt-Anchor" href="#이미지-출력하기"></a> 이미지 출력하기</h4>
 <p>이미지가 포함되어 있는 글인 경우에 이미지를 출력해보도록 하겠습니다.</p>
@@ -444,7 +444,7 @@
 <p>아래 화면은 지금까지 작업한 결과물입니다.</p>
 <p><img alt="img" data-src="https://i.imgur.com/lbs2WEY.png"></p>
 <p>모바일에서는 아래와 같이 보입니다.</p>
-<p><img alt="img" data-src="https://steemitimages.com/300x0/https://i.imgur.com/lJ49TL7.png"></p>
+<p><img alt="img" data-src="https://i.imgur.com/lJ49TL7.png"></p>
 <br>
 <p>전체 소스 내용은 <a target="_blank" rel="noopener" href="https://github.com/anpigon/steemit-app">github</a>에서 볼 수 있습니다.</p>
 <blockquote>

@@ -59,9 +59,9 @@
 <meta property="og:site_name" content="안피곤님의 블로그">
 <meta property="og:description" content="리액트 네이티브로 날씨앱 만들기 두번째 강좌리액트 네이티브를 사용하여 날씨앱을 만드는 두번째 강좌입니다. 이번에는 GPS위치정보로 날씨API를 조회합니다.이전글 [React Native #1] 리액트 네이티브 시작하기 [React Native #2] 리액트 네이티브 날씨앱 만들기 #1">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://steemitimages.com/0x0/https://files.steempeak.com/file/steempeak/anpigon/yEuqXKgU-weather-28719_640.png">
-<meta property="og:image" content="https://ipfs.busy.org/ipfs/QmSiXQKWap2EMNGZaNfiTrCGEHin6Awe7tAQSnwtmmnBJa">
-<meta property="og:image" content="https://ipfs.busy.org/ipfs/QmQ6dNHqZqJ6EMtnf9yPYvvVCCehem5dZtK8vHvcfc3LcG">
+<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/yEuqXKgU-weather-28719_640.png">
+<meta property="og:image" content="https://anpigon.github.io/images/restored/ae2a4e5451870402.png">
+<meta property="og:image" content="https://anpigon.github.io/images/restored/32d1d796b317d015.png">
 <meta property="og:image" content="https://ipfs.busy.org/ipfs/Qmddae7vJex4k4mQSkLyo8c7eCswUE29WwyXsknhL7pf5W">
 <meta property="og:image" content="https://ipfs.busy.org/ipfs/QmdkG2BfpaSFVupkzAhBJJ3U3V4mXf6LrgpiDDk49po9wJ">
 <meta property="og:image" content="https://ipfs.busy.org/ipfs/QmfFS9TjWCLm1cvSY73QUm7dtyKPdKvSoxqAQVddVZjX36">
@@ -71,7 +71,7 @@
 <meta property="article:author" content="안피곤">
 <meta property="article:tag" content="React Native">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://steemitimages.com/0x0/https://files.steempeak.com/file/steempeak/anpigon/yEuqXKgU-weather-28719_640.png">
+<meta name="twitter:image" content="https://files.steempeak.com/file/steempeak/anpigon/yEuqXKgU-weather-28719_640.png">
 
 <link rel="canonical" href="https://anpigon.github.io/kr/@anpigon/react-native-3-2-1542874472110">
 
@@ -350,7 +350,7 @@
               </script>
             </div>
 
-        <p><img alt data-src="https://steemitimages.com/0x0/https://files.steempeak.com/file/steempeak/anpigon/yEuqXKgU-weather-28719_640.png"></p><h1 id="리액트-네이티브로-날씨앱-만들기-두번째-강좌"><a class="markdownIt-Anchor" href="#리액트-네이티브로-날씨앱-만들기-두번째-강좌"></a> 리액트 네이티브로 날씨앱 만들기 두번째 강좌</h1><p>리액트 네이티브를 사용하여 날씨앱을 만드는 두번째 강좌입니다. 이번에는 GPS위치정보로 날씨API를 조회합니다.</p><br><hr><p><strong>이전글</strong></p><ul>
+        <p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/yEuqXKgU-weather-28719_640.png"></p><h1 id="리액트-네이티브로-날씨앱-만들기-두번째-강좌"><a class="markdownIt-Anchor" href="#리액트-네이티브로-날씨앱-만들기-두번째-강좌"></a> 리액트 네이티브로 날씨앱 만들기 두번째 강좌</h1><p>리액트 네이티브를 사용하여 날씨앱을 만드는 두번째 강좌입니다. 이번에는 GPS위치정보로 날씨API를 조회합니다.</p><br><hr><p><strong>이전글</strong></p><ul>
 <li><a target="_blank" rel="noopener" href="https://steemit.com/kr/@anpigon/react-native-1--1542639852750">[React Native #1] 리액트 네이티브 시작하기</a></li>
 <li><a target="_blank" rel="noopener" href="https://steemit.com/kr/@anpigon/react-native-2--1542732103861">[React Native #2] 리액트 네이티브 날씨앱 만들기 #1</a></li>
 </ul><a id="more"></a>
@@ -365,10 +365,10 @@
 <h1 id="날씨-조회-api-서비스-가입하기"><a class="markdownIt-Anchor" href="#날씨-조회-api-서비스-가입하기"></a> 날씨 조회 API 서비스 가입하기</h1>
 <p>날씨 정보를 조회하기 위해서 <strong>openweathermap API 서비스</strong>를 이용한다. 사이트에 가입하고 API키를 발급 받는다.</p>
 <p><a target="_blank" rel="noopener" href="https://openweathermap.org/api">https://openweathermap.org</a></p>
-<p><img alt data-src="https://ipfs.busy.org/ipfs/QmSiXQKWap2EMNGZaNfiTrCGEHin6Awe7tAQSnwtmmnBJa"></p>
+<p><img alt data-src="/images/restored/ae2a4e5451870402.png"></p>
 <p>API 페이지에서 <strong>Current weather data</strong> 항목의 <strong>subscribe</strong> 버튼을 클릭한다.</p>
 <br>
-<p><img alt data-src="https://ipfs.busy.org/ipfs/QmQ6dNHqZqJ6EMtnf9yPYvvVCCehem5dZtK8vHvcfc3LcG"></p>
+<p><img alt data-src="/images/restored/32d1d796b317d015.png"></p>
 <p><strong>Free</strong> 항목의 <strong>Get API key and Start</strong> 버튼을 클릭한다.</p>
 <br>
 <p><img alt data-src="https://ipfs.busy.org/ipfs/Qmddae7vJex4k4mQSkLyo8c7eCswUE29WwyXsknhL7pf5W"></p>
