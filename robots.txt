@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anpigon.github.io/obsidian-book-search-plugin/sitemap.xml
+Sitemap: https://anpigon.github.io/sitemap.xml
