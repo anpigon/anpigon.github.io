@@ -229,13 +229,30 @@ NexT.utils = {
   },
 
   registerSidebarTOC: function() {
-    const navItems = document.querySelectorAll('.post-toc li');
-    const sections = [...navItems].map(element => {
+    // Skip TOC entries without a matching heading, keeping navItems and sections aligned.
+    const entriesWithTarget = [...document.querySelectorAll('.post-toc li')].map(element => {
       var link = element.querySelector('a.nav-link');
+      var href = link && link.getAttribute('href');
+      if (!href) return null;
+      var id = href.replace('#', '');
+      var target = document.getElementById(id);
+      if (!target) {
+        // Non-ASCII anchors are percent-encoded in href, but not in the heading id.
+        try {
+          target = document.getElementById(decodeURIComponent(id));
+        } catch (e) {
+          return null;
+        }
+      }
+      return target && { element, link, target };
+    }).filter(Boolean);
+    if (!entriesWithTarget.length) return;
+
+    const navItems = entriesWithTarget.map(entry => entry.element);
+    const sections = entriesWithTarget.map(({ link, target }) => {
       // TOC item animation navigate.
       link.addEventListener('click', event => {
         event.preventDefault();
-        var target = document.getElementById(event.currentTarget.getAttribute('href').replace('#', ''));
         var offset = target.getBoundingClientRect().top + window.scrollY;
         window.anime({
           targets  : [document.documentElement, document.body],
@@ -244,7 +261,7 @@ NexT.utils = {
           scrollTop: offset + 10
         });
       });
-      return document.getElementById(link.getAttribute('href').replace('#', ''));
+      return target;
     });
 
     var tocElement = document.querySelector('.post-toc-wrap');
