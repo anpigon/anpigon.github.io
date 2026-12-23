@@ -1,12 +1,15 @@
 # anpigon.github.io
 
-> The public site of anpigon, who makes community plugins for Obsidian. It holds the introduction page of the Book Search plugin and a blog in Korean, last updated in 2021.
+> The public site of anpigon, who makes community plugins for Obsidian. It holds the introduction pages of two of them, Book Search and Steemit, and a blog in Korean, last updated in 2021.
 
 ## Obsidian plugins
 
 - [Book Search](https://anpigon.github.io/obsidian-book-search-plugin/): a free, open source community plugin that finds a book and creates a note with its details filled in. Not an official Obsidian product.
 - [Book Search in Korean](https://anpigon.github.io/obsidian-book-search-plugin/ko/): the same page in Korean
 - [Book Search summary](https://anpigon.github.io/obsidian-book-search-plugin/llms.txt): features, book sources, requirements and privacy in plain text
+- [Steemit](https://anpigon.github.io/obsidian-steemit-plugin/): a free, open source community plugin that publishes the current note to the Steemit blockchain blogging platform, signed on your computer. Desktop only. Not an official Obsidian or Steemit product.
+- [Steemit in Korean](https://anpigon.github.io/obsidian-steemit-plugin/ko/): the same page in Korean
+- [Steemit summary](https://anpigon.github.io/obsidian-steemit-plugin/llms.txt): features, requirements and how the posting key is kept, in plain text
 
 ## Optional
 
