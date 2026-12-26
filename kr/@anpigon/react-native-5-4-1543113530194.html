@@ -52,20 +52,13 @@
   };
 </script>
 
-  <meta name="description" content="리액트 네이티브로 날씨앱 만들기 네번째 강좌리액트 네이티브를 사용하여 날씨앱을 만드는 네번째 강좌입니다. 이번에는 styles를 이용하여 화면을 이쁘게 디자인합니다.이전글 [React Native #1] 리액트 네이티브 시작하기 [React Native #2] 리액트 네이티브 날씨앱 만들기 #1 [React Native #3] 리액트 네이티브 날씨앱 만들">
+  <meta name="description" content="리액트 네이티브로 날씨앱 만들기 네번째 강좌 리액트 네이티브를 사용하여 날씨앱을 만드는 네번째 강좌입니다. 이번에는 styles를 이용하여 화면을 이쁘게 디자인합니다. 이전글 [React Native #1] 리액트 네이티브 시작하기 [React Native #2]…">
 <meta property="og:type" content="article">
 <meta property="og:title" content="[React Native #5] 리액트 네이티브 날씨앱 만들기 #4">
 <meta property="og:url" content="https://anpigon.github.io/kr/@anpigon/react-native-5-4-1543113530194">
 <meta property="og:site_name" content="안피곤님의 블로그">
-<meta property="og:description" content="리액트 네이티브로 날씨앱 만들기 네번째 강좌리액트 네이티브를 사용하여 날씨앱을 만드는 네번째 강좌입니다. 이번에는 styles를 이용하여 화면을 이쁘게 디자인합니다.이전글 [React Native #1] 리액트 네이티브 시작하기 [React Native #2] 리액트 네이티브 날씨앱 만들기 #1 [React Native #3] 리액트 네이티브 날씨앱 만들">
+<meta property="og:description" content="리액트 네이티브로 날씨앱 만들기 네번째 강좌 리액트 네이티브를 사용하여 날씨앱을 만드는 네번째 강좌입니다. 이번에는 styles를 이용하여 화면을 이쁘게 디자인합니다. 이전글 [React Native #1] 리액트 네이티브 시작하기 [React Native #2]…">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/yEuqXKgU-weather-28719_640.png">
-<meta property="og:image" content="https://cdn.steemitimages.com/DQmaxALZZsyfvB1VKM2CPZceu3qDwP6a9YpBXFxxB7fihQu/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-25%EF%BC%852000.32.24.png">
-<meta property="og:image" content="https://cdn.steemitimages.com/DQmXrFtCdAm7xqgFFYy2eBLXE3BingvbLXvcRavui9EsdYW/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-25%EF%BC%852000.58.20.png">
-<meta property="og:image" content="https://cdn.steemitimages.com/DQmTJqs2pdF6237KbZNUtWekXCm9qi7rZsa5hFZYfbJdbok/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-25%EF%BC%852001.01.38.png">
-<meta property="og:image" content="https://cdn.steemitimages.com/DQmNidc4ZdzGw2zSRqFyWhGiDChhwKvVQe6htSfe81afRE9/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-25%EF%BC%852001.13.41.png">
-<meta property="og:image" content="https://cdn.steemitimages.com/DQmPGapF2hy1EkYdWU6VLMDL3oMLF9vr3PjswkvtmfYD8PW/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-25%EF%BC%852001.27.30.png">
-<meta property="og:image" content="https://cdn.steemitimages.com/DQmRBpSQnmBfeG6oDFZ2mMrxSswzvtgdykXBE8VLHs4a6HV/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-25%EF%BC%852001.30.54.png">
 <meta property="article:published_time" content="2018-11-24T17:38:51.000Z">
 <meta property="article:modified_time" content="2021-08-14T10:47:06.072Z">
 <meta property="article:author" content="안피곤">
@@ -73,6 +66,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://files.steempeak.com/file/steempeak/anpigon/yEuqXKgU-weather-28719_640.png">
 
+<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/yEuqXKgU-weather-28719_640.png">
 <link rel="canonical" href="https://anpigon.github.io/kr/@anpigon/react-native-5-4-1543113530194">
 
 
@@ -89,16 +83,7 @@
 
   <title>[React Native #5] 리액트 네이티브 날씨앱 만들기 #4 | 안피곤님의 블로그</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-20589042-10"></script>
-    <script pjax>
-      var host = window.location.hostname;
-      if (host !== "localhost" || !true) {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'UA-20589042-10');
-      }
-    </script>
+    <script async src="/js/analytics.js"></script>
 
 
 
@@ -137,6 +122,7 @@
 </noscript>
 
 <link rel="alternate" href="/atom.xml" title="안피곤님의 블로그" type="application/atom+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "[React Native #5] 리액트 네이티브 날씨앱 만들기 #4", "description": "리액트 네이티브로 날씨앱 만들기 네번째 강좌 리액트 네이티브를 사용하여 날씨앱을 만드는 네번째 강좌입니다. 이번에는 styles를 이용하여 화면을 이쁘게 디자인합니다. 이전글 [React Native #1] 리액트 네이티브 시작하기 [React Native #2]…", "datePublished": "2018-11-25T02:38:51+09:00", "dateModified": "2021-08-14T19:47:06+09:00", "inLanguage": "ko", "url": "https://anpigon.github.io/kr/@anpigon/react-native-5-4-1543113530194", "mainEntityOfPage": "https://anpigon.github.io/kr/@anpigon/react-native-5-4-1543113530194", "author": {"@type": "Person", "name": "안피곤", "url": "https://anpigon.github.io/about/"}, "isPartOf": {"@type": "Blog", "name": "안피곤님의 블로그", "url": "https://anpigon.github.io/"}, "image": "https://files.steempeak.com/file/steempeak/anpigon/yEuqXKgU-weather-28719_640.png", "keywords": ["React Native"]}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -154,7 +140,7 @@
         <span class="logo-line-after"><i></i></span>
       </a>
     </div>
-        <h1 class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</h1>
+        <p class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</p>
       
   </div>
 
@@ -261,9 +247,9 @@
       <meta itemprop="name" content="안피곤님의 블로그">
     </span>
       <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
+        <h1 class="post-title" itemprop="name headline">
           [React Native #5] 리액트 네이티브 날씨앱 만들기 #4
-        </h2>
+        </h1>
 
         <div class="post-meta">
             <span class="post-meta-item">
@@ -350,7 +336,7 @@
               </script>
             </div>
 
-        <p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/yEuqXKgU-weather-28719_640.png"></p><h1 id="리액트-네이티브로-날씨앱-만들기-네번째-강좌"><a class="markdownIt-Anchor" href="#리액트-네이티브로-날씨앱-만들기-네번째-강좌"></a> 리액트 네이티브로 날씨앱 만들기 네번째 강좌</h1><p>리액트 네이티브를 사용하여 날씨앱을 만드는 네번째 강좌입니다. 이번에는 <code>styles</code>를 이용하여 화면을 이쁘게 디자인합니다.</p><br><hr><p><strong>이전글</strong></p><ul>
+        <p><img alt="[React Native #5] 리액트 네이티브 날씨앱 만들기 #4 이미지 1" data-autoalt data-src="https://files.steempeak.com/file/steempeak/anpigon/yEuqXKgU-weather-28719_640.png"></p><h2 class="md-h1" id="리액트-네이티브로-날씨앱-만들기-네번째-강좌"><a class="markdownIt-Anchor" href="#리액트-네이티브로-날씨앱-만들기-네번째-강좌"></a> 리액트 네이티브로 날씨앱 만들기 네번째 강좌</h2><p>리액트 네이티브를 사용하여 날씨앱을 만드는 네번째 강좌입니다. 이번에는 <code>styles</code>를 이용하여 화면을 이쁘게 디자인합니다.</p><br><hr><p><strong>이전글</strong></p><ul>
 <li><a target="_blank" rel="noopener" href="https://steemit.com/kr/@anpigon/react-native-1--1542639852750">[React Native #1] 리액트 네이티브 시작하기</a></li>
 <li><a target="_blank" rel="noopener" href="https://steemit.com/kr/@anpigon/react-native-2--1542732103861">[React Native #2] 리액트 네이티브 날씨앱 만들기 #1</a></li>
 <li><a target="_blank" rel="noopener" href="https://steemit.com/kr/@anpigon/react-native-3-2-1542874472110">[React Native #3] 리액트 네이티브 날씨앱 만들기 #2</a></li>
@@ -364,12 +350,12 @@
 
 <hr>
 <br>
-<h1 id="날씨-아이콘-사용하기"><a class="markdownIt-Anchor" href="#날씨-아이콘-사용하기"></a> 날씨 아이콘 사용하기</h1>
+<h2 class="md-h1" id="날씨-아이콘-사용하기"><a class="markdownIt-Anchor" href="#날씨-아이콘-사용하기"></a> 날씨 아이콘 사용하기</h2>
 <p><code>expo</code> 모듈에서 제공하는 아이콘을 사용하여 날씨를 표현해보자. 아이콘 종류는 아래 사이트에서 확인 가능하다.</p>
 <blockquote>
 <p><a target="_blank" rel="noopener" href="https://expo.github.io/vector-icons/">https://expo.github.io/vector-icons/</a></p>
 </blockquote>
-<p><img alt data-src="https://cdn.steemitimages.com/DQmaxALZZsyfvB1VKM2CPZceu3qDwP6a9YpBXFxxB7fihQu/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-25%EF%BC%852000.32.24.png"></p>
+<p><img alt="[React Native #5] 리액트 네이티브 날씨앱 만들기 #4 이미지 2" data-autoalt data-src="https://cdn.steemitimages.com/DQmaxALZZsyfvB1VKM2CPZceu3qDwP6a9YpBXFxxB7fihQu/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-25%EF%BC%852000.32.24.png"></p>
 <blockquote>
 <p><strong>weather</strong>라고 검색하면, MaterialCommunityIcons 그룹에 날씨 아이콘이 있는 것을 확인 할 수 있다.</p>
 </blockquote>
@@ -380,14 +366,14 @@
 <p><code>@expo/vector-icons</code>를 <strong>import</strong>하고, <code>&lt;MaterialCommunityIcons&gt;</code> 아이콘 크기 150을 사용했다.</p>
 </blockquote>
 <p><br><br>여기까지 하고 앱을 확인해보자.</p>
-<p><img alt data-src="https://cdn.steemitimages.com/DQmXrFtCdAm7xqgFFYy2eBLXE3BingvbLXvcRavui9EsdYW/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-25%EF%BC%852000.58.20.png"></p>
+<p><img alt="[React Native #5] 리액트 네이티브 날씨앱 만들기 #4 이미지 3" data-autoalt data-src="https://cdn.steemitimages.com/DQmXrFtCdAm7xqgFFYy2eBLXE3BingvbLXvcRavui9EsdYW/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-25%EF%BC%852000.58.20.png"></p>
 <p><br><br></p>
-<h1 id="날씨에-해당하는-아이콘-표시하기"><a class="markdownIt-Anchor" href="#날씨에-해당하는-아이콘-표시하기"></a> 날씨에 해당하는 아이콘 표시하기</h1>
+<h2 class="md-h1" id="날씨에-해당하는-아이콘-표시하기"><a class="markdownIt-Anchor" href="#날씨에-해당하는-아이콘-표시하기"></a> 날씨에 해당하는 아이콘 표시하기</h2>
 <p>아래 <strong>openweathermap</strong> 사이트에서 날씨 그룹을 확인해 보자.</p>
 <blockquote>
 <p><a target="_blank" rel="noopener" href="https://openweathermap.org/weather-conditions">https://openweathermap.org/weather-conditions</a></p>
 </blockquote>
-<p><img alt data-src="https://cdn.steemitimages.com/DQmTJqs2pdF6237KbZNUtWekXCm9qi7rZsa5hFZYfbJdbok/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-25%EF%BC%852001.01.38.png"></p>
+<p><img alt="[React Native #5] 리액트 네이티브 날씨앱 만들기 #4 이미지 4" data-autoalt data-src="https://cdn.steemitimages.com/DQmTJqs2pdF6237KbZNUtWekXCm9qi7rZsa5hFZYfbJdbok/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-25%EF%BC%852001.01.38.png"></p>
 <blockquote>
 <p><strong>ID</strong>가 <em>2xx</em> 이면 <em>Thunderstorm</em> 이고, <em>3xx</em> 이면 <em>Drizzle</em> 이다.</p>
 </blockquote>
@@ -404,7 +390,7 @@
 <p><em>Clear</em> 와 <em>Clouds</em> 가 같은 그룹 8xx 라서 조건문을 넣었다.</p>
 </blockquote>
 <p><br><br></p>
-<h1 id="스타일-지정하기"><a class="markdownIt-Anchor" href="#스타일-지정하기"></a> 스타일 지정하기</h1>
+<h2 class="md-h1" id="스타일-지정하기"><a class="markdownIt-Anchor" href="#스타일-지정하기"></a> 스타일 지정하기</h2>
 <p>Weather.js 파일 하단에 아래와 같이 작성한다.</p>
 <figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">const</span> styles = StyleSheet.create(｛</span><br><span class="line">  <span class="attr">top</span>: ｛</span><br><span class="line">    <span class="attr">flex</span>: <span class="number">1</span>,</span><br><span class="line">    <span class="attr">alignItems</span>: <span class="string">&#x27;center&#x27;</span>,</span><br><span class="line">    <span class="attr">justifyContent</span>: <span class="string">&#x27;flex-end&#x27;</span></span><br><span class="line">  ｝,</span><br><span class="line">  <span class="attr">bottom</span>: ｛</span><br><span class="line">    <span class="attr">flex</span>: <span class="number">1</span>,</span><br><span class="line">    <span class="attr">alignItems</span>: <span class="string">&#x27;center&#x27;</span>,</span><br><span class="line">    <span class="attr">justifyContent</span>: <span class="string">&#x27;flex-start&#x27;</span></span><br><span class="line">  ｝,</span><br><span class="line">  <span class="attr">main</span>: ｛</span><br><span class="line">    <span class="attr">fontSize</span>: <span class="number">50</span>,</span><br><span class="line">    <span class="attr">marginBottom</span>:<span class="number">10</span>,</span><br><span class="line">    <span class="attr">fontWeight</span>: <span class="string">&#x27;600&#x27;</span></span><br><span class="line">  ｝,</span><br><span class="line">  <span class="attr">temp</span>: ｛</span><br><span class="line">    <span class="attr">fontSize</span>: <span class="number">30</span></span><br><span class="line">  ｝</span><br><span class="line">｝);</span><br></pre></td></tr></table></figure>
 <blockquote>
@@ -415,9 +401,9 @@
 <figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">const</span> Weather = <span class="function">(<span class="params">｛ data ｝</span>) =&gt;</span> ｛</span><br><span class="line">  <span class="keyword">const</span> id = data.weather[<span class="number">0</span>].id;</span><br><span class="line">  <span class="keyword">const</span> weather = id === <span class="number">800</span> ? WeatherGroup[<span class="number">0</span>] : WeatherGroup[<span class="built_in">parseInt</span>(id / <span class="number">100</span>)];</span><br><span class="line">  <span class="keyword">return</span> (</span><br><span class="line">    <span class="xml"><span class="tag">&lt;<span class="name">View</span>&gt;</span></span></span><br><span class="line"><span class="xml">      <span class="tag">&lt;<span class="name">View</span> <span class="attr">style</span>=<span class="string">｛styles.top｝</span>&gt;</span></span></span><br><span class="line"><span class="xml">        <span class="tag">&lt;<span class="name">MaterialCommunityIcons</span> <span class="attr">size</span>=<span class="string">｛150｝</span> <span class="attr">name</span>=<span class="string">｛weather.icon｝/</span>&gt;</span></span></span><br><span class="line"><span class="xml">      <span class="tag">&lt;/<span class="name">View</span>&gt;</span></span></span><br><span class="line"><span class="xml">      <span class="tag">&lt;<span class="name">View</span> <span class="attr">style</span>=<span class="string">｛styles.bottom｝</span>&gt;</span></span></span><br><span class="line"><span class="xml">        <span class="tag">&lt;<span class="name">Text</span> <span class="attr">style</span>=<span class="string">｛styles.main｝</span>&gt;</span>｛data.weather[0].main｝<span class="tag">&lt;/<span class="name">Text</span>&gt;</span></span></span><br><span class="line"><span class="xml">        <span class="tag">&lt;<span class="name">Text</span> <span class="attr">style</span>=<span class="string">｛styles.temp｝</span>&gt;</span>｛Math.ceil(data.main.temp - 273.15)｝℃<span class="tag">&lt;/<span class="name">Text</span>&gt;</span></span></span><br><span class="line"><span class="xml">      <span class="tag">&lt;/<span class="name">View</span>&gt;</span></span></span><br><span class="line"><span class="xml">    <span class="tag">&lt;/<span class="name">View</span>&gt;</span></span></span><br><span class="line">  );</span><br><span class="line">｝</span><br></pre></td></tr></table></figure>
 <br>
 <p>여기까지 하고 앱을 확인해보자.</p>
-<p><img alt data-src="https://cdn.steemitimages.com/DQmNidc4ZdzGw2zSRqFyWhGiDChhwKvVQe6htSfe81afRE9/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-25%EF%BC%852001.13.41.png"></p>
+<p><img alt="[React Native #5] 리액트 네이티브 날씨앱 만들기 #4 이미지 5" data-autoalt data-src="https://cdn.steemitimages.com/DQmNidc4ZdzGw2zSRqFyWhGiDChhwKvVQe6htSfe81afRE9/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-25%EF%BC%852001.13.41.png"></p>
 <p><br><br></p>
-<h1 id="배경색-바꾸기"><a class="markdownIt-Anchor" href="#배경색-바꾸기"></a> 배경색 바꾸기</h1>
+<h2 class="md-h1" id="배경색-바꾸기"><a class="markdownIt-Anchor" href="#배경색-바꾸기"></a> 배경색 바꾸기</h2>
 <p>날씨앱 배경으로 그라데이션을 사용해보자. 좀 더 예쁘게 보일수 있다.</p>
 <figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> ｛ StyleSheet, Text, View, Dimensions ｝ <span class="keyword">from</span> <span class="string">&#x27;react-native&#x27;</span>;</span><br><span class="line"><span class="keyword">import</span> ｛ LinearGradient ｝ <span class="keyword">from</span> <span class="string">&#x27;expo&#x27;</span>;</span><br><span class="line"><span class="keyword">const</span> ｛ width, height ｝ = Dimensions.get(<span class="string">&#x27;window&#x27;</span>);</span><br><span class="line"></span><br><span class="line"><span class="keyword">const</span> styles = StyleSheet.create(｛</span><br><span class="line">  <span class="attr">container</span>: ｛</span><br><span class="line">    <span class="attr">flex</span>: <span class="number">1</span>,</span><br><span class="line">    width,</span><br><span class="line">    height</span><br><span class="line">  ｝,</span><br><span class="line"></span><br><span class="line">  <span class="comment">// ... 이하 생략 ...</span></span><br><span class="line">｝</span><br></pre></td></tr></table></figure>
 <blockquote>
@@ -431,10 +417,10 @@
 <blockquote>
 <p><a target="_blank" rel="noopener" href="https://uigradients.com/#GradeGrey">https://uigradients.com/#GradeGrey</a></p>
 </blockquote>
-<p><img alt data-src="https://cdn.steemitimages.com/DQmPGapF2hy1EkYdWU6VLMDL3oMLF9vr3PjswkvtmfYD8PW/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-25%EF%BC%852001.27.30.png"></p>
+<p><img alt="[React Native #5] 리액트 네이티브 날씨앱 만들기 #4 이미지 6" data-autoalt data-src="https://cdn.steemitimages.com/DQmPGapF2hy1EkYdWU6VLMDL3oMLF9vr3PjswkvtmfYD8PW/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-25%EF%BC%852001.27.30.png"></p>
 <br>
 <p>여기까지 하고 앱을 확인해보자.</p>
-<p><img alt data-src="https://cdn.steemitimages.com/DQmRBpSQnmBfeG6oDFZ2mMrxSswzvtgdykXBE8VLHs4a6HV/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-25%EF%BC%852001.30.54.png"></p>
+<p><img alt="[React Native #5] 리액트 네이티브 날씨앱 만들기 #4 이미지 7" data-autoalt data-src="https://cdn.steemitimages.com/DQmRBpSQnmBfeG6oDFZ2mMrxSswzvtgdykXBE8VLHs4a6HV/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-25%EF%BC%852001.30.54.png"></p>
 <p>날씨 앱을 완성하였습니다.</p>
 <br>
 <hr>

@@ -52,15 +52,13 @@
   };
 </script>
 
-  <meta name="description" content="이번에는 GraphQL과 React를 사용하여 웹앱을 개발합니다. apollo-graphql에서 제공하는 react-apollo를 사용하면 웹앱을 정말 쉽게 개발 할 수 있습니다. [GraphQL #1] GraphQL로 API 서버 만들기에서 이어지는 내용입니다.우리는 크롬 브라우저에서 개발할 것입니다. 개발하기 전에 아래 크롬 브라우저 확장 프로그램을 설">
+  <meta name="description" content="이번에는 GraphQL과 React를 사용하여 웹앱을 개발합니다. apollo-graphql에서 제공하는 react-apollo를 사용하면 웹앱을 정말 쉽게 개발 할 수 있습니다. [GraphQL #1] GraphQL로 API 서버 만들기에서 이어지는 내용입니다…">
 <meta property="og:type" content="article">
 <meta property="og:title" content="[GraphQL #2] GraphQL로 React앱 만들기">
 <meta property="og:url" content="https://anpigon.github.io/kr/@anpigon/graphql-2-graphql-react--1542031402074">
 <meta property="og:site_name" content="안피곤님의 블로그">
-<meta property="og:description" content="이번에는 GraphQL과 React를 사용하여 웹앱을 개발합니다. apollo-graphql에서 제공하는 react-apollo를 사용하면 웹앱을 정말 쉽게 개발 할 수 있습니다. [GraphQL #1] GraphQL로 API 서버 만들기에서 이어지는 내용입니다.우리는 크롬 브라우저에서 개발할 것입니다. 개발하기 전에 아래 크롬 브라우저 확장 프로그램을 설">
+<meta property="og:description" content="이번에는 GraphQL과 React를 사용하여 웹앱을 개발합니다. apollo-graphql에서 제공하는 react-apollo를 사용하면 웹앱을 정말 쉽게 개발 할 수 있습니다. [GraphQL #1] GraphQL로 API 서버 만들기에서 이어지는 내용입니다…">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://cdn.steemitimages.com/DQmSFTf9d9KRDrd4qPm3zQFeK3NaXPLwj6DXNqppRuwMBxX/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-11%EF%BC%852015.25.36.png">
-<meta property="og:image" content="https://cdn.steemitimages.com/DQmRdnLNnS1UkWXthujVrSxtwByAiztx3c3acaku4LrGT1y/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-12%EF%BC%852022.46.05.png">
 <meta property="article:published_time" content="2018-11-12T05:03:21.000Z">
 <meta property="article:modified_time" content="2021-08-14T10:47:06.076Z">
 <meta property="article:author" content="안피곤">
@@ -69,6 +67,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://cdn.steemitimages.com/DQmSFTf9d9KRDrd4qPm3zQFeK3NaXPLwj6DXNqppRuwMBxX/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-11%EF%BC%852015.25.36.png">
 
+<meta property="og:image" content="https://cdn.steemitimages.com/DQmSFTf9d9KRDrd4qPm3zQFeK3NaXPLwj6DXNqppRuwMBxX/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-11%EF%BC%852015.25.36.png">
 <link rel="canonical" href="https://anpigon.github.io/kr/@anpigon/graphql-2-graphql-react--1542031402074">
 
 
@@ -85,16 +84,7 @@
 
   <title>[GraphQL #2] GraphQL로 React앱 만들기 | 안피곤님의 블로그</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-20589042-10"></script>
-    <script pjax>
-      var host = window.location.hostname;
-      if (host !== "localhost" || !true) {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'UA-20589042-10');
-      }
-    </script>
+    <script async src="/js/analytics.js"></script>
 
 
 
@@ -133,6 +123,7 @@
 </noscript>
 
 <link rel="alternate" href="/atom.xml" title="안피곤님의 블로그" type="application/atom+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "[GraphQL #2] GraphQL로 React앱 만들기", "description": "이번에는 GraphQL과 React를 사용하여 웹앱을 개발합니다. apollo-graphql에서 제공하는 react-apollo를 사용하면 웹앱을 정말 쉽게 개발 할 수 있습니다. [GraphQL #1] GraphQL로 API 서버 만들기에서 이어지는 내용입니다…", "datePublished": "2018-11-12T14:03:21+09:00", "dateModified": "2021-08-14T19:47:06+09:00", "inLanguage": "ko", "url": "https://anpigon.github.io/kr/@anpigon/graphql-2-graphql-react--1542031402074", "mainEntityOfPage": "https://anpigon.github.io/kr/@anpigon/graphql-2-graphql-react--1542031402074", "author": {"@type": "Person", "name": "안피곤", "url": "https://anpigon.github.io/about/"}, "isPartOf": {"@type": "Blog", "name": "안피곤님의 블로그", "url": "https://anpigon.github.io/"}, "image": "https://cdn.steemitimages.com/DQmSFTf9d9KRDrd4qPm3zQFeK3NaXPLwj6DXNqppRuwMBxX/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-11%EF%BC%852015.25.36.png", "keywords": ["GraphQL", "React"]}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -150,7 +141,7 @@
         <span class="logo-line-after"><i></i></span>
       </a>
     </div>
-        <h1 class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</h1>
+        <p class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</p>
       
   </div>
 
@@ -257,9 +248,9 @@
       <meta itemprop="name" content="안피곤님의 블로그">
     </span>
       <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
+        <h1 class="post-title" itemprop="name headline">
           [GraphQL #2] GraphQL로 React앱 만들기
-        </h2>
+        </h1>
 
         <div class="post-meta">
             <span class="post-meta-item">
@@ -351,7 +342,7 @@
 <p>이 글은 니꼴라스님의 동영상 강의 <a target="_blank" rel="noopener" href="https://academy.nomadcoders.co/courses/enrolled/364948">GraphQL, Apollo로 웹앱 만들기</a> 를 학습하고 정리한 내용입니다.</p>
 </blockquote>
 <p><br><center>* * *</center><br></p>
-<h1 id="create-react-app-설치"><a class="markdownIt-Anchor" href="#create-react-app-설치"></a> create-react-app 설치</h1>
+<h2 class="md-h1" id="create-react-app-설치"><a class="markdownIt-Anchor" href="#create-react-app-설치"></a> create-react-app 설치</h2>
 <p><br><a target="_blank" rel="noopener" href="https://reactjs.org/docs/create-a-new-react-app.html"><code>create-react-app</code></a>를 설치한다.</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ npm install -g create-react-app</span><br></pre></td></tr></table></figure>
 <blockquote>
@@ -363,20 +354,20 @@
 <p>참고로 나는 MacOS라서 <code>homebrew</code>를 사용하여 node를 업데이트했다.</p>
 </blockquote>
 <p><br><center>─</center><br></p>
-<h1 id="프로젝트-생성"><a class="markdownIt-Anchor" href="#프로젝트-생성"></a> 프로젝트 생성</h1>
+<h2 class="md-h1" id="프로젝트-생성"><a class="markdownIt-Anchor" href="#프로젝트-생성"></a> 프로젝트 생성</h2>
 <p><br><code>create-react-app</code> 도구를 사용하여 프로젝트를 생성한다.</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ npx create-react-app movieql-client</span><br></pre></td></tr></table></figure>
 <blockquote>
 <p><code>create-react-app</code>를 사용한 프로젝트 생성은 npx, npm, yarn 으로 생성하는 방법이 있다. 자세한 내용은 <a target="_blank" rel="noopener" href="https://github.com/facebook/create-react-app">여기</a>를 참고한다.</p>
 </blockquote>
 <p><br><center>─</center><br></p>
-<h1 id="필요한-모듈-설치"><a class="markdownIt-Anchor" href="#필요한-모듈-설치"></a> 필요한 모듈 설치</h1>
+<h2 class="md-h1" id="필요한-모듈-설치"><a class="markdownIt-Anchor" href="#필요한-모듈-설치"></a> 필요한 모듈 설치</h2>
 <p><br>react router를 사용하기 위해 <code>react-router-dom</code>를 설치한다.</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ yarn add react-router-dom</span><br></pre></td></tr></table></figure>
 <p><br>그리고 <a target="_blank" rel="noopener" href="https://github.com/apollographql/react-apollo"><code>react-apollo</code></a>를 설치한다.</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ yarn add apollo-boost react-apollo graphql-tag graphql</span><br></pre></td></tr></table></figure>
 <p><br><center>─</center><br></p>
-<h1 id="구현하기"><a class="markdownIt-Anchor" href="#구현하기"></a> 구현하기</h1>
+<h2 class="md-h1" id="구현하기"><a class="markdownIt-Anchor" href="#구현하기"></a> 구현하기</h2>
 <p><br><code>apolloClient.js</code> 파일을 생성한다.</p>
 <figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> ApolloClient <span class="keyword">from</span> <span class="string">&quot;apollo-boost&quot;</span>;</span><br><span class="line"></span><br><span class="line"><span class="keyword">const</span> client = <span class="keyword">new</span> ApolloClient(｛</span><br><span class="line">  <span class="attr">uri</span>: <span class="string">&#x27;http://localhost:4000&#x27;</span></span><br><span class="line">｝);</span><br><span class="line"></span><br><span class="line"><span class="keyword">export</span> <span class="keyword">default</span> client;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 <p><code>ApolloClient</code> 객체의 <code>uri</code>에는 GraphQL API 서버 주소를 등록한다.</p>
@@ -396,7 +387,7 @@
 <figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> React, ｛ Component ｝ <span class="keyword">from</span> <span class="string">&#x27;react&#x27;</span>;</span><br><span class="line"><span class="keyword">import</span> ｛ HashRouter <span class="keyword">as</span> Router, Route ｝ <span class="keyword">from</span> <span class="string">&quot;react-router-dom&quot;</span>;</span><br><span class="line"><span class="keyword">import</span> ｛ ApolloProvider ｝ <span class="keyword">from</span> <span class="string">&quot;react-apollo&quot;</span>;</span><br><span class="line"><span class="keyword">import</span> client <span class="keyword">from</span> <span class="string">&quot;./apolloClient&quot;</span>;</span><br><span class="line"><span class="keyword">import</span> Home <span class="keyword">from</span> <span class="string">&quot;./Home&quot;</span>;</span><br><span class="line"></span><br><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">App</span> <span class="keyword">extends</span> <span class="title">Component</span> ｛</span></span><br><span class="line"><span class="class">  <span class="title">render</span>() ｛</span></span><br><span class="line"><span class="class">    <span class="title">return</span> (</span></span><br><span class="line"><span class="class">      &lt;<span class="title">ApolloProvider</span> <span class="title">client</span></span>=｛client｝&gt;</span><br><span class="line">        <span class="xml"><span class="tag">&lt;<span class="name">Router</span>&gt;</span></span></span><br><span class="line"><span class="xml">          <span class="tag">&lt;<span class="name">main</span>&gt;</span></span></span><br><span class="line"><span class="xml">            <span class="tag">&lt;<span class="name">Route</span> <span class="attr">exact</span>=<span class="string">｛true｝</span> <span class="attr">path</span>=<span class="string">｛</span>&quot;/&quot;｝ <span class="attr">component</span>=<span class="string">｛Home｝</span> /&gt;</span></span></span><br><span class="line"><span class="xml">          <span class="tag">&lt;/<span class="name">main</span>&gt;</span></span></span><br><span class="line"><span class="xml">        <span class="tag">&lt;/<span class="name">Router</span>&gt;</span></span></span><br><span class="line">      &lt;/ApolloProvider&gt;</span><br><span class="line">    );</span><br><span class="line">  ｝</span><br><span class="line">｝</span><br><span class="line"></span><br><span class="line"><span class="keyword">export</span> <span class="keyword">default</span> App;</span><br></pre></td></tr></table></figure>
 <p><code>ApolloProvider</code> 컴포넌트를 사용하여 <code>Router</code>를 감싼다. 그리고 라우트 <code>/</code>에 <code>Home</code> 컴포넌트를 등록한다.</p>
 <p><br>아래는 결과 화면이다.</p>
-<p><img alt data-src="https://cdn.steemitimages.com/DQmRdnLNnS1UkWXthujVrSxtwByAiztx3c3acaku4LrGT1y/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-12%EF%BC%852022.46.05.png"></p>
+<p><img alt="[GraphQL #2] GraphQL로 React앱 만들기 이미지 2" data-autoalt data-src="https://cdn.steemitimages.com/DQmRdnLNnS1UkWXthujVrSxtwByAiztx3c3acaku4LrGT1y/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-12%EF%BC%852022.46.05.png"></p>
 <p>구현하고 보니 코드 라인 수가 몇줄 안된다. 내 생각에는 <code>apollo-graphql</code>를 사용하면 개발시간을 절약할 수 있을 것 같다.</p>
 
 

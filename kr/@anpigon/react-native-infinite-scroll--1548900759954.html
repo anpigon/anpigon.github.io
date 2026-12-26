@@ -52,15 +52,13 @@
   };
 </script>
 
-  <meta name="description" content="이번에는 무한 스크롤(infinite scroll)를 구현합니다. “[React Native] 인스타그램 UI 만들기” 시리즈의 개발환경을 그대로 사용합니다. 그리고 아래 블로그 내용을 참고 하여 구현하였습니다. 참고: https:&#x2F;&#x2F;blog.nativebase.io&#x2F;building-infinite-scroll-in-react-native-e7">
+  <meta name="description" content="이번에는 무한 스크롤(infinite scroll)를 구현합니다. “[React Native] 인스타그램 UI 만들기” 시리즈의 개발환경을 그대로 사용합니다. 그리고 아래 블로그 내용을 참고 하여 구현하였습니다. 참고: 라이브러리 설치하기 무한 스크롤을…">
 <meta property="og:type" content="article">
 <meta property="og:title" content="[React Native] 무한 스크롤(infinite scroll) 만들기">
 <meta property="og:url" content="https://anpigon.github.io/kr/@anpigon/react-native-infinite-scroll--1548900759954">
 <meta property="og:site_name" content="안피곤님의 블로그">
-<meta property="og:description" content="이번에는 무한 스크롤(infinite scroll)를 구현합니다. “[React Native] 인스타그램 UI 만들기” 시리즈의 개발환경을 그대로 사용합니다. 그리고 아래 블로그 내용을 참고 하여 구현하였습니다. 참고: https:&#x2F;&#x2F;blog.nativebase.io&#x2F;building-infinite-scroll-in-react-native-e7">
+<meta property="og:description" content="이번에는 무한 스크롤(infinite scroll)를 구현합니다. “[React Native] 인스타그램 UI 만들기” 시리즈의 개발환경을 그대로 사용합니다. 그리고 아래 블로그 내용을 참고 하여 구현하였습니다. 참고: 라이브러리 설치하기 무한 스크롤을…">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://cdn-images-1.medium.com/max/2600/1*069gU67uQesMgg-kQS_2CQ.png">
-<meta property="og:image" content="https://user-images.githubusercontent.com/3969643/52024723-2bd71d80-2545-11e9-91c4-3d84a6a2444a.gif">
 <meta property="article:published_time" content="2019-01-30T17:12:39.000Z">
 <meta property="article:modified_time" content="2021-08-14T10:47:06.072Z">
 <meta property="article:author" content="안피곤">
@@ -69,6 +67,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://cdn-images-1.medium.com/max/2600/1*069gU67uQesMgg-kQS_2CQ.png">
 
+<meta property="og:image" content="https://cdn-images-1.medium.com/max/2600/1*069gU67uQesMgg-kQS_2CQ.png">
 <link rel="canonical" href="https://anpigon.github.io/kr/@anpigon/react-native-infinite-scroll--1548900759954">
 
 
@@ -85,16 +84,7 @@
 
   <title>[React Native] 무한 스크롤(infinite scroll) 만들기 | 안피곤님의 블로그</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-20589042-10"></script>
-    <script pjax>
-      var host = window.location.hostname;
-      if (host !== "localhost" || !true) {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'UA-20589042-10');
-      }
-    </script>
+    <script async src="/js/analytics.js"></script>
 
 
 
@@ -133,6 +123,7 @@
 </noscript>
 
 <link rel="alternate" href="/atom.xml" title="안피곤님의 블로그" type="application/atom+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "[React Native] 무한 스크롤(infinite scroll) 만들기", "description": "이번에는 무한 스크롤(infinite scroll)를 구현합니다. “[React Native] 인스타그램 UI 만들기” 시리즈의 개발환경을 그대로 사용합니다. 그리고 아래 블로그 내용을 참고 하여 구현하였습니다. 참고: 라이브러리 설치하기 무한 스크롤을…", "datePublished": "2019-01-31T02:12:39+09:00", "dateModified": "2021-08-14T19:47:06+09:00", "inLanguage": "ko", "url": "https://anpigon.github.io/kr/@anpigon/react-native-infinite-scroll--1548900759954", "mainEntityOfPage": "https://anpigon.github.io/kr/@anpigon/react-native-infinite-scroll--1548900759954", "author": {"@type": "Person", "name": "안피곤", "url": "https://anpigon.github.io/about/"}, "isPartOf": {"@type": "Blog", "name": "안피곤님의 블로그", "url": "https://anpigon.github.io/"}, "image": "https://cdn-images-1.medium.com/max/2600/1*069gU67uQesMgg-kQS_2CQ.png", "keywords": ["React Native", "Infinite Scroll"]}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -150,7 +141,7 @@
         <span class="logo-line-after"><i></i></span>
       </a>
     </div>
-        <h1 class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</h1>
+        <p class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</p>
       
   </div>
 
@@ -257,9 +248,9 @@
       <meta itemprop="name" content="안피곤님의 블로그">
     </span>
       <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
+        <h1 class="post-title" itemprop="name headline">
           [React Native] 무한 스크롤(infinite scroll) 만들기
-        </h2>
+        </h1>
 
         <div class="post-meta">
             <span class="post-meta-item">
@@ -340,17 +331,17 @@
               </script>
             </div>
 
-        <p><img alt data-src="https://cdn-images-1.medium.com/max/2600/1*069gU67uQesMgg-kQS_2CQ.png"></p><p>이번에는 무한 스크롤(infinite scroll)를 구현합니다. <a target="_blank" rel="noopener" href="https://steemit.com/kr/@anpigon/react-native-ui-1">“[React Native] 인스타그램 UI 만들기”</a> 시리즈의 개발환경을 그대로 사용합니다. 그리고 아래 블로그 내용을 참고 하여 구현하였습니다.</p><blockquote>
+        <p><img alt="[React Native] 무한 스크롤(infinite scroll) 만들기 이미지 1" data-autoalt data-src="https://cdn-images-1.medium.com/max/2600/1*069gU67uQesMgg-kQS_2CQ.png"></p><p>이번에는 무한 스크롤(infinite scroll)를 구현합니다. <a target="_blank" rel="noopener" href="https://steemit.com/kr/@anpigon/react-native-ui-1">“[React Native] 인스타그램 UI 만들기”</a> 시리즈의 개발환경을 그대로 사용합니다. 그리고 아래 블로그 내용을 참고 하여 구현하였습니다.</p><blockquote>
 <p>참고: <a target="_blank" rel="noopener" href="https://blog.nativebase.io/building-infinite-scroll-in-react-native-e717602553f8">https://blog.nativebase.io/building-infinite-scroll-in-react-native-e717602553f8</a></p>
 </blockquote><a id="more"></a>
 
 
 <p> </p>
-<h1 id="라이브러리-설치하기"><a class="markdownIt-Anchor" href="#라이브러리-설치하기"></a> 라이브러리 설치하기</h1>
+<h2 class="md-h1" id="라이브러리-설치하기"><a class="markdownIt-Anchor" href="#라이브러리-설치하기"></a> 라이브러리 설치하기</h2>
 <p>무한 스크롤을 구현하기 위해서 <a target="_blank" rel="noopener" href="https://www.npmjs.com/package/impagination"><strong>impagination</strong></a> 라이브러리를 사용합니다. <a target="_blank" rel="noopener" href="https://www.npmjs.com/package/impagination"><strong>impagination</strong></a>는 페이징 가능한 레코드의 lazy 데이터 처리 레이어입니다. impagination는 종속성이 없기 때문에, JS 환경이면 어디서나 사용가능합니다.</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ yarn add impagination util</span><br></pre></td></tr></table></figure>
 <p> </p>
-<h1 id="impagination-데이터세트-만들기"><a class="markdownIt-Anchor" href="#impagination-데이터세트-만들기"></a> Impagination 데이터세트 만들기</h1>
+<h2 class="md-h1" id="impagination-데이터세트-만들기"><a class="markdownIt-Anchor" href="#impagination-데이터세트-만들기"></a> Impagination 데이터세트 만들기</h2>
 <p><code>./src/components/HomeTab.js</code>을 수정합니다.</p>
 <p> </p>
 <p>먼저 <strong>impagination</strong>를 <strong>import</strong> 합니다.</p>
@@ -381,7 +372,7 @@
 <p>마지막으로 컴포넌트 마운트되기 시작할때, <code>setupImpagination()</code> 함수를 호출합니다.</p>
 <figure class="highlight jsx"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">componentWillMount() ｛</span><br><span class="line">    <span class="built_in">this</span>.setupImpagination();</span><br><span class="line">｝</span><br></pre></td></tr></table></figure>
 <p> </p>
-<h1 id="화면에-datasetstate-출력하기"><a class="markdownIt-Anchor" href="#화면에-datasetstate-출력하기"></a> 화면에 datasetState 출력하기</h1>
+<h2 class="md-h1" id="화면에-datasetstate-출력하기"><a class="markdownIt-Anchor" href="#화면에-datasetstate-출력하기"></a> 화면에 datasetState 출력하기</h2>
 <p>이제 <strong>Impagination</strong>의 <strong>datasetState</strong>을 루프돌면서 <strong>CardComponent</strong> 컴포넌트를 반환하도록 만듭니다.</p>
 <figure class="highlight jsx"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br></pre></td><td class="code"><pre><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">HomeTab</span> <span class="keyword">extends</span> <span class="title">Component</span> ｛</span></span><br><span class="line"><span class="class">  <span class="title">constructor</span>(<span class="title">props</span>) ｛ //... ｝</span></span><br><span class="line"><span class="class">  <span class="title">setupImpagination</span>() ｛ //... ｝</span></span><br><span class="line"><span class="class">  <span class="title">componentWillMount</span>() ｛ //... ｝</span></span><br><span class="line"><span class="class">  <span class="title">render</span> () ｛</span></span><br><span class="line"><span class="class">    <span class="title">return</span> (</span></span><br><span class="line"><span class="class">      &lt;<span class="title">Container</span> <span class="title">style</span></span>=｛style.container｝&gt;</span><br><span class="line">        <span class="xml"><span class="tag">&lt;<span class="name">Header</span>&gt;</span>｛/* ... */｝<span class="tag">&lt;/<span class="name">Header</span>&gt;</span></span></span><br><span class="line">        <span class="xml"><span class="tag">&lt;<span class="name">Content</span>&gt;</span></span></span><br><span class="line"><span class="xml">        	｛/* ... */｝</span></span><br><span class="line"><span class="xml">          ｛</span></span><br><span class="line"><span class="xml">            this.state.datasetState.map(record =&gt; ｛</span></span><br><span class="line"><span class="xml">              const ｛ content ｝ = record;</span></span><br><span class="line"><span class="xml">              return <span class="tag">&lt;<span class="name">CardComponent</span> <span class="attr">data</span>=<span class="string">｛</span> <span class="attr">content</span> ｝ <span class="attr">key</span>=<span class="string">｛</span> <span class="attr">content.post_id</span> ｝/&gt;</span></span></span><br><span class="line"><span class="xml">            ｝)</span></span><br><span class="line"><span class="xml">          ｝</span></span><br><span class="line"><span class="xml">        <span class="tag">&lt;/<span class="name">Content</span>&gt;</span></span></span><br><span class="line">      &lt;/Container&gt;</span><br><span class="line">    )</span><br><span class="line">  ｝</span><br><span class="line">｝</span><br></pre></td></tr></table></figure>
 <blockquote>
@@ -394,7 +385,7 @@
 <p>레코드(record)가 완전한 상태가 아니면, 스피너가 보이도록 수정합니다.</p>
 <figure class="highlight jsx"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">this</span>.state.feeds.map(<span class="function"><span class="params">record</span> =&gt;</span> ｛</span><br><span class="line">  <span class="keyword">if</span> (!record.isSettled) ｛</span><br><span class="line">    <span class="keyword">return</span> <span class="xml"><span class="tag">&lt;<span class="name">Spinner</span> <span class="attr">key</span>=<span class="string">｛</span> <span class="attr">Math.random</span>() ｝/&gt;</span></span>;</span><br><span class="line">  ｝</span><br><span class="line">  <span class="keyword">const</span> ｛ content ｝ = record;</span><br><span class="line">  <span class="keyword">return</span> <span class="xml"><span class="tag">&lt;<span class="name">CardComponent</span> <span class="attr">data</span>=<span class="string">｛</span> <span class="attr">content</span> ｝ <span class="attr">key</span>=<span class="string">｛</span> <span class="attr">content.post_id</span> ｝/&gt;</span></span></span><br><span class="line">｝)</span><br></pre></td></tr></table></figure>
 <p> </p>
-<h1 id="무한-스크롤-만들기"><a class="markdownIt-Anchor" href="#무한-스크롤-만들기"></a> 무한 스크롤 만들기</h1>
+<h2 class="md-h1" id="무한-스크롤-만들기"><a class="markdownIt-Anchor" href="#무한-스크롤-만들기"></a> 무한 스크롤 만들기</h2>
 <p>이제 마지막 단계입니다. 스크롤하여 다음 레코드를 자동으로 불러올 차례입니다.</p>
 <figure class="highlight jsx"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br></pre></td><td class="code"><pre><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">HomeTab</span> <span class="keyword">extends</span> <span class="title">Component</span> ｛</span></span><br><span class="line"><span class="class">  <span class="title">constructor</span>(<span class="title">props</span>) ｛ //... ｝</span></span><br><span class="line"><span class="class">  <span class="title">setupImpagination</span>() ｛ //... ｝</span></span><br><span class="line"><span class="class">  <span class="title">componentWillMount</span>() ｛ //... ｝</span></span><br><span class="line"><span class="class">  <span class="title">setCurrentReadOffset</span> </span>= (event) =&gt; ｛</span><br><span class="line">    <span class="keyword">let</span> itemHeight = <span class="number">402</span>;</span><br><span class="line">    <span class="keyword">let</span> currentOffset = <span class="built_in">Math</span>.floor(event.nativeEvent.contentOffset.y);</span><br><span class="line">    <span class="keyword">let</span> currentItemIndex = <span class="built_in">Math</span>.ceil(currentOffset / itemHeight);</span><br><span class="line">    <span class="built_in">this</span>.state.dataset.setReadOffset(currentItemIndex);</span><br><span class="line">  ｝</span><br><span class="line">  render () ｛</span><br><span class="line">    <span class="keyword">return</span> (</span><br><span class="line">      <span class="xml"><span class="tag">&lt;<span class="name">Container</span>&gt;</span></span></span><br><span class="line"><span class="xml">        <span class="tag">&lt;<span class="name">Header</span>&gt;</span>｛/* ... */｝<span class="tag">&lt;/<span class="name">Header</span>&gt;</span></span></span><br><span class="line"><span class="xml">        <span class="tag">&lt;<span class="name">Content</span></span></span></span><br><span class="line"><span class="tag"><span class="xml">          <span class="attr">scrollEventThrottle</span>=<span class="string">｛300｝</span></span></span></span><br><span class="line"><span class="tag"><span class="xml">          <span class="attr">onScroll</span>=<span class="string">｛this.setCurrentReadOffset｝</span>&gt;</span></span></span><br><span class="line"><span class="xml">        	｛/* ... */｝</span></span><br><span class="line"><span class="xml">          ｛</span></span><br><span class="line"><span class="xml">            this.state.datasetState.map(record =&gt; ｛</span></span><br><span class="line"><span class="xml">              const ｛ content ｝ = record;</span></span><br><span class="line"><span class="xml">              return <span class="tag">&lt;<span class="name">CardComponent</span> <span class="attr">data</span>=<span class="string">｛</span> <span class="attr">content</span> ｝ <span class="attr">key</span>=<span class="string">｛</span> <span class="attr">content.post_id</span> ｝/&gt;</span></span></span><br><span class="line"><span class="xml">            ｝)</span></span><br><span class="line"><span class="xml">          ｝</span></span><br><span class="line"><span class="xml">        <span class="tag">&lt;/<span class="name">Content</span>&gt;</span></span></span><br><span class="line"><span class="xml">      <span class="tag">&lt;/<span class="name">Container</span>&gt;</span></span></span><br><span class="line">    )</span><br><span class="line">  ｝</span><br><span class="line">｝</span><br></pre></td></tr></table></figure>
 <blockquote>
@@ -405,7 +396,7 @@
 </blockquote>
 <p> </p>
 <p>다음은 완성한 앱입니다.</p>
-<p><img alt data-src="https://user-images.githubusercontent.com/3969643/52024723-2bd71d80-2545-11e9-91c4-3d84a6a2444a.gif"></p>
+<p><img alt="[React Native] 무한 스크롤(infinite scroll) 만들기 이미지 2" data-autoalt data-src="https://user-images.githubusercontent.com/3969643/52024723-2bd71d80-2545-11e9-91c4-3d84a6a2444a.gif"></p>
 <p> </p>
 <p>작업한 소스코드는 모두 <a target="_blank" rel="noopener" href="https://github.com/anpigon/rn_instagram_clone/tree/e45f0658aee86ac45931936d468b93df2156f640">깃허브</a>에 업로드 되어있습니다. 그리고 샘플앱은 <a target="_blank" rel="noopener" href="https://expo.io/@markan/insteemgram">expo 클라이언트</a>를 사용하면 확인해 볼 수 있습니다.</p>
 <p>여기까지 읽어주셔서 감사합니다.</p>

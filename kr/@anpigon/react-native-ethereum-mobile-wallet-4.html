@@ -52,15 +52,13 @@
   };
 </script>
 
-  <meta name="description" content="이번에는 생성한 지갑키를 Storage에 저장합니다. 우리는 React Native의 Secure Storage를 사용하여 지갑키를 저장 할 것입니다. Secure Storage는 iOS&#x2F;Android의 Keychain&#x2F;Keystore를 이용하여 데이터를 안전하게 저장합니다. Secure Storage를 사용하면, 지문인증과 같은 생체인증도 이용할 수 있습">
+  <meta name="description" content="이번에는 생성한 지갑키를 Storage에 저장합니다. 우리는 React Native의 Secure Storage를 사용하여 지갑키를 저장 할 것입니다. Secure Storage는 iOS/Android의 Keychain/Keystore를 이용하여 데이터를 안전하게…">
 <meta property="og:type" content="article">
-<meta property="og:title" content="[React Native] 이더리움 모바일 지갑(Ethereum Mobile Wallet)  만들기 #4">
+<meta property="og:title" content="[React Native] 이더리움 모바일 지갑(Ethereum Mobile Wallet) 만들기 #4">
 <meta property="og:url" content="https://anpigon.github.io/kr/@anpigon/react-native-ethereum-mobile-wallet-4">
 <meta property="og:site_name" content="안피곤님의 블로그">
-<meta property="og:description" content="이번에는 생성한 지갑키를 Storage에 저장합니다. 우리는 React Native의 Secure Storage를 사용하여 지갑키를 저장 할 것입니다. Secure Storage는 iOS&#x2F;Android의 Keychain&#x2F;Keystore를 이용하여 데이터를 안전하게 저장합니다. Secure Storage를 사용하면, 지문인증과 같은 생체인증도 이용할 수 있습">
+<meta property="og:description" content="이번에는 생성한 지갑키를 Storage에 저장합니다. 우리는 React Native의 Secure Storage를 사용하여 지갑키를 저장 할 것입니다. Secure Storage는 iOS/Android의 Keychain/Keystore를 이용하여 데이터를 안전하게…">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://cdn.steemitimages.com/DQmTBYPHABLZoXJMWL9msssEoTsXz9LvVaK7dT49uXXGQi7/galaxy-2.png">
-<meta property="og:image" content="https://cdn.steemitimages.com/DQmRELWbYZfx9eVgzQhxN8sc7A3rfDMqnLbixoWQqD7AZ7x/2019-02-03%EF%BC%852018-32-46.2019-02-03%EF%BC%852018_33_52.gif">
 <meta property="article:published_time" content="2019-02-06T16:37:21.000Z">
 <meta property="article:modified_time" content="2021-08-14T10:47:06.076Z">
 <meta property="article:author" content="안피곤">
@@ -69,6 +67,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://cdn.steemitimages.com/DQmTBYPHABLZoXJMWL9msssEoTsXz9LvVaK7dT49uXXGQi7/galaxy-2.png">
 
+<meta property="og:image" content="https://cdn.steemitimages.com/DQmTBYPHABLZoXJMWL9msssEoTsXz9LvVaK7dT49uXXGQi7/galaxy-2.png">
 <link rel="canonical" href="https://anpigon.github.io/kr/@anpigon/react-native-ethereum-mobile-wallet-4">
 
 
@@ -83,18 +82,9 @@
   };
 </script>
 
-  <title>[React Native] 이더리움 모바일 지갑(Ethereum Mobile Wallet)  만들기 #4 | 안피곤님의 블로그</title>
+  <title>[React Native] 이더리움 모바일 지갑(Ethereum Mobile Wallet) 만들기 #4 | 안피곤님의 블로그</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-20589042-10"></script>
-    <script pjax>
-      var host = window.location.hostname;
-      if (host !== "localhost" || !true) {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'UA-20589042-10');
-      }
-    </script>
+    <script async src="/js/analytics.js"></script>
 
 
 
@@ -133,6 +123,7 @@
 </noscript>
 
 <link rel="alternate" href="/atom.xml" title="안피곤님의 블로그" type="application/atom+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "[React Native] 이더리움 모바일 지갑(Ethereum Mobile Wallet) 만들기 #4", "description": "이번에는 생성한 지갑키를 Storage에 저장합니다. 우리는 React Native의 Secure Storage를 사용하여 지갑키를 저장 할 것입니다. Secure Storage는 iOS/Android의 Keychain/Keystore를 이용하여 데이터를 안전하게…", "datePublished": "2019-02-07T01:37:21+09:00", "dateModified": "2021-08-14T19:47:06+09:00", "inLanguage": "ko", "url": "https://anpigon.github.io/kr/@anpigon/react-native-ethereum-mobile-wallet-4", "mainEntityOfPage": "https://anpigon.github.io/kr/@anpigon/react-native-ethereum-mobile-wallet-4", "author": {"@type": "Person", "name": "안피곤", "url": "https://anpigon.github.io/about/"}, "isPartOf": {"@type": "Blog", "name": "안피곤님의 블로그", "url": "https://anpigon.github.io/"}, "image": "https://cdn.steemitimages.com/DQmTBYPHABLZoXJMWL9msssEoTsXz9LvVaK7dT49uXXGQi7/galaxy-2.png", "keywords": ["React Native", "이더리움"]}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -150,7 +141,7 @@
         <span class="logo-line-after"><i></i></span>
       </a>
     </div>
-        <h1 class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</h1>
+        <p class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</p>
       
   </div>
 
@@ -257,9 +248,9 @@
       <meta itemprop="name" content="안피곤님의 블로그">
     </span>
       <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
+        <h1 class="post-title" itemprop="name headline">
           [React Native] 이더리움 모바일 지갑(Ethereum Mobile Wallet)  만들기 #4
-        </h2>
+        </h1>
 
         <div class="post-meta">
             <span class="post-meta-item">
@@ -346,10 +337,10 @@
               </script>
             </div>
 
-        <p><img alt data-src="https://cdn.steemitimages.com/DQmTBYPHABLZoXJMWL9msssEoTsXz9LvVaK7dT49uXXGQi7/galaxy-2.png"></p><p>이번에는 생성한 지갑키를 <strong>Storage</strong>에 저장합니다. 우리는 <strong>React Native</strong>의 <strong>Secure Storage</strong>를 사용하여 지갑키를 저장 할 것입니다. <strong>Secure Storage</strong>는 iOS/Android의 Keychain/Keystore를 이용하여 데이터를 안전하게 저장합니다. <strong>Secure Storage</strong>를 사용하면, 지문인증과 같은 생체인증도 이용할 수 있습니다.</p><a id="more"></a>
+        <p><img alt="[React Native] 이더리움 모바일 지갑(Ethereum Mobile Wallet) 만들기 #4 이미지 1" data-autoalt data-src="https://cdn.steemitimages.com/DQmTBYPHABLZoXJMWL9msssEoTsXz9LvVaK7dT49uXXGQi7/galaxy-2.png"></p><p>이번에는 생성한 지갑키를 <strong>Storage</strong>에 저장합니다. 우리는 <strong>React Native</strong>의 <strong>Secure Storage</strong>를 사용하여 지갑키를 저장 할 것입니다. <strong>Secure Storage</strong>는 iOS/Android의 Keychain/Keystore를 이용하여 데이터를 안전하게 저장합니다. <strong>Secure Storage</strong>를 사용하면, 지문인증과 같은 생체인증도 이용할 수 있습니다.</p><a id="more"></a>
 
 <p> </p>
-<h1 id="지갑키를-secure-storage에-저장하기"><a class="markdownIt-Anchor" href="#지갑키를-secure-storage에-저장하기"></a> 지갑키를 Secure Storage에 저장하기</h1>
+<h2 class="md-h1" id="지갑키를-secure-storage에-저장하기"><a class="markdownIt-Anchor" href="#지갑키를-secure-storage에-저장하기"></a> 지갑키를 Secure Storage에 저장하기</h2>
 <p>지갑키를 <strong>Secure Storage</strong> 저장하기 위해서 <code>react-native-secure-key-store</code> 라이브러리를 설치합니다.</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ npm install react-native-secure-key-store --save</span><br><span class="line">$ react-native link react-native-secure-key-store</span><br></pre></td></tr></table></figure>
 <blockquote>
@@ -369,7 +360,7 @@
 </ul>
 </blockquote>
 <p> </p>
-<h1 id="지갑-목록-화면-만들기"><a class="markdownIt-Anchor" href="#지갑-목록-화면-만들기"></a> 지갑 목록 화면 만들기</h1>
+<h2 class="md-h1" id="지갑-목록-화면-만들기"><a class="markdownIt-Anchor" href="#지갑-목록-화면-만들기"></a> 지갑 목록 화면 만들기</h2>
 <p><code>components/WalletComponent.js</code> 파일을 생성합니다. 지갑 목록에서 하나의 지갑을 나타내는 컴포넌트입니다.</p>
 <p><strong>./src/components/WalletComponent.js</strong></p>
 <figure class="highlight jsx"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> React <span class="keyword">from</span> <span class="string">&#x27;react&#x27;</span>;</span><br><span class="line"><span class="keyword">import</span> ｛ Card, CardItem, Body, Text, Icon, Button, Left, Right, Thumbnail ｝ <span class="keyword">from</span> <span class="string">&#x27;native-base&#x27;</span>; </span><br><span class="line"></span><br><span class="line"><span class="keyword">export</span> <span class="keyword">default</span> <span class="function"><span class="keyword">function</span> <span class="title">WalletComponent</span>(<span class="params">props</span>) ｛</span></span><br><span class="line"><span class="function">  <span class="title">const</span> <span class="title">wallet</span> = <span class="title">props</span>.<span class="title">wallet</span></span>;</span><br><span class="line">  <span class="keyword">return</span> (</span><br><span class="line">    <span class="xml"><span class="tag">&lt;<span class="name">Card</span>&gt;</span></span></span><br><span class="line"><span class="xml">      <span class="tag">&lt;<span class="name">CardItem</span>&gt;</span></span></span><br><span class="line"><span class="xml">        <span class="tag">&lt;<span class="name">Left</span>&gt;</span></span></span><br><span class="line"><span class="xml">          <span class="tag">&lt;<span class="name">Thumbnail</span> <span class="attr">small</span> <span class="attr">source</span>=<span class="string">｛｛uri:</span> &#x27;<span class="attr">https:</span>//<span class="attr">s2.coinmarketcap.com</span>/<span class="attr">static</span>/<span class="attr">img</span>/<span class="attr">coins</span>/<span class="attr">32x32</span>/<span class="attr">1027.png</span>&#x27;｝｝ /&gt;</span></span></span><br><span class="line"><span class="xml">          <span class="tag">&lt;<span class="name">Body</span>&gt;</span></span></span><br><span class="line"><span class="xml">            <span class="tag">&lt;<span class="name">Text</span>&gt;</span>ETH<span class="tag">&lt;/<span class="name">Text</span>&gt;</span></span></span><br><span class="line"><span class="xml">            <span class="tag">&lt;<span class="name">Text</span> <span class="attr">note</span>&gt;</span>｛wallet.name｝<span class="tag">&lt;/<span class="name">Text</span>&gt;</span></span></span><br><span class="line"><span class="xml">          <span class="tag">&lt;/<span class="name">Body</span>&gt;</span></span></span><br><span class="line"><span class="xml">        <span class="tag">&lt;/<span class="name">Left</span>&gt;</span></span></span><br><span class="line"><span class="xml">        <span class="tag">&lt;<span class="name">Right</span>&gt;</span></span></span><br><span class="line"><span class="xml">          <span class="tag">&lt;<span class="name">Icon</span> <span class="attr">name</span>=<span class="string">&#x27;dots-vertical&#x27;</span> <span class="attr">type</span>=<span class="string">&#x27;MaterialCommunityIcons&#x27;</span> /&gt;</span></span></span><br><span class="line"><span class="xml">        <span class="tag">&lt;/<span class="name">Right</span>&gt;</span></span></span><br><span class="line"><span class="xml">      <span class="tag">&lt;/<span class="name">CardItem</span>&gt;</span></span></span><br><span class="line"><span class="xml">      <span class="tag">&lt;<span class="name">CardItem</span>&gt;</span></span></span><br><span class="line"><span class="xml">        <span class="tag">&lt;<span class="name">Text</span> <span class="attr">note</span> <span class="attr">ellipsizeMode</span>=<span class="string">&quot;middle&quot;</span> <span class="attr">numberOfLines</span>=<span class="string">｛1｝</span> <span class="attr">selectable</span>=<span class="string">｛true｝</span>&gt;</span>｛wallet.address｝<span class="tag">&lt;/<span class="name">Text</span>&gt;</span></span></span><br><span class="line"><span class="xml">      <span class="tag">&lt;/<span class="name">CardItem</span>&gt;</span></span></span><br><span class="line"><span class="xml">      <span class="tag">&lt;<span class="name">CardItem</span>&gt;</span></span></span><br><span class="line"><span class="xml">        <span class="tag">&lt;<span class="name">Body</span> <span class="attr">style</span>=<span class="string">｛｛</span> <span class="attr">alignItems:</span>&#x27;<span class="attr">flex-end</span>&#x27; ｝｝&gt;</span></span></span><br><span class="line"><span class="xml">          <span class="tag">&lt;<span class="name">Text</span>&gt;</span></span></span><br><span class="line"><span class="xml">            ｛wallet.balance || &#x27;0.00&#x27;｝</span></span><br><span class="line"><span class="xml">          <span class="tag">&lt;/<span class="name">Text</span>&gt;</span></span></span><br><span class="line"><span class="xml">          <span class="tag">&lt;<span class="name">Text</span> <span class="attr">note</span> <span class="attr">style</span>=<span class="string">｛｛</span> <span class="attr">marginRight:0</span> ｝｝&gt;</span></span></span><br><span class="line"><span class="xml">            ≈ ￦ ｛wallet.convertPrice || &#x27;0.00&#x27;｝</span></span><br><span class="line"><span class="xml">          <span class="tag">&lt;/<span class="name">Text</span>&gt;</span></span></span><br><span class="line"><span class="xml">        <span class="tag">&lt;/<span class="name">Body</span>&gt;</span></span></span><br><span class="line"><span class="xml">      <span class="tag">&lt;/<span class="name">CardItem</span>&gt;</span></span></span><br><span class="line"><span class="xml">    <span class="tag">&lt;/<span class="name">Card</span>&gt;</span></span></span><br><span class="line">  );</span><br><span class="line">｝</span><br></pre></td></tr></table></figure>
@@ -387,7 +378,7 @@
 </blockquote>
 <p> </p>
 <p>여기까지 작성하고 앱을 실행하고 확인하면 이렇게 보일 것입니다.</p>
-<p><img alt data-src="https://cdn.steemitimages.com/DQmRELWbYZfx9eVgzQhxN8sc7A3rfDMqnLbixoWQqD7AZ7x/2019-02-03%EF%BC%852018-32-46.2019-02-03%EF%BC%852018_33_52.gif"></p>
+<p><img alt="[React Native] 이더리움 모바일 지갑(Ethereum Mobile Wallet) 만들기 #4 이미지 2" data-autoalt data-src="https://cdn.steemitimages.com/DQmRELWbYZfx9eVgzQhxN8sc7A3rfDMqnLbixoWQqD7AZ7x/2019-02-03%EF%BC%852018-32-46.2019-02-03%EF%BC%852018_33_52.gif"></p>
 <p> </p>
 <p>여기까지 읽어주셔서 감사합니다.</p>
 

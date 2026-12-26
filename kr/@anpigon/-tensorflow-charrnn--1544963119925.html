@@ -52,15 +52,13 @@
   };
 </script>
 
-  <meta name="description" content="텐서플로우를 사용하여 소설를 쓰는 인공지능을 구현해보았습니다. 원래는 감성적인 시를 쓰는 인공지능을 구현해보고 싶었습니다. 그런데 학습 데이터 구하는게 쉽지 않네요. 참고로 머신러닝 텍스트 생성은 이전에 마르코프 체인(Markov Chain)에서도 한 번 다룬 적이 있습니다.">
+  <meta name="description" content="텐서플로우를 사용하여 소설를 쓰는 인공지능을 구현해보았습니다. 원래는 감성적인 시를 쓰는 인공지능을 구현해보고 싶었습니다. 그런데 학습 데이터 구하는게 쉽지 않네요. 참고로 머신러닝 텍스트 생성은 이전에 마르코프 체인(Markov Chain)에서도 한 번 다룬 적이…">
 <meta property="og:type" content="article">
 <meta property="og:title" content="[머신러닝] 텐서플로우(TensorFlow) Char-RNN를 이용하여 소설 쓰기">
 <meta property="og:url" content="https://anpigon.github.io/kr/@anpigon/-tensorflow-charrnn--1544963119925">
 <meta property="og:site_name" content="안피곤님의 블로그">
-<meta property="og:description" content="텐서플로우를 사용하여 소설를 쓰는 인공지능을 구현해보았습니다. 원래는 감성적인 시를 쓰는 인공지능을 구현해보고 싶었습니다. 그런데 학습 데이터 구하는게 쉽지 않네요. 참고로 머신러닝 텍스트 생성은 이전에 마르코프 체인(Markov Chain)에서도 한 번 다룬 적이 있습니다.">
+<meta property="og:description" content="텐서플로우를 사용하여 소설를 쓰는 인공지능을 구현해보았습니다. 원래는 감성적인 시를 쓰는 인공지능을 구현해보고 싶었습니다. 그런데 학습 데이터 구하는게 쉽지 않네요. 참고로 머신러닝 텍스트 생성은 이전에 마르코프 체인(Markov Chain)에서도 한 번 다룬 적이…">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://ipfs.busy.org/ipfs/QmcEbUURrNywL5PyJPUkJh29jKZ6CFYnt8x4rZixqPDT8x">
-<meta property="og:image" content="https://cdn.steemitimages.com/DQmRfLgUf8Ydhhh8AmCsXQzEaddxcbzkkud3rX5QDtFoLZB/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-02%EF%BC%852001.35.19.png">
 <meta property="article:published_time" content="2018-12-16T03:25:21.000Z">
 <meta property="article:modified_time" content="2021-08-14T10:47:06.080Z">
 <meta property="article:author" content="안피곤">
@@ -68,8 +66,9 @@
 <meta property="article:tag" content="텐서플로우">
 <meta property="article:tag" content="RNN">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://ipfs.busy.org/ipfs/QmcEbUURrNywL5PyJPUkJh29jKZ6CFYnt8x4rZixqPDT8x">
+<meta name="twitter:image" content="https://cdn.steemitimages.com/DQmRfLgUf8Ydhhh8AmCsXQzEaddxcbzkkud3rX5QDtFoLZB/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-02%EF%BC%852001.35.19.png">
 
+<meta property="og:image" content="https://cdn.steemitimages.com/DQmRfLgUf8Ydhhh8AmCsXQzEaddxcbzkkud3rX5QDtFoLZB/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-02%EF%BC%852001.35.19.png">
 <link rel="canonical" href="https://anpigon.github.io/kr/@anpigon/-tensorflow-charrnn--1544963119925">
 
 
@@ -86,16 +85,7 @@
 
   <title>[머신러닝] 텐서플로우(TensorFlow) Char-RNN를 이용하여 소설 쓰기 | 안피곤님의 블로그</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-20589042-10"></script>
-    <script pjax>
-      var host = window.location.hostname;
-      if (host !== "localhost" || !true) {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'UA-20589042-10');
-      }
-    </script>
+    <script async src="/js/analytics.js"></script>
 
 
 
@@ -134,6 +124,7 @@
 </noscript>
 
 <link rel="alternate" href="/atom.xml" title="안피곤님의 블로그" type="application/atom+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "[머신러닝] 텐서플로우(TensorFlow) Char-RNN를 이용하여 소설 쓰기", "description": "텐서플로우를 사용하여 소설를 쓰는 인공지능을 구현해보았습니다. 원래는 감성적인 시를 쓰는 인공지능을 구현해보고 싶었습니다. 그런데 학습 데이터 구하는게 쉽지 않네요. 참고로 머신러닝 텍스트 생성은 이전에 마르코프 체인(Markov Chain)에서도 한 번 다룬 적이…", "datePublished": "2018-12-16T12:25:21+09:00", "dateModified": "2021-08-14T19:47:06+09:00", "inLanguage": "ko", "url": "https://anpigon.github.io/kr/@anpigon/-tensorflow-charrnn--1544963119925", "mainEntityOfPage": "https://anpigon.github.io/kr/@anpigon/-tensorflow-charrnn--1544963119925", "author": {"@type": "Person", "name": "안피곤", "url": "https://anpigon.github.io/about/"}, "isPartOf": {"@type": "Blog", "name": "안피곤님의 블로그", "url": "https://anpigon.github.io/"}, "image": "https://cdn.steemitimages.com/DQmRfLgUf8Ydhhh8AmCsXQzEaddxcbzkkud3rX5QDtFoLZB/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202018-11-02%EF%BC%852001.35.19.png", "keywords": ["머신러닝", "텐서플로우", "RNN"]}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -151,7 +142,7 @@
         <span class="logo-line-after"><i></i></span>
       </a>
     </div>
-        <h1 class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</h1>
+        <p class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</p>
       
   </div>
 
@@ -258,9 +249,9 @@
       <meta itemprop="name" content="안피곤님의 블로그">
     </span>
       <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
+        <h1 class="post-title" itemprop="name headline">
           [머신러닝] 텐서플로우(TensorFlow) Char-RNN를 이용하여 소설 쓰기
-        </h2>
+        </h1>
 
         <div class="post-meta">
             <span class="post-meta-item">
@@ -341,7 +332,7 @@
               </script>
             </div>
 
-        <p><img alt data-src="https://ipfs.busy.org/ipfs/QmcEbUURrNywL5PyJPUkJh29jKZ6CFYnt8x4rZixqPDT8x"></p><p>텐서플로우를 사용하여 소설를 쓰는 인공지능을 구현해보았습니다. 원래는 감성적인 시를 쓰는 인공지능을 구현해보고 싶었습니다. 그런데 학습 데이터 구하는게 쉽지 않네요. 참고로 머신러닝 텍스트 생성은 이전에 <a target="_blank" rel="noopener" href="https://busy.org/@anpigon/-8-markov-chain--1540437398396">마르코프 체인(Markov Chain)</a>에서도 한 번 다룬 적이 있습니다.</p><a id="more"></a>
+        <p><img alt="[머신러닝] 텐서플로우(TensorFlow) Char-RNN를 이용하여 소설 쓰기 이미지 1" data-autoalt data-src="https://ipfs.busy.org/ipfs/QmcEbUURrNywL5PyJPUkJh29jKZ6CFYnt8x4rZixqPDT8x"></p><p>텐서플로우를 사용하여 소설를 쓰는 인공지능을 구현해보았습니다. 원래는 감성적인 시를 쓰는 인공지능을 구현해보고 싶었습니다. 그런데 학습 데이터 구하는게 쉽지 않네요. 참고로 머신러닝 텍스트 생성은 이전에 <a target="_blank" rel="noopener" href="https://busy.org/@anpigon/-8-markov-chain--1540437398396">마르코프 체인(Markov Chain)</a>에서도 한 번 다룬 적이 있습니다.</p><a id="more"></a>
 
 <p>사실 깃허브에 공개된 오픈소스를 그대로 사용하였습니다. sherjilozair님이 구현한 char-rnn-tensorflow 소스는 깃허브에 공개되어 있습니다.<br>
 <a target="_blank" rel="noopener" href="https://github.com/sherjilozair/char-rnn-tensorflow">https://github.com/sherjilozair/char-rnn-tensorflow</a></p>

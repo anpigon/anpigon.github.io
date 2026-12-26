@@ -52,15 +52,13 @@
   };
 </script>
 
-  <meta name="description" content="Design by @imrahelk안녕하세요. 안피곤입니다.Hooks는 리액트 v16.8에 도입되었습니다. Hooks를 사용하면 함수형 컴포넌트에서도 상태관리와 다양한 작업들을 할 수 있습니다. 이번에는 React에서 Apollo Hooks 를 사용하는 방법을 안내합니다.">
+  <meta name="description" content="Design by @imrahelk 안녕하세요. 안피곤입니다. Hooks는 리액트 v16.8에 도입되었습니다. Hooks를 사용하면 함수형 컴포넌트에서도 상태관리와 다양한 작업들을 할 수 있습니다. 이번에는 React에서 Apollo Hooks 를 사용하는 방법을…">
 <meta property="og:type" content="article">
 <meta property="og:title" content="[React] React Apollo Hooks 사용하기">
 <meta property="og:url" content="https://anpigon.github.io/whan/@anpigon/react-react-apollo-hooks">
 <meta property="og:site_name" content="안피곤님의 블로그">
-<meta property="og:description" content="Design by @imrahelk안녕하세요. 안피곤입니다.Hooks는 리액트 v16.8에 도입되었습니다. Hooks를 사용하면 함수형 컴포넌트에서도 상태관리와 다양한 작업들을 할 수 있습니다. 이번에는 React에서 Apollo Hooks 를 사용하는 방법을 안내합니다.">
+<meta property="og:description" content="Design by @imrahelk 안녕하세요. 안피곤입니다. Hooks는 리액트 v16.8에 도입되었습니다. Hooks를 사용하면 함수형 컴포넌트에서도 상태관리와 다양한 작업들을 할 수 있습니다. 이번에는 React에서 Apollo Hooks 를 사용하는 방법을…">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://cdn.steemitimages.com/DQmXtBYt3kXFAhrVjuGUGa5TQrgUZ2nL8npNsg67WYqZQ57/11A557AA-ADD4-484C-AD9E-FCD37D09C38B.jpeg">
-<meta property="og:image" content="https://cdn.steemitimages.com/DQmfS8dzQgRekWMnnKi4uqJDmctpTzViC3VuS8ZtaC8ZsX7/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202019-05-13%EF%BC%8520%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85A9%EF%BC%85E1%EF%BC%8584%EF%BC%8592%EF%BC%85E1%EF%BC%8585%EF%BC%85AE%EF%BC%85201.17.31.png">
 <meta property="article:published_time" content="2019-05-13T06:05:30.000Z">
 <meta property="article:modified_time" content="2021-08-14T10:47:06.076Z">
 <meta property="article:author" content="안피곤">
@@ -69,6 +67,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://cdn.steemitimages.com/DQmXtBYt3kXFAhrVjuGUGa5TQrgUZ2nL8npNsg67WYqZQ57/11A557AA-ADD4-484C-AD9E-FCD37D09C38B.jpeg">
 
+<meta property="og:image" content="https://cdn.steemitimages.com/DQmXtBYt3kXFAhrVjuGUGa5TQrgUZ2nL8npNsg67WYqZQ57/11A557AA-ADD4-484C-AD9E-FCD37D09C38B.jpeg">
 <link rel="canonical" href="https://anpigon.github.io/whan/@anpigon/react-react-apollo-hooks">
 
 
@@ -85,16 +84,7 @@
 
   <title>[React] React Apollo Hooks 사용하기 | 안피곤님의 블로그</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-20589042-10"></script>
-    <script pjax>
-      var host = window.location.hostname;
-      if (host !== "localhost" || !true) {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'UA-20589042-10');
-      }
-    </script>
+    <script async src="/js/analytics.js"></script>
 
 
 
@@ -133,6 +123,7 @@
 </noscript>
 
 <link rel="alternate" href="/atom.xml" title="안피곤님의 블로그" type="application/atom+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "[React] React Apollo Hooks 사용하기", "description": "Design by @imrahelk 안녕하세요. 안피곤입니다. Hooks는 리액트 v16.8에 도입되었습니다. Hooks를 사용하면 함수형 컴포넌트에서도 상태관리와 다양한 작업들을 할 수 있습니다. 이번에는 React에서 Apollo Hooks 를 사용하는 방법을…", "datePublished": "2019-05-13T15:05:30+09:00", "dateModified": "2021-08-14T19:47:06+09:00", "inLanguage": "ko", "url": "https://anpigon.github.io/whan/@anpigon/react-react-apollo-hooks", "mainEntityOfPage": "https://anpigon.github.io/whan/@anpigon/react-react-apollo-hooks", "author": {"@type": "Person", "name": "안피곤", "url": "https://anpigon.github.io/about/"}, "isPartOf": {"@type": "Blog", "name": "안피곤님의 블로그", "url": "https://anpigon.github.io/"}, "image": "https://cdn.steemitimages.com/DQmXtBYt3kXFAhrVjuGUGa5TQrgUZ2nL8npNsg67WYqZQ57/11A557AA-ADD4-484C-AD9E-FCD37D09C38B.jpeg", "keywords": ["React", "Apollo Hooks"]}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -150,7 +141,7 @@
         <span class="logo-line-after"><i></i></span>
       </a>
     </div>
-        <h1 class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</h1>
+        <p class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</p>
       
   </div>
 
@@ -257,9 +248,9 @@
       <meta itemprop="name" content="안피곤님의 블로그">
     </span>
       <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
+        <h1 class="post-title" itemprop="name headline">
           [React] React Apollo Hooks 사용하기
-        </h2>
+        </h1>
 
         <div class="post-meta">
             <span class="post-meta-item">
@@ -340,7 +331,7 @@
               </script>
             </div>
 
-        <p><img alt data-src="https://cdn.steemitimages.com/DQmXtBYt3kXFAhrVjuGUGa5TQrgUZ2nL8npNsg67WYqZQ57/11A557AA-ADD4-484C-AD9E-FCD37D09C38B.jpeg"><br>
+        <p><img alt="[React] React Apollo Hooks 사용하기 이미지 1" data-autoalt data-src="https://cdn.steemitimages.com/DQmXtBYt3kXFAhrVjuGUGa5TQrgUZ2nL8npNsg67WYqZQ57/11A557AA-ADD4-484C-AD9E-FCD37D09C38B.jpeg"><br>
 <sup><em>Design by @imrahelk</em></sup></p><hr><p>안녕하세요. 안피곤입니다.</p><p>Hooks는 리액트 v16.8에 도입되었습니다. Hooks를 사용하면 함수형 컴포넌트에서도 상태관리와 다양한 작업들을 할 수 있습니다. 이번에는 React에서 Apollo Hooks 를 사용하는 방법을 안내합니다.</p><a id="more"></a>
 
 
@@ -375,7 +366,7 @@
 <p><br><center>*</center><br></p>
 <p> </p>
 <p><strong>React + GraphQL + React Apollo Hooks</strong>를 사용하여 아래와 같은 사이트를 만들고 있습니다. 일단 컨셉만 잡아보았습니다.</p>
-<p><a href="https://anpigon.github.io/steemit-community/"><img alt data-src="https://cdn.steemitimages.com/DQmfS8dzQgRekWMnnKi4uqJDmctpTzViC3VuS8ZtaC8ZsX7/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202019-05-13%EF%BC%8520%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85A9%EF%BC%85E1%EF%BC%8584%EF%BC%8592%EF%BC%85E1%EF%BC%8585%EF%BC%85AE%EF%BC%85201.17.31.png"></a></p>
+<p><a href="https://anpigon.github.io/steemit-community/"><img alt="[React] React Apollo Hooks 사용하기 이미지 2" data-autoalt data-src="https://cdn.steemitimages.com/DQmfS8dzQgRekWMnnKi4uqJDmctpTzViC3VuS8ZtaC8ZsX7/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%858F%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8584%EF%BC%8585%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A3%EF%BC%85E1%EF%BC%8586%EF%BC%85BA%EF%BC%85202019-05-13%EF%BC%8520%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85A9%EF%BC%85E1%EF%BC%8584%EF%BC%8592%EF%BC%85E1%EF%BC%8585%EF%BC%85AE%EF%BC%85201.17.31.png"></a></p>
 <p><br>해피 코딩하세요~!</p>
 <hr>
 <center>![](https://steemitimages.com/400x0/https://cdn.steemitimages.com/DQmQmWhMN6zNrLmKJRKhvSScEgWZmpb8zCeE2Gray1krbv6/BC054B6E-6F73-46D0-88E4-C88EB8167037.jpeg)</center>

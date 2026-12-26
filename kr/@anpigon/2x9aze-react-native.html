@@ -52,15 +52,13 @@
   };
 </script>
 
-  <meta name="description" content="React Navigation의 Authentication flows 문서를 참고하여 작성되었습니다. 참고: https:&#x2F;&#x2F;reactnavigation.org&#x2F;docs&#x2F;en&#x2F;auth-flow.html  Authentication flows일반적인 인증 Flow은 다음과 같습니다.">
+  <meta name="description" content="React Navigation의 Authentication flows 문서를 참고하여 작성되었습니다. 참고: Authentication flows 일반적인 인증 Flow은 다음과 같습니다. 사용자가 앱을 실행합니다. 앱의 인증(로그인) 상태를 체크합니다. 유효한 인증…">
 <meta property="og:type" content="article">
 <meta property="og:title" content="[React Native] 인증(로그인) 상태에 따라 화면 분기하기">
 <meta property="og:url" content="https://anpigon.github.io/kr/@anpigon/2x9aze-react-native">
 <meta property="og:site_name" content="안피곤님의 블로그">
-<meta property="og:description" content="React Navigation의 Authentication flows 문서를 참고하여 작성되었습니다. 참고: https:&#x2F;&#x2F;reactnavigation.org&#x2F;docs&#x2F;en&#x2F;auth-flow.html  Authentication flows일반적인 인증 Flow은 다음과 같습니다.">
+<meta property="og:description" content="React Navigation의 Authentication flows 문서를 참고하여 작성되었습니다. 참고: Authentication flows 일반적인 인증 Flow은 다음과 같습니다. 사용자가 앱을 실행합니다. 앱의 인증(로그인) 상태를 체크합니다. 유효한 인증…">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/pBSMru9g-React20Native20Authentication20flows.png">
-<meta property="og:image" content="https://cdn.steemitimages.com/DQmaxpK74RYz3F8GyErm9Xg6Fp1RHDiA3XYeBzWRSSbcB6f/(null).2019-03-13%EF%BC%852000_28_36.gif">
 <meta property="article:published_time" content="2019-04-14T16:57:57.000Z">
 <meta property="article:modified_time" content="2021-08-14T10:47:06.072Z">
 <meta property="article:author" content="안피곤">
@@ -68,6 +66,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://files.steempeak.com/file/steempeak/anpigon/pBSMru9g-React20Native20Authentication20flows.png">
 
+<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/pBSMru9g-React20Native20Authentication20flows.png">
 <link rel="canonical" href="https://anpigon.github.io/kr/@anpigon/2x9aze-react-native">
 
 
@@ -84,16 +83,7 @@
 
   <title>[React Native] 인증(로그인) 상태에 따라 화면 분기하기 | 안피곤님의 블로그</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-20589042-10"></script>
-    <script pjax>
-      var host = window.location.hostname;
-      if (host !== "localhost" || !true) {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'UA-20589042-10');
-      }
-    </script>
+    <script async src="/js/analytics.js"></script>
 
 
 
@@ -132,6 +122,7 @@
 </noscript>
 
 <link rel="alternate" href="/atom.xml" title="안피곤님의 블로그" type="application/atom+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "[React Native] 인증(로그인) 상태에 따라 화면 분기하기", "description": "React Navigation의 Authentication flows 문서를 참고하여 작성되었습니다. 참고: Authentication flows 일반적인 인증 Flow은 다음과 같습니다. 사용자가 앱을 실행합니다. 앱의 인증(로그인) 상태를 체크합니다. 유효한 인증…", "datePublished": "2019-04-15T01:57:57+09:00", "dateModified": "2021-08-14T19:47:06+09:00", "inLanguage": "ko", "url": "https://anpigon.github.io/kr/@anpigon/2x9aze-react-native", "mainEntityOfPage": "https://anpigon.github.io/kr/@anpigon/2x9aze-react-native", "author": {"@type": "Person", "name": "안피곤", "url": "https://anpigon.github.io/about/"}, "isPartOf": {"@type": "Blog", "name": "안피곤님의 블로그", "url": "https://anpigon.github.io/"}, "image": "https://files.steempeak.com/file/steempeak/anpigon/pBSMru9g-React20Native20Authentication20flows.png", "keywords": ["React Native"]}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -149,7 +140,7 @@
         <span class="logo-line-after"><i></i></span>
       </a>
     </div>
-        <h1 class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</h1>
+        <p class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</p>
       
   </div>
 
@@ -256,9 +247,9 @@
       <meta itemprop="name" content="안피곤님의 블로그">
     </span>
       <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
+        <h1 class="post-title" itemprop="name headline">
           [React Native] 인증(로그인) 상태에 따라 화면 분기하기
-        </h2>
+        </h1>
 
         <div class="post-meta">
             <span class="post-meta-item">
@@ -341,7 +332,7 @@
 
         <p><img alt="React Native Authentication flows.png" data-src="https://files.steempeak.com/file/steempeak/anpigon/pBSMru9g-React20Native20Authentication20flows.png"></p><p>React Navigation의 <strong>Authentication flows</strong> 문서를 참고하여 작성되었습니다.</p><blockquote>
 <p>참고: <a target="_blank" rel="noopener" href="https://reactnavigation.org/docs/en/auth-flow.html">https://reactnavigation.org/docs/en/auth-flow.html</a></p>
-</blockquote><br><h1 id="authentication-flows"><a class="markdownIt-Anchor" href="#authentication-flows"></a> Authentication flows</h1><p>일반적인 인증 Flow은 다음과 같습니다.</p><a id="more"></a>
+</blockquote><br><h2 class="md-h1" id="authentication-flows"><a class="markdownIt-Anchor" href="#authentication-flows"></a> Authentication flows</h2><p>일반적인 인증 Flow은 다음과 같습니다.</p><a id="more"></a>
 
 
 
@@ -354,7 +345,7 @@
 <li>사용자가 로그아웃하면 인증 상태를 지우고 인증 화면으로 보냅니다.</li>
 </ol>
 <br>
-<h1 id="navigators-설정하기"><a class="markdownIt-Anchor" href="#navigators-설정하기"></a> Navigators 설정하기</h1>
+<h2 class="md-h1" id="navigators-설정하기"><a class="markdownIt-Anchor" href="#navigators-설정하기"></a> Navigators 설정하기</h2>
 <p><code>navigation/AppNavigator.js</code></p>
 <pre><code>import React from 'react';
 import ｛
@@ -425,7 +416,7 @@ class AuthLoadingScreen extends React.Component ｛
 <figure class="highlight scala"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br></pre></td><td class="code"><pre><span class="line">export <span class="keyword">default</span> <span class="class"><span class="keyword">class</span> <span class="title">SignInScreen</span> <span class="keyword">extends</span> <span class="title">Component</span> <span class="title">｛</span></span></span><br><span class="line"></span><br><span class="line">  <span class="comment">// (...)</span></span><br><span class="line"></span><br><span class="line">  <span class="comment">// 스팀커넥트 성공</span></span><br><span class="line">  _onSteemconnectSuccess = (tokens) =&gt; ｛</span><br><span class="line">    <span class="keyword">this</span>.setState(｛ modalVisible: <span class="literal">false</span> ｝, () =&gt; ｛</span><br><span class="line">      <span class="keyword">this</span>._signInAsync(tokens.access_token);</span><br><span class="line">    ｝);</span><br><span class="line">  ｝</span><br><span class="line"></span><br><span class="line">  <span class="comment">// 인증 정보 저장</span></span><br><span class="line">  _signInAsync = async (userToken) =&gt; ｛</span><br><span class="line">    await <span class="type">AsyncStorage</span>.setItem(<span class="symbol">&#x27;userToke</span>n&#x27;, userToken);</span><br><span class="line">    <span class="keyword">this</span>.props.navigation.navigate(<span class="symbol">&#x27;Ap</span>p&#x27;);</span><br><span class="line">  ｝;</span><br><span class="line"></span><br><span class="line">  render() ｛</span><br><span class="line">    <span class="comment">// (...)</span></span><br><span class="line">  ｝</span><br><span class="line">｝</span><br></pre></td></tr></table></figure>
 <p>로그인 화면은 &quot;<a target="_blank" rel="noopener" href="https://steemit.com/kr/@anpigon/react-native-steemconnect--1548595799187">스팀커넥트(Steemconnect) 로그인 만들기</a>&quot;에서 사용했던 코드를 가져왔습니다. 스팀 커넥트 로그인이 성공하면 <code>_signInAsync()</code> 함수에서 사용자 토큰을 <strong>localStorage</strong>에 저장합니다. 그리고 앱 기본 화면으로 이동합니다.</p>
 <p><br>아래는 샘플로 구현한 화면입니다.</p>
-<p><img alt data-src="https://cdn.steemitimages.com/DQmaxpK74RYz3F8GyErm9Xg6Fp1RHDiA3XYeBzWRSSbcB6f/(null).2019-03-13%EF%BC%852000_28_36.gif"></p>
+<p><img alt="[React Native] 인증(로그인) 상태에 따라 화면 분기하기 이미지 2" data-autoalt data-src="https://cdn.steemitimages.com/DQmaxpK74RYz3F8GyErm9Xg6Fp1RHDiA3XYeBzWRSSbcB6f/(null).2019-03-13%EF%BC%852000_28_36.gif"></p>
 <p><br>여기까지 읽어주셔서 감사합니다.</p>
 
 

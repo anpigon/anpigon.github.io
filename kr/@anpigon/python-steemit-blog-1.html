@@ -52,29 +52,13 @@
   };
 </script>
 
-  <meta name="description" content="안녕하세요. @anpigon입니다.이번에는 장고(Django)를 사용하여 **나만의 스팀잇 블로그 만들기**를 진행해 볼까 합니다. 장고는 파이썬 웹 어플래케이션 프레임워크입니다. 이번 포스트를 작성하기 위해서 장고 걸스 튜토리얼을 보고 공부하였습니다.이 시리즈는 개발 지식이 전혀 없는 분들도 쉽게 따라 할 수 있도록 진행할게요. 그리고 Pythonanyw">
+  <meta name="description" content="안녕하세요. @anpigon입니다. 이번에는 장고(Django)를 사용하여 **나만의 스팀잇 블로그 만들기**를 진행해 볼까 합니다. 장고는 파이썬 웹 어플래케이션 프레임워크입니다. 이번 포스트를 작성하기 위해서 장고 걸스 튜토리얼을 보고 공부하였습니다. 이 시리즈는…">
 <meta property="og:type" content="article">
 <meta property="og:title" content="[파이썬] 나만의 스팀잇 블로그 만들기 #1">
 <meta property="og:url" content="https://anpigon.github.io/kr/@anpigon/python-steemit-blog-1">
 <meta property="og:site_name" content="안피곤님의 블로그">
-<meta property="og:description" content="안녕하세요. @anpigon입니다.이번에는 장고(Django)를 사용하여 **나만의 스팀잇 블로그 만들기**를 진행해 볼까 합니다. 장고는 파이썬 웹 어플래케이션 프레임워크입니다. 이번 포스트를 작성하기 위해서 장고 걸스 튜토리얼을 보고 공부하였습니다.이 시리즈는 개발 지식이 전혀 없는 분들도 쉽게 따라 할 수 있도록 진행할게요. 그리고 Pythonanyw">
+<meta property="og:description" content="안녕하세요. @anpigon입니다. 이번에는 장고(Django)를 사용하여 **나만의 스팀잇 블로그 만들기**를 진행해 볼까 합니다. 장고는 파이썬 웹 어플래케이션 프레임워크입니다. 이번 포스트를 작성하기 위해서 장고 걸스 튜토리얼을 보고 공부하였습니다. 이 시리즈는…">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://imgur.com/T86bXj7.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/xDNjUFfH-2018-10-0100.19.24.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/xOqwHkUE-2018-10-0100.49.16.png">
-<meta property="og:image" content="https://imgur.com/whIFI0c.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/OT4vOsZU-2018-10-0100.23.58.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/lOVlIB0n-2018-10-0100.23.44.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/hpiqah6t-2018-10-0100.23.34.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/dWrIPt70-2018-10-0100.29.12.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/fTXDC2Lt-2018-10-0101.00.45.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/L9i3gbMB-2018-10-0100.32.28.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/NTmIa0nt-2018-10-0101.21.32.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/w4Dk6HeV-2018-10-0101.22.04.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/dDL5i8G2-2018-10-0101.22.32.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/NOOMUVxV-2018-10-0101.35.54.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/7mHwZnHT-2018-10-0101.37.22.png">
-<meta property="og:image" content="https://i.creativecommons.org/l/by-sa/4.0/88x31.png">
 <meta property="article:published_time" content="2018-10-01T03:48:12.000Z">
 <meta property="article:modified_time" content="2021-08-14T10:47:06.080Z">
 <meta property="article:author" content="안피곤">
@@ -83,6 +67,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://imgur.com/T86bXj7.png">
 
+<meta property="og:image" content="https://imgur.com/T86bXj7.png">
 <link rel="canonical" href="https://anpigon.github.io/kr/@anpigon/python-steemit-blog-1">
 
 
@@ -99,16 +84,7 @@
 
   <title>[파이썬] 나만의 스팀잇 블로그 만들기 #1 | 안피곤님의 블로그</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-20589042-10"></script>
-    <script pjax>
-      var host = window.location.hostname;
-      if (host !== "localhost" || !true) {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'UA-20589042-10');
-      }
-    </script>
+    <script async src="/js/analytics.js"></script>
 
 
 
@@ -147,6 +123,7 @@
 </noscript>
 
 <link rel="alternate" href="/atom.xml" title="안피곤님의 블로그" type="application/atom+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "[파이썬] 나만의 스팀잇 블로그 만들기 #1", "description": "안녕하세요. @anpigon입니다. 이번에는 장고(Django)를 사용하여 **나만의 스팀잇 블로그 만들기**를 진행해 볼까 합니다. 장고는 파이썬 웹 어플래케이션 프레임워크입니다. 이번 포스트를 작성하기 위해서 장고 걸스 튜토리얼을 보고 공부하였습니다. 이 시리즈는…", "datePublished": "2018-10-01T12:48:12+09:00", "dateModified": "2021-08-14T19:47:06+09:00", "inLanguage": "ko", "url": "https://anpigon.github.io/kr/@anpigon/python-steemit-blog-1", "mainEntityOfPage": "https://anpigon.github.io/kr/@anpigon/python-steemit-blog-1", "author": {"@type": "Person", "name": "안피곤", "url": "https://anpigon.github.io/about/"}, "isPartOf": {"@type": "Blog", "name": "안피곤님의 블로그", "url": "https://anpigon.github.io/"}, "image": "https://imgur.com/T86bXj7.png", "keywords": ["Python", "Django"]}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -164,7 +141,7 @@
         <span class="logo-line-after"><i></i></span>
       </a>
     </div>
-        <h1 class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</h1>
+        <p class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</p>
       
   </div>
 
@@ -271,9 +248,9 @@
       <meta itemprop="name" content="안피곤님의 블로그">
     </span>
       <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
+        <h1 class="post-title" itemprop="name headline">
           [파이썬] 나만의 스팀잇 블로그 만들기 #1
-        </h2>
+        </h1>
 
         <div class="post-meta">
             <span class="post-meta-item">
@@ -359,9 +336,9 @@
 
 <p><br>그럼 이제 시작합니다~!</p>
 <hr>
-<p><img alt data-src="https://imgur.com/T86bXj7.png"></p>
+<p><img alt="[파이썬] 나만의 스팀잇 블로그 만들기 #1 이미지 1" data-autoalt data-src="https://imgur.com/T86bXj7.png"></p>
 <hr><br>
-<h1 id="pythonanywhere-회원가입-하기"><a class="markdownIt-Anchor" href="#pythonanywhere-회원가입-하기"></a> Pythonanywhere 회원가입 하기</h1>
+<h2 class="md-h1" id="pythonanywhere-회원가입-하기"><a class="markdownIt-Anchor" href="#pythonanywhere-회원가입-하기"></a> Pythonanywhere 회원가입 하기</h2>
 <p><br><strong>Pythonanywhere</strong>를 이용하면 파이썬으로 만든 웹사이트를 무료로 호스팅 할 수 있다. 단, 무료로 계속 사용하려면 3개월마다 로그인하여 연장 신청을 해야 한다.</p>
 <p><img alt="pythonanywhere" data-src="https://files.steempeak.com/file/steempeak/anpigon/xDNjUFfH-2018-10-0100.19.24.png"></p>
 <ul>
@@ -373,7 +350,7 @@
 <p>그리고 회원 가입할 때 입력하는 <strong>username</strong>은 나중에 블로그 주소의 일부가 된다. 예를 들어 username이 anpigon이면 블로그 주소는 <code>anpigon.pythonanywhere.com</code> 이 된다. 아래 화면에서 Username에는 주소에 포함하고 싶은 이름을 입력한다.</p>
 <p><img alt="회원가입화면" data-src="https://imgur.com/whIFI0c.png"></p>
 <p><br><hr><br></p>
-<h1 id="web-생성하기"><a class="markdownIt-Anchor" href="#web-생성하기"></a> Web 생성하기</h1>
+<h2 class="md-h1" id="web-생성하기"><a class="markdownIt-Anchor" href="#web-생성하기"></a> Web 생성하기</h2>
 <p><br>상단메뉴에서 <em><strong>Web</strong></em> 을 클릭하여 Web 생성 페이지로 이동한다. 그리고 페이지 왼쪽에 보이는 <em><strong>Add a new web app</strong></em> 을 클릭한다. 아래 화면에서 <strong>Project Name</strong>에 입력하는 값은 앱 디렉토리의 경로가 된다. 예를 들어 <strong>username</strong>이 <em>anpigon</em>이고 <strong>project name</strong>이 <em>web</em>이면 디렉토리 경로는 <code>/home/anpigon/web/</code>이 된다.</p>
 <p><img alt="Project Name" data-src="https://files.steempeak.com/file/steempeak/anpigon/OT4vOsZU-2018-10-0100.23.58.png"></p>
 <p>다음 화면에서 파이썬 버전 **Python 3.7 (Django 2.1)**을 선택한다.</p>
@@ -385,7 +362,7 @@
 <p>브라우저에 아래 화면이 보인다면 web 생성에 성공한 것이다.</p>
 <p><img alt="화면" data-src="https://files.steempeak.com/file/steempeak/anpigon/fTXDC2Lt-2018-10-0101.00.45.png"></p>
 <p><br><hr><br></p>
-<h1 id="블로그-디자인-테마-업로드하기"><a class="markdownIt-Anchor" href="#블로그-디자인-테마-업로드하기"></a> 블로그 디자인 테마 업로드하기</h1>
+<h2 class="md-h1" id="블로그-디자인-테마-업로드하기"><a class="markdownIt-Anchor" href="#블로그-디자인-테마-업로드하기"></a> 블로그 디자인 테마 업로드하기</h2>
 <p><br>여기서는 초보자가 다루기 쉬운 <a target="_blank" rel="noopener" href="http://bootstrapk.com/">부트스트랩(bootstrap) UI 프레임워크</a>를 사용하였다. 부트스트랩은 무료이며 부트스트랩 기반으로 제공되는 무료 테마가 많이 있다.</p>
 <p>우리는 <a target="_blank" rel="noopener" href="https://startbootstrap.com/template-categories/blogs/">startbootstrap</a>에서 제공하는 <strong>Clean Blog 테마</strong>를 사용할 것이다. 우선 Clean Blog 테마 파일을 다운로드한다.</p>
 <p><img alt="startbootstrap" data-src="https://files.steempeak.com/file/steempeak/anpigon/L9i3gbMB-2018-10-0100.32.28.png"></p>
@@ -399,13 +376,13 @@
 <p>압축을 풀기 위해 콘솔창에 아래 명령어를 입력한다. 여기서는 프로젝트명이 web이라서 <code>cd web/static</code>를 입력하였다.</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">$ <span class="built_in">cd</span> web/static</span><br><span class="line">$ unzip startbootstrap-clean-blog-gh-pages.zip</span><br><span class="line">$ mv startbootstrap-clean-blog-gh-pages/* ./</span><br><span class="line">$ rm -r startbootstrap-clean-blog-gh-pages*</span><br></pre></td></tr></table></figure>
 <p><br>압축을 풀고 나서 다시 <strong>Files 페이지</strong>로 가보면 zip 파일의 압축이 풀려있는 것을 확인 할 수 있다.</p>
-<p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/NOOMUVxV-2018-10-0101.35.54.png"></p>
+<p><img alt="[파이썬] 나만의 스팀잇 블로그 만들기 #1 이미지 14" data-autoalt data-src="https://files.steempeak.com/file/steempeak/anpigon/NOOMUVxV-2018-10-0101.35.54.png"></p>
 <p>업로드한 테마를 확인하기 위해서 브라우저에 아래 URL을 입력해보자. 접속 URL은 사용자마다 다르므로, 본인의 URL로 접속하길 바란다.</p>
 <ul>
 <li><strong>URL</strong>: <a target="_blank" rel="noopener" href="http://anpigon.pythonanywhere.com/static/index.html">http://anpigon.pythonanywhere.com/static/index.html</a></li>
 </ul>
 <p><br>아래와 같은 화면이 보인다면 성공이다.</p>
-<p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/7mHwZnHT-2018-10-0101.37.22.png"></p>
+<p><img alt="[파이썬] 나만의 스팀잇 블로그 만들기 #1 이미지 15" data-autoalt data-src="https://files.steempeak.com/file/steempeak/anpigon/7mHwZnHT-2018-10-0101.37.22.png"></p>
 <p><br><hr><br></p>
 <p>다음 시간에는 나의 스팀잇 글 목록을 보여주는 페이지를 개발할 예정입니다. 반응이 좋으면 빠른 시일내에 다음 강좌를 올리도록 하겠습니다.</p>
 <p>그리고 <code>kr-dev</code>에 개발 관련 글을 올리는 뉴비분들은 제가 꾸준히 보팅해드리도록 하겠습니다. 저에게 보팅을 약 2000번 정도 받으면 원활한 활동에 필요하다는 100SP를 모을 수 있을 거에요.ㅋ</p>

@@ -14,3 +14,8 @@
 ## Optional
 
 - [Blog](https://anpigon.github.io/): posts in Korean, mostly about software development and books
+- [About the author](https://anpigon.github.io/about/): who anpigon is, in Korean
+- [All posts by date](https://anpigon.github.io/archives/): the blog archive
+- [Categories](https://anpigon.github.io/categories/): the blog by topic
+- [Feed](https://anpigon.github.io/atom.xml): Atom feed of the blog
+- [Sitemap](https://anpigon.github.io/sitemap.xml): the address of every post
