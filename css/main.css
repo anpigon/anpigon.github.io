@@ -2741,3 +2741,8 @@ ul.breadcrumb li + li:last-child {
     margin: 8px 0 0;
   }
 }
+
+/* SEO: heading tags changed, look unchanged */
+.posts-expand h1.post-title { font-size: 1.375em; }
+.post-body h2.md-h1, .post-body h2[data-md-h1] { font-size: 1.5em; padding-top: 0; }
+p.site-subtitle { font-family: 'Noto Serif KR', 'Lato', "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.5; }

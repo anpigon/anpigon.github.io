@@ -52,23 +52,22 @@
   };
 </script>
 
-  <meta name="description" content="이번에는 이더리움 멀티시그 지갑 컨트랙트를 이용하여 송금하는 것을 알아봅니다.이더리움 멀티시그 지갑 컴트랙트 배포 방법은 이전글을 참고바랍니다. 이더리움 멀티시그 지갑 컨트랙트 배포하기  컨트랙트에 이더 송금하기멀티시그 지갑 컨트랙트에서 이더를 송금하기 위해서는 우선 컨트랙트에 잔액이 있어야 합니다. 그래서 컨트랙트 주소로 0.1 ether를 송금하여 컨트">
+  <meta name="description" content="이번에는 이더리움 멀티시그 지갑 컨트랙트를 이용하여 송금하는 것을 알아봅니다. 이더리움 멀티시그 지갑 컴트랙트 배포 방법은 이전글을 참고바랍니다. 이더리움 멀티시그 지갑 컨트랙트 배포하기 컨트랙트에 이더 송금하기 멀티시그 지갑 컨트랙트에서 이더를 송금하기 위해서는…">
 <meta property="og:type" content="article">
 <meta property="og:title" content="이더리움 멀티시그 지갑 컨트랙트에서 송금하기">
-<meta property="og:url" content="https://anpigon.github.io/%EA%B0%9C%EB%B0%9C%20%EC%9D%B4%EC%95%BC%EA%B8%B0/%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8/2018-6-28-ethereum-multisig-wallet-contract-use/index.html">
+<meta property="og:url" content="https://anpigon.github.io/%EA%B0%9C%EB%B0%9C%20%EC%9D%B4%EC%95%BC%EA%B8%B0/%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8/2018-6-28-ethereum-multisig-wallet-contract-use/">
 <meta property="og:site_name" content="안피곤님의 블로그">
-<meta property="og:description" content="이번에는 이더리움 멀티시그 지갑 컨트랙트를 이용하여 송금하는 것을 알아봅니다.이더리움 멀티시그 지갑 컴트랙트 배포 방법은 이전글을 참고바랍니다. 이더리움 멀티시그 지갑 컨트랙트 배포하기  컨트랙트에 이더 송금하기멀티시그 지갑 컨트랙트에서 이더를 송금하기 위해서는 우선 컨트랙트에 잔액이 있어야 합니다. 그래서 컨트랙트 주소로 0.1 ether를 송금하여 컨트">
+<meta property="og:description" content="이번에는 이더리움 멀티시그 지갑 컨트랙트를 이용하여 송금하는 것을 알아봅니다. 이더리움 멀티시그 지갑 컴트랙트 배포 방법은 이전글을 참고바랍니다. 이더리움 멀티시그 지갑 컨트랙트 배포하기 컨트랙트에 이더 송금하기 멀티시그 지갑 컨트랙트에서 이더를 송금하기 위해서는…">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://anpigon.github.io/images/multisig_contract_2_1.png">
-<meta property="og:image" content="https://anpigon.github.io/images/multisig_contract_2_2.png">
 <meta property="article:published_time" content="2018-06-27T15:00:00.000Z">
 <meta property="article:modified_time" content="2021-08-14T10:47:06.080Z">
 <meta property="article:author" content="안피곤">
 <meta property="article:tag" content="블록체인">
 <meta property="article:tag" content="이더리움">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://anpigon.github.io/images/multisig_contract_2_1.png">
+<meta name="twitter:image" content="https://anpigon.github.io/images/me.jpg">
 
+<meta property="og:image" content="https://anpigon.github.io/images/me.jpg">
 <link rel="canonical" href="https://anpigon.github.io/%EA%B0%9C%EB%B0%9C%20%EC%9D%B4%EC%95%BC%EA%B8%B0/%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8/2018-6-28-ethereum-multisig-wallet-contract-use/">
 
 
@@ -85,16 +84,7 @@
 
   <title>이더리움 멀티시그 지갑 컨트랙트에서 송금하기 | 안피곤님의 블로그</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-20589042-10"></script>
-    <script pjax>
-      var host = window.location.hostname;
-      if (host !== "localhost" || !true) {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'UA-20589042-10');
-      }
-    </script>
+    <script async src="/js/analytics.js"></script>
 
 
 
@@ -133,6 +123,7 @@
 </noscript>
 
 <link rel="alternate" href="/atom.xml" title="안피곤님의 블로그" type="application/atom+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "이더리움 멀티시그 지갑 컨트랙트에서 송금하기", "description": "이번에는 이더리움 멀티시그 지갑 컨트랙트를 이용하여 송금하는 것을 알아봅니다. 이더리움 멀티시그 지갑 컴트랙트 배포 방법은 이전글을 참고바랍니다. 이더리움 멀티시그 지갑 컨트랙트 배포하기 컨트랙트에 이더 송금하기 멀티시그 지갑 컨트랙트에서 이더를 송금하기 위해서는…", "datePublished": "2018-06-28T00:00:00+09:00", "dateModified": "2021-08-14T19:47:06+09:00", "inLanguage": "ko", "url": "https://anpigon.github.io/%EA%B0%9C%EB%B0%9C%20%EC%9D%B4%EC%95%BC%EA%B8%B0/%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8/2018-6-28-ethereum-multisig-wallet-contract-use/", "mainEntityOfPage": "https://anpigon.github.io/%EA%B0%9C%EB%B0%9C%20%EC%9D%B4%EC%95%BC%EA%B8%B0/%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8/2018-6-28-ethereum-multisig-wallet-contract-use/", "author": {"@type": "Person", "name": "안피곤", "url": "https://anpigon.github.io/about/"}, "isPartOf": {"@type": "Blog", "name": "안피곤님의 블로그", "url": "https://anpigon.github.io/"}, "keywords": ["블록체인", "이더리움"]}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -150,7 +141,7 @@
         <span class="logo-line-after"><i></i></span>
       </a>
     </div>
-        <h1 class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</h1>
+        <p class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</p>
       
   </div>
 
@@ -257,9 +248,9 @@
       <meta itemprop="name" content="안피곤님의 블로그">
     </span>
       <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
+        <h1 class="post-title" itemprop="name headline">
           이더리움 멀티시그 지갑 컨트랙트에서 송금하기
-        </h2>
+        </h1>
 
         <div class="post-meta">
             <span class="post-meta-item">
@@ -354,9 +345,9 @@
 <p>트래잭션과 잔액은 아래 사이트에서 확인가능합니다.</p>
 <p><a target="_blank" rel="noopener" href="https://ropsten.etherscan.io/address/0x57FC45cc929f84eC95cd6C6903bBcA8d1164d0B3">https://ropsten.etherscan.io/</a></p>
 <p>아래 화면은 아직 채굴전이라서 트랜잭션이 아직 pending 상태이고, 컨트랙트 잔액이 0 Ether 입니다.</p>
-<p><img alt data-src="/images/multisig_contract_2_1.png"></p>
+<p><img alt="이더리움 멀티시그 지갑 컨트랙트에서 송금하기 이미지 1" data-autoalt data-src="/images/multisig_contract_2_1.png"></p>
 <p>채굴이 되어 트랜잭션이 블록에 포함되면, 트랜잭션 상태가 바뀌고 컨트랙트가 0.1 Ether를 가지고 있는 것을 확인할 수 있습니다.</p>
-<p><img alt data-src="/images/multisig_contract_2_2.png"></p>
+<p><img alt="이더리움 멀티시그 지갑 컨트랙트에서 송금하기 이미지 2" data-autoalt data-src="/images/multisig_contract_2_2.png"></p>
 <h2 id="컨트랙트-멀티시그-함수-호출하기"><a class="markdownIt-Anchor" href="#컨트랙트-멀티시그-함수-호출하기"></a> 컨트랙트 멀티시그 함수 호출하기</h2>
 <p>이제 컨트랙트에 들어있는 0.1 ether를 멀티시그를 이용하여 송금해보겠습니다. 아래 코드에 보이는  <code>abiDefinition</code>에는 컨트랙트 소스를 컴파일해서 나온 abi 데이터를 사용합니다.</p>
 <figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">var</span> abiDefinition = &#123; <span class="comment">/* 컨트랙트 abi 데이터 */</span> &#125;;</span><br><span class="line"><span class="keyword">var</span> contract = web3.eth.contract(abiDefinition).at(contractAddress);</span><br><span class="line"></span><br><span class="line"><span class="comment">// 1. 컨트랙트 실행하기 위한 데이터 생성 </span></span><br><span class="line"><span class="keyword">var</span> destination = <span class="string">&#x27;&lt;ehter를 수신받는 address&gt;&#x27;</span>;</span><br><span class="line"><span class="keyword">var</span> value = web3.toWei(<span class="keyword">new</span> BigNumber(<span class="number">0.01</span>), <span class="string">&#x27;ether&#x27;</span>);</span><br><span class="line"><span class="keyword">var</span> data = <span class="string">&#x27;0x&#x27;</span>;</span><br><span class="line"><span class="keyword">var</span> sigs = createSigs(signers, contract.address, nonce, destination, value, <span class="string">&#x27;0x&#x27;</span>)</span><br><span class="line"><span class="keyword">var</span> txInputData = contract.execute.getData(sigs.sigV, sigs.sigR, sigs.sigS, destination, web3.toHex(value), ata);</span><br><span class="line"></span><br><span class="line"><span class="comment">// 2. 트랙잭션 데이터 생성 </span></span><br><span class="line"><span class="keyword">var</span> tx = <span class="keyword">new</span> ethTx(&#123; </span><br><span class="line">  <span class="attr">nonce</span>: web3.toHex(nonce), </span><br><span class="line">  <span class="attr">to</span>: contract.address, </span><br><span class="line">  <span class="attr">gasPrice</span>: web3.toHex(<span class="number">1</span>), </span><br><span class="line">  <span class="attr">gasLimit</span>: web3.toHex(<span class="number">3000000</span>),</span><br><span class="line">  <span class="attr">data</span>: txInputData, </span><br><span class="line">  <span class="attr">chainId</span>: <span class="number">3</span>, <span class="comment">//네트워크 ID(3=Ropsten Tesetnet) </span></span><br><span class="line">&#125;); </span><br><span class="line"></span><br><span class="line"><span class="comment">// 3. 트랜잭션 서명하기 </span></span><br><span class="line">tx.sign(privateKey); </span><br><span class="line"></span><br><span class="line"><span class="comment">// 4. 트랜잭션 전송하기 </span></span><br><span class="line">web3.eth.sendRawTransaction(<span class="string">&#x27;0x&#x27;</span> + tx.serialize().toString(<span class="string">&#x27;hex&#x27;</span>), <span class="function"><span class="keyword">function</span>(<span class="params">err, txId</span>) </span>&#123; </span><br><span class="line">  <span class="keyword">if</span> (!err) &#123; 		</span><br><span class="line">    <span class="built_in">console</span>.log(<span class="string">&#x27;txId: &#x27;</span>, txId); <span class="comment">// 트랜잭션ID값 </span></span><br><span class="line">  &#125; </span><br><span class="line">&#125;);</span><br></pre></td></tr></table></figure>

@@ -52,17 +52,13 @@
   };
 </script>
 
-  <meta name="description" content="안녕하세요. @anpigon 입니다.추석 연휴 기간 동안 스팀잇을 대신 관리해주는 봇이 있으면 좋겠다는 생각을 했습니다. 그래서 “댓글에 자동으로 답변해주는 봇이 있으면 어떨까?” 하는 생각에 만들어 보았습니다. 우선 댓글 자동 답변 봇을 구현하기 전에 챗봇에 대해서 짧게 이야기하고 시작하겠습니다.">
+  <meta name="description" content="안녕하세요. @anpigon 입니다. 추석 연휴 기간 동안 스팀잇을 대신 관리해주는 봇이 있으면 좋겠다는 생각을 했습니다. 그래서 “댓글에 자동으로 답변해주는 봇이 있으면 어떨까?” 하는 생각에 만들어 보았습니다. 우선 댓글 자동 답변 봇을 구현하기 전에 챗봇에…">
 <meta property="og:type" content="article">
 <meta property="og:title" content="[Steem Project #2] 댓글 자동 답변봇">
 <meta property="og:url" content="https://anpigon.github.io/kr/@anpigon/steem-project-2">
 <meta property="og:site_name" content="안피곤님의 블로그">
-<meta property="og:description" content="안녕하세요. @anpigon 입니다.추석 연휴 기간 동안 스팀잇을 대신 관리해주는 봇이 있으면 좋겠다는 생각을 했습니다. 그래서 “댓글에 자동으로 답변해주는 봇이 있으면 어떨까?” 하는 생각에 만들어 보았습니다. 우선 댓글 자동 답변 봇을 구현하기 전에 챗봇에 대해서 짧게 이야기하고 시작하겠습니다.">
+<meta property="og:description" content="안녕하세요. @anpigon 입니다. 추석 연휴 기간 동안 스팀잇을 대신 관리해주는 봇이 있으면 좋겠다는 생각을 했습니다. 그래서 “댓글에 자동으로 답변해주는 봇이 있으면 어떨까?” 하는 생각에 만들어 보았습니다. 우선 댓글 자동 답변 봇을 구현하기 전에 챗봇에…">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://i.imgur.com/tYAm1Lc.jpg">
-<meta property="og:image" content="https://imgur.com/e04Xmwn.png">
-<meta property="og:image" content="https://imgur.com/9s0si1E.png">
-<meta property="og:image" content="https://i.imgur.com/gA0Iojt.png">
 <meta property="article:published_time" content="2018-09-20T21:37:45.000Z">
 <meta property="article:modified_time" content="2021-08-14T10:47:06.080Z">
 <meta property="article:author" content="안피곤">
@@ -73,6 +69,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://i.imgur.com/tYAm1Lc.jpg">
 
+<meta property="og:image" content="https://i.imgur.com/tYAm1Lc.jpg">
 <link rel="canonical" href="https://anpigon.github.io/kr/@anpigon/steem-project-2">
 
 
@@ -89,16 +86,7 @@
 
   <title>[Steem Project #2] 댓글 자동 답변봇 | 안피곤님의 블로그</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-20589042-10"></script>
-    <script pjax>
-      var host = window.location.hostname;
-      if (host !== "localhost" || !true) {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'UA-20589042-10');
-      }
-    </script>
+    <script async src="/js/analytics.js"></script>
 
 
 
@@ -137,6 +125,7 @@
 </noscript>
 
 <link rel="alternate" href="/atom.xml" title="안피곤님의 블로그" type="application/atom+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "[Steem Project #2] 댓글 자동 답변봇", "description": "안녕하세요. @anpigon 입니다. 추석 연휴 기간 동안 스팀잇을 대신 관리해주는 봇이 있으면 좋겠다는 생각을 했습니다. 그래서 “댓글에 자동으로 답변해주는 봇이 있으면 어떨까?” 하는 생각에 만들어 보았습니다. 우선 댓글 자동 답변 봇을 구현하기 전에 챗봇에…", "datePublished": "2018-09-21T06:37:45+09:00", "dateModified": "2021-08-14T19:47:06+09:00", "inLanguage": "ko", "url": "https://anpigon.github.io/kr/@anpigon/steem-project-2", "mainEntityOfPage": "https://anpigon.github.io/kr/@anpigon/steem-project-2", "author": {"@type": "Person", "name": "안피곤", "url": "https://anpigon.github.io/about/"}, "isPartOf": {"@type": "Blog", "name": "안피곤님의 블로그", "url": "https://anpigon.github.io/"}, "image": "https://i.imgur.com/tYAm1Lc.jpg", "keywords": ["스팀잇", "자동화", "steemit", "챗봇"]}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -154,7 +143,7 @@
         <span class="logo-line-after"><i></i></span>
       </a>
     </div>
-        <h1 class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</h1>
+        <p class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</p>
       
   </div>
 
@@ -261,9 +250,9 @@
       <meta itemprop="name" content="안피곤님의 블로그">
     </span>
       <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
+        <h1 class="post-title" itemprop="name headline">
           [Steem Project #2] 댓글 자동 답변봇
-        </h2>
+        </h1>
 
         <div class="post-meta">
             <span class="post-meta-item">
@@ -344,11 +333,11 @@
               </script>
             </div>
 
-        <p><img alt data-src="https://i.imgur.com/tYAm1Lc.jpg"></p><p>안녕하세요. @anpigon 입니다.</p><p>추석 연휴 기간 동안 스팀잇을 대신 관리해주는 봇이 있으면 좋겠다는 생각을 했습니다. 그래서 “댓글에 자동으로 답변해주는 봇이 있으면 어떨까?” 하는 생각에 만들어 보았습니다. 우선 댓글 자동 답변 봇을 구현하기 전에 챗봇에 대해서 짧게 이야기하고 시작하겠습니다.</p><a id="more"></a>
+        <p><img alt="[Steem Project #2] 댓글 자동 답변봇 이미지 1" data-autoalt data-src="https://i.imgur.com/tYAm1Lc.jpg"></p><p>안녕하세요. @anpigon 입니다.</p><p>추석 연휴 기간 동안 스팀잇을 대신 관리해주는 봇이 있으면 좋겠다는 생각을 했습니다. 그래서 “댓글에 자동으로 답변해주는 봇이 있으면 어떨까?” 하는 생각에 만들어 보았습니다. 우선 댓글 자동 답변 봇을 구현하기 전에 챗봇에 대해서 짧게 이야기하고 시작하겠습니다.</p><a id="more"></a>
 
 
 <p><br><hr><br></p>
-<h1 id="챗봇chat-bot"><a class="markdownIt-Anchor" href="#챗봇chat-bot"></a> 챗봇(Chat Bot)</h1>
+<h2 class="md-h1" id="챗봇chat-bot"><a class="markdownIt-Anchor" href="#챗봇chat-bot"></a> 챗봇(Chat Bot)</h2>
 <p>챗봇을 크게 두 종류로 구분하면 데이터를 직접 입력하여 구현하는 지도학습 방식과 스스로 학습하는 비지도학습 방식이 있다. 지도학습에는 대표적으로 심심이와 뱅킹 4대 챗봇(KB 리브똑똑, 신한 쏠 챗봇, 우리 위비톡, KEB 하나톡)이 있다. 그리고 비지도학습에는 대표적으로 2016년 큰이슈가 되었던 마이크로소프트의 <a target="_blank" rel="noopener" href="https://namu.wiki/w/%EF%BC%85ED%EF%BC%8585%EF%BC%858C%EF%BC%85EC%EF%BC%859D%EF%BC%85B4(%EF%BC%85EC%EF%BC%859D%EF%BC%85B8%EF%BC%85EA%EF%BC%85B3%EF%BC%85B5%EF%BC%85EC%EF%BC%85A7%EF%BC%8580%EF%BC%85EB%EF%BC%858A%EF%BC%85A5)">테이</a>와 현재는 일본 마이크로소프트에서 개발한 <a target="_blank" rel="noopener" href="https://www.rinna.jp">린나</a>가 있다. 그리고 구현 방식에 따라서 더 세분화할 수도 있다. 최근 트렌드는  규칙 기반(Rule-base)과 딥러닝을 혼용하는 하이브리드방식을 많이 사용하는 것 같다.</p>
 <p>우리는 챗봇 엔진을 직접 구현할 필요가 없다. 인공지능으로 유명한 기업에서 챗봇을 쉽게 개발할 수 있는 플랫폼을 서비스하고 있기 때문이다. 게다가 무료 서비스도 제공하고 있다. 대표적으로 타로챗봇으로 유명해진 <a target="_blank" rel="noopener" href="https://chatfuel.com/">Chatfuel</a>과 구글의 <a target="_blank" rel="noopener" href="https://dialogflow.com/">Dialogflow</a>,  IBM의 <a target="_blank" rel="noopener" href="https://watson-conversation.ng.bluemix.net/">왓슨 컨버세이션</a>, 아마존의 <a target="_blank" rel="noopener" href="https://aws.amazon.com/ko/lex/">알렉사</a>,  LG CNS의 <a target="_blank" rel="noopener" href="https://danbee.ai/">단비</a> 등등이 있다.</p>
 <br>
@@ -369,32 +358,32 @@
 <p><br><hr><br></p>
 <h3 id="dialogflow에서-봇-생성하기"><a class="markdownIt-Anchor" href="#dialogflow에서-봇-생성하기"></a> Dialogflow에서 봇 생성하기</h3>
 <p>메뉴에서 <strong>Create new agent</strong>를 선택한다. 그리고 봇 이름(Agent name)을 입력한다. 기본 언어(Default Language)에서 원하는 언어를 선택한다. <strong>CREAET</strong> 버튼을 누르고 잠시 기다리면 봇 생성이 완료된다.</p>
-<p><img alt data-src="https://imgur.com/e04Xmwn.png"></p>
+<p><img alt="[Steem Project #2] 댓글 자동 답변봇 이미지 2" data-autoalt data-src="https://imgur.com/e04Xmwn.png"></p>
 <br>
 <h3 id="인텐트-등록하기"><a class="markdownIt-Anchor" href="#인텐트-등록하기"></a> 인텐트 등록하기</h3>
 <p>봇을 생성하고 인텐트(Intents) 메뉴에 들어가면 기본적으로 2개의 인텐트가 샘플로 등록되어있다. <strong>Default Fallback Intent</strong>는 사용자의 의도 분석에 실패한 경우 해당 인텐트에 정의된 응답을 반환한다. 그리고 <strong>Default Welcome Intent</strong>에 들어가보면 <q>안녕</q>, <q>반가워</q> 처럼 인삿말이 정의되어있다. 인텐트를 추가하고 싶으면 <strong>CREATE INTENT</strong> 버튼을 누르면 된다.</p>
-<p><img alt data-src="https://imgur.com/9s0si1E.png"></p>
+<p><img alt="[Steem Project #2] 댓글 자동 답변봇 이미지 3" data-autoalt data-src="https://imgur.com/9s0si1E.png"></p>
 <blockquote>
 <p>저도 <strong>Dialogflow</strong>는 익숙하지 않아서 쉽게 설명하기가 어렵습니다. <strong>Dialogflow</strong>의 자세한 사용방법은 <a target="_blank" rel="noopener" href="https://dialogflow.com/docs/">https://dialogflow.com/docs/</a> 문서를 참고하시기 바랍니다.</p>
 </blockquote>
 <p><br><hr><br></p>
-<h1 id="스팀잇-댓글-자동-응답봇-구현하기"><a class="markdownIt-Anchor" href="#스팀잇-댓글-자동-응답봇-구현하기"></a> 스팀잇 댓글 자동 응답봇 구현하기</h1>
+<h2 class="md-h1" id="스팀잇-댓글-자동-응답봇-구현하기"><a class="markdownIt-Anchor" href="#스팀잇-댓글-자동-응답봇-구현하기"></a> 스팀잇 댓글 자동 응답봇 구현하기</h2>
 <p>이제 자바스크립트로 댓글 자동 응답봇을 구현해보자.</p>
 <br>
 <h3 id="dialogflow-api-연동하기"><a class="markdownIt-Anchor" href="#dialogflow-api-연동하기"></a> Dialogflow API 연동하기</h3>
 <p>API연동에 필요한 <strong>Client Access Token</strong> 키는 Agent 설정 페이지에서 확인 할 수 있다.</p>
-<p><img alt data-src="https://i.imgur.com/gA0Iojt.png"></p>
+<p><img alt="[Steem Project #2] 댓글 자동 답변봇 이미지 4" data-autoalt data-src="https://i.imgur.com/gA0Iojt.png"></p>
 <p><br>아래와 같이 <code>dialogflow()</code> 함수를 구현한다.</p>
 <figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">const</span> axios = <span class="built_in">require</span>(<span class="string">&#x27;axios&#x27;</span>);</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="keyword">function</span> <span class="title">dialogflow</span>(<span class="params">id, text</span>) ｛</span></span><br><span class="line"><span class="function">    <span class="title">const</span> <span class="title">url</span> = &#x27;<span class="title">https</span>://<span class="title">api</span>.<span class="title">dialogflow</span>.<span class="title">com</span>/<span class="title">v1</span>/<span class="title">query</span>?<span class="title">v</span>=20150910&#x27;</span>;</span><br><span class="line">    <span class="keyword">const</span> clientAccessToken = <span class="string">&#x27;dialogflow 액세스키는 여기에&#x27;</span>;</span><br><span class="line">    <span class="keyword">const</span> headers = ｛</span><br><span class="line">        <span class="string">&#x27;Content-Type&#x27;</span>: <span class="string">&#x27;application/json; charset=utf-8&#x27;</span>,</span><br><span class="line">        <span class="string">&#x27;Authorization&#x27;</span>: <span class="string">`Bearer $｛clientAccessToken｝`</span></span><br><span class="line">    ｝</span><br><span class="line">    <span class="keyword">const</span> query = ｛</span><br><span class="line">        <span class="string">&#x27;sessionId&#x27;</span> : id,</span><br><span class="line">        <span class="string">&#x27;query&#x27;</span> : text,</span><br><span class="line">        <span class="string">&#x27;lang&#x27;</span>: <span class="string">&#x27;ko&#x27;</span></span><br><span class="line">    ｝</span><br><span class="line">    <span class="keyword">return</span> axios.post(url, query, ｛ headers: headers ｝).then(<span class="function">(<span class="params">｛ data ｝</span>) =&gt;</span> ｛</span><br><span class="line">      <span class="keyword">if</span>(data.status.code === <span class="number">200</span>) ｛</span><br><span class="line">        <span class="keyword">return</span> data.result.fulfillment.speech;</span><br><span class="line">      ｝</span><br><span class="line">      <span class="keyword">throw</span> <span class="keyword">new</span> <span class="built_in">Error</span>(data);</span><br><span class="line">    ｝);</span><br><span class="line">｝ </span><br></pre></td></tr></table></figure>
 <p><br><code>dialogflow()</code>함수에 **‘안녕’**을 입력하여 테스트 해보자. 그럼 Welcome 인텐트에 정의되어 있는 응답을 출력하는 것을 확인 할 수 있다.</p>
 <figure class="highlight stylus"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="function"><span class="title">dialogflow</span><span class="params">(<span class="string">&#x27;anpigon&#x27;</span>, <span class="string">&#x27;안녕&#x27;</span>)</span></span><span class="selector-class">.then</span>(r =&gt; console<span class="selector-class">.log</span>(r))</span><br><span class="line"><span class="comment">// 안녕!</span></span><br></pre></td></tr></table></figure>
 <br>
-<h1 id="댓글-모니터링-하기"><a class="markdownIt-Anchor" href="#댓글-모니터링-하기"></a> 댓글 모니터링 하기</h1>
+<h2 class="md-h1" id="댓글-모니터링-하기"><a class="markdownIt-Anchor" href="#댓글-모니터링-하기"></a> 댓글 모니터링 하기</h2>
 <p><strong>steemjs</strong>는 오퍼레이션을 모니터링 할 수 있는 <code>streamOperations()</code> 함수를 제공하고 있다. <strong>streamOperations</strong> 함수는 발생하는 모든 오퍼레이션을 모니터링한다. 그 오퍼레이션 중에서 <code>opcode</code>가 <strong>comment</strong>이고 <code>title</code>가 빈 값이 면 댓글이라고 보면된다.</p>
 <p>그러나 발생하는 댓글 중에서 내가 작성한 글(<code>parent_author === username</code>)에 등록된 댓글만 확인하도록 한다. 명심해야 할 것은 자동응답봇이 댓글달고 자기가 등록한 댓글에 또 댓글달고 또 댓글… 댓글… 이런 꼴을 보지 않으려면 <code>author !== username</code> 조건을 반드시 넣어줘야 한다.</p>
 <figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line">steem.api.streamOperations(<span class="function">(<span class="params">err, [opcode, op]</span>) =&gt;</span> ｛</span><br><span class="line">  <span class="keyword">if</span>(!err &amp;&amp; opcode === <span class="string">&#x27;comment&#x27;</span> &amp;&amp; op.title === <span class="string">&#x27;&#x27;</span>) ｛</span><br><span class="line">    <span class="keyword">const</span> ｛ parent_author, parent_permlink, author, permlink, body｝ = op;    </span><br><span class="line">    <span class="keyword">if</span>(parent_author === username &amp;&amp; author !== username) ｛</span><br><span class="line">      <span class="built_in">console</span>.log(<span class="string">`댓글: $｛body｝ by @$｛author｝`</span>);    </span><br><span class="line">    ｝      </span><br><span class="line">  ｝    </span><br><span class="line">｝);</span><br></pre></td></tr></table></figure>
 <br>
-<h1 id="최종-소스"><a class="markdownIt-Anchor" href="#최종-소스"></a> 최종 소스</h1>
+<h2 class="md-h1" id="최종-소스"><a class="markdownIt-Anchor" href="#최종-소스"></a> 최종 소스</h2>
 <p>자바스크립트로 구현된 최종 코드는 다음과 같다. 참고로 아래 코드는 이전에 설명했던 <a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=io.tempage.dorynode">Dory앱</a>에서도 동작합니다.</p>
 <h6 id="자동-응답봇-최종-소스"><a class="markdownIt-Anchor" href="#자동-응답봇-최종-소스"></a> 자동 응답봇 최종 소스</h6>
 <figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">const</span> steem = <span class="built_in">require</span>(<span class="string">&#x27;steem&#x27;</span>);</span><br><span class="line"><span class="keyword">const</span> axios = <span class="built_in">require</span>(<span class="string">&#x27;axios&#x27;</span>);</span><br><span class="line"></span><br><span class="line"><span class="keyword">const</span> username = process.env.username</span><br><span class="line"><span class="keyword">const</span> wif = process.env.wif</span><br><span class="line"></span><br><span class="line"><span class="comment">// dialogflow</span></span><br><span class="line"><span class="function"><span class="keyword">function</span> <span class="title">dialogflow</span>(<span class="params">id, text</span>) ｛</span></span><br><span class="line"><span class="function">    <span class="title">const</span> <span class="title">url</span> = &#x27;<span class="title">https</span>://<span class="title">api</span>.<span class="title">dialogflow</span>.<span class="title">com</span>/<span class="title">v1</span>/<span class="title">query</span>?<span class="title">v</span>=20150910&#x27;</span>;</span><br><span class="line">    <span class="keyword">const</span> ClientAccessToken = <span class="string">&#x27;dialogflow 액세스키는 여기에&#x27;</span>;</span><br><span class="line">    <span class="keyword">const</span> headers = ｛</span><br><span class="line">        <span class="string">&#x27;Content-Type&#x27;</span>: <span class="string">&#x27;application/json; charset=utf-8&#x27;</span>,</span><br><span class="line">        <span class="string">&#x27;Authorization&#x27;</span>: <span class="string">`Bearer $｛ClientAccessToken｝`</span></span><br><span class="line">    ｝</span><br><span class="line">    <span class="keyword">const</span> query = ｛</span><br><span class="line">        <span class="string">&#x27;sessionId&#x27;</span> : id,</span><br><span class="line">        <span class="string">&#x27;query&#x27;</span> : text,</span><br><span class="line">        <span class="string">&#x27;lang&#x27;</span>: <span class="string">&#x27;ko&#x27;</span></span><br><span class="line">    ｝</span><br><span class="line">    <span class="keyword">return</span> axios.post(url, query, ｛ headers: headers ｝).then(<span class="function">(<span class="params">｛ data ｝</span>) =&gt;</span> ｛</span><br><span class="line">      <span class="keyword">if</span>(data.status.code === <span class="number">200</span>) ｛</span><br><span class="line">        <span class="keyword">return</span> data.result.fulfillment.speech;</span><br><span class="line">      ｝</span><br><span class="line">      <span class="keyword">throw</span> <span class="keyword">new</span> <span class="built_in">Error</span>(data);</span><br><span class="line">    ｝);</span><br><span class="line">｝    </span><br><span class="line"></span><br><span class="line"><span class="comment">// 댓글 등록</span></span><br><span class="line"><span class="function"><span class="keyword">function</span> <span class="title">reply</span>(<span class="params">author,  permlink, body</span>) ｛</span></span><br><span class="line"><span class="function">  <span class="title">const</span> <span class="title">title</span> = &#x27;&#x27;</span>;</span><br><span class="line">  <span class="keyword">const</span> jsonMetadata = ｛ <span class="string">&quot;tags&quot;</span>: [<span class="string">&quot;kr&quot;</span>] ｝;</span><br><span class="line">  <span class="keyword">const</span> commentPermlink = steem.formatter.commentPermlink(author, permlink);</span><br><span class="line">  <span class="keyword">return</span> steem.broadcast.commentAsync(wif, author,  permlink, username, commentPermlink, title, body, jsonMetadata); </span><br><span class="line">｝</span><br><span class="line"></span><br><span class="line"><span class="comment">// 봇 실행</span></span><br><span class="line">steem.api.streamOperations(<span class="function">(<span class="params">err, [opcode, op]</span>) =&gt;</span> ｛</span><br><span class="line">  <span class="keyword">if</span>(!err &amp;&amp; opcode === <span class="string">&#x27;comment&#x27;</span> &amp;&amp; op.title === <span class="string">&#x27;&#x27;</span>) ｛</span><br><span class="line">    <span class="keyword">const</span> ｛ parent_author, parent_permlink, author, permlink, body｝ = op;    </span><br><span class="line">    <span class="keyword">if</span>(parent_author === username &amp;&amp; author !== username) ｛</span><br><span class="line">      <span class="built_in">console</span>.log(<span class="string">`댓글: $｛body｝ by @$｛author｝`</span>);</span><br><span class="line"></span><br><span class="line">      dialogflow(author, body.slice(<span class="number">0</span>, <span class="number">256</span>).replace(<span class="regexp">/\n/g</span>, <span class="string">&#x27; &#x27;</span>))</span><br><span class="line">      .then(<span class="function"><span class="params">botsay</span> =&gt;</span> ｛</span><br><span class="line">        reply(author, permlink, <span class="string">`**[자동 응답]**\n $｛botsay｝`</span>)</span><br><span class="line">        .then(<span class="function">() =&gt;</span> ｛</span><br><span class="line">          <span class="built_in">console</span>.log(<span class="string">`└─ 답변: $｛botsay｝`</span>);</span><br><span class="line">        ｝);</span><br><span class="line">      ｝);        </span><br><span class="line">    ｝      </span><br><span class="line">  ｝    </span><br><span class="line">｝);</span><br></pre></td></tr></table></figure>

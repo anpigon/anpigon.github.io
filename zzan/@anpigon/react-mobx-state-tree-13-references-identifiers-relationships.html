@@ -52,15 +52,13 @@
   };
 </script>
 
-  <meta name="description" content="이전글 &quot;[React] Mobx-state-tree 학습하기 #12 : Flow를 사용하여 비동기 프로세스 정의하기&quot;에서 이어지는 내용입니다. 참고로 이 포스팅은 제가 학습한 내용을 노트에 정리하듯이 기록하여 올리는 글이기 때문에 보팅 안해주셔서 됩니다. 많은 분들이 코딩에 흥미를 느꼈으면 좋겠습니다. ㅋ">
+  <meta name="description" content="이전글 &quot;[React] Mobx-state-tree 학습하기 #12 : Flow를 사용하여 비동기 프로세스 정의하기&quot;에서 이어지는 내용입니다. 참고로 이 포스팅은 제가 학습한 내용을 노트에 정리하듯이 기록하여 올리는 글이기 때문에 보팅 안해주셔서 됩니다. 많은 분들이…">
 <meta property="og:type" content="article">
 <meta property="og:title" content="[React] Mobx-state-tree 학습하기 #13 : References와 Identifiers를 사용하여 데이터에 Relationships 만들기">
 <meta property="og:url" content="https://anpigon.github.io/zzan/@anpigon/react-mobx-state-tree-13-references-identifiers-relationships">
 <meta property="og:site_name" content="안피곤님의 블로그">
-<meta property="og:description" content="이전글 &quot;[React] Mobx-state-tree 학습하기 #12 : Flow를 사용하여 비동기 프로세스 정의하기&quot;에서 이어지는 내용입니다. 참고로 이 포스팅은 제가 학습한 내용을 노트에 정리하듯이 기록하여 올리는 글이기 때문에 보팅 안해주셔서 됩니다. 많은 분들이 코딩에 흥미를 느꼈으면 좋겠습니다. ㅋ">
+<meta property="og:description" content="이전글 &quot;[React] Mobx-state-tree 학습하기 #12 : Flow를 사용하여 비동기 프로세스 정의하기&quot;에서 이어지는 내용입니다. 참고로 이 포스팅은 제가 학습한 내용을 노트에 정리하듯이 기록하여 올리는 글이기 때문에 보팅 안해주셔서 됩니다. 많은 분들이…">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/sYISPibs-E1848CE185A6E18486E185A9E186A820E1848BE185A5E186B9E18482E185B3E186AB20E18483E185B5E1848CE185A1E1848BE185B5E186AB.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/XWjpkB0w-1-8ca257c2-e98b-4fda-833f-86dff5a70085.gif">
 <meta property="article:published_time" content="2019-08-29T23:47:24.000Z">
 <meta property="article:modified_time" content="2021-08-14T10:47:06.076Z">
 <meta property="article:author" content="안피곤">
@@ -70,6 +68,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://files.steempeak.com/file/steempeak/anpigon/sYISPibs-E1848CE185A6E18486E185A9E186A820E1848BE185A5E186B9E18482E185B3E186AB20E18483E185B5E1848CE185A1E1848BE185B5E186AB.png">
 
+<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/sYISPibs-E1848CE185A6E18486E185A9E186A820E1848BE185A5E186B9E18482E185B3E186AB20E18483E185B5E1848CE185A1E1848BE185B5E186AB.png">
 <link rel="canonical" href="https://anpigon.github.io/zzan/@anpigon/react-mobx-state-tree-13-references-identifiers-relationships">
 
 
@@ -86,16 +85,7 @@
 
   <title>[React] Mobx-state-tree 학습하기 #13 : References와 Identifiers를 사용하여 데이터에 Relationships 만들기 | 안피곤님의 블로그</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-20589042-10"></script>
-    <script pjax>
-      var host = window.location.hostname;
-      if (host !== "localhost" || !true) {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'UA-20589042-10');
-      }
-    </script>
+    <script async src="/js/analytics.js"></script>
 
 
 
@@ -134,6 +124,7 @@
 </noscript>
 
 <link rel="alternate" href="/atom.xml" title="안피곤님의 블로그" type="application/atom+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "[React] Mobx-state-tree 학습하기 #13 : References와 Identifiers를 사용하여 데이터에 Relationships 만들기", "description": "이전글 \"[React] Mobx-state-tree 학습하기 #12 : Flow를 사용하여 비동기 프로세스 정의하기\"에서 이어지는 내용입니다. 참고로 이 포스팅은 제가 학습한 내용을 노트에 정리하듯이 기록하여 올리는 글이기 때문에 보팅 안해주셔서 됩니다. 많은 분들이…", "datePublished": "2019-08-30T08:47:24+09:00", "dateModified": "2021-08-14T19:47:06+09:00", "inLanguage": "ko", "url": "https://anpigon.github.io/zzan/@anpigon/react-mobx-state-tree-13-references-identifiers-relationships", "mainEntityOfPage": "https://anpigon.github.io/zzan/@anpigon/react-mobx-state-tree-13-references-identifiers-relationships", "author": {"@type": "Person", "name": "안피곤", "url": "https://anpigon.github.io/about/"}, "isPartOf": {"@type": "Blog", "name": "안피곤님의 블로그", "url": "https://anpigon.github.io/"}, "image": "https://files.steempeak.com/file/steempeak/anpigon/sYISPibs-E1848CE185A6E18486E185A9E186A820E1848BE185A5E186B9E18482E185B3E186AB20E18483E185B5E1848CE185A1E1848BE185B5E186AB.png", "keywords": ["React", "Mobx", "Mobx State Tree"]}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -151,7 +142,7 @@
         <span class="logo-line-after"><i></i></span>
       </a>
     </div>
-        <h1 class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</h1>
+        <p class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</p>
       
   </div>
 
@@ -258,9 +249,9 @@
       <meta itemprop="name" content="안피곤님의 블로그">
     </span>
       <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
+        <h1 class="post-title" itemprop="name headline">
           [React] Mobx-state-tree 학습하기 #13 : References와 Identifiers를 사용하여 데이터에 Relationships 만들기
-        </h2>
+        </h1>
 
         <div class="post-meta">
             <span class="post-meta-item">
@@ -350,7 +341,7 @@
         <p>이전글 <a href="/zzan/@anpigon/react-mobx-state-tree-12-flow">&quot;[React] Mobx-state-tree 학습하기 #12 : Flow를 사용하여 비동기 프로세스 정의하기&quot;</a>에서 이어지는 내용입니다. 참고로 이 포스팅은 제가 학습한 내용을 노트에 정리하듯이 기록하여 올리는 글이기 때문에 보팅 안해주셔서 됩니다. 많은 분들이 코딩에 흥미를 느꼈으면 좋겠습니다. ㅋ</p><a id="more"></a>
 <br>
 <hr>
-<p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/sYISPibs-E1848CE185A6E18486E185A9E186A820E1848BE185A5E186B9E18482E185B3E186AB20E18483E185B5E1848CE185A1E1848BE185B5E186AB.png"></p>
+<p><img alt="[React] Mobx-state-tree 학습하기 #13 : References와 Identifiers를 사용하여 데이터에 Relationships 만들기 이미지 1" data-autoalt data-src="https://files.steempeak.com/file/steempeak/anpigon/sYISPibs-E1848CE185A6E18486E185A9E186A820E1848BE185A5E186B9E18482E185B3E186AB20E18483E185B5E1848CE185A1E1848BE185B5E186AB.png"></p>
 <ul>
 <li>출처: <a target="_blank" rel="noopener" href="https://egghead.io/courses/manage-application-state-with-mobx-state-tree">https://egghead.io/courses/manage-application-state-with-mobx-state-tree</a></li>
 </ul>
@@ -376,7 +367,7 @@
 <br>
 <p>이제 누구를 위해 선물을 사야하고 어떤 선물을 사야하는지 확인할 수 있는 기능을 만들어 봅겠습니다.</p>
 <br>
-<h1 id="typesreference-사용하기"><a class="markdownIt-Anchor" href="#typesreference-사용하기"></a> types.reference 사용하기</h1>
+<h2 class="md-h1" id="typesreference-사용하기"><a class="markdownIt-Anchor" href="#typesreference-사용하기"></a> types.reference 사용하기</h2>
 <p><code>Group.js</code> 파일을 수정합니다. 그리고 <strong>User</strong> 모델에 <code>recipient</code> 필드를 추가합니다. <code>recipient</code>에는 선물을 받는 사람을 저장할 것입니다.</p>
 <p>모델 참조에는 <code>types.reference</code> 를 사용합니다. <code>recipient</code>는 User를 참조하도록 정의합니다. 일종의 재귀 모델의 형태를 가지게 됩니다.</p>
 <figure class="highlight elm"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="title">recipient</span>: types.reference(<span class="type">User</span>)</span><br></pre></td></tr></table></figure>
@@ -389,7 +380,7 @@
 <figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">export</span> <span class="keyword">const</span> User = types</span><br><span class="line">  .model(｛</span><br><span class="line">    <span class="attr">id</span>: types.identifier, <span class="comment">// add here</span></span><br><span class="line">    <span class="attr">name</span>: types.string,</span><br><span class="line">    <span class="attr">gender</span>: types.enumeration(<span class="string">&quot;gender&quot;</span>, [<span class="string">&quot;m&quot;</span>, <span class="string">&quot;f&quot;</span>]),</span><br><span class="line">    <span class="attr">wishList</span>: types.optional(WishList, ｛｝),</span><br><span class="line">    <span class="attr">recipient</span>: types.maybe(types.reference(types.late(<span class="function">() =&gt;</span> User))), <span class="comment">// add here</span></span><br><span class="line">  ｝)</span><br><span class="line">  .actions(<span class="function"><span class="params">self</span> =&gt;</span> (｛</span><br><span class="line">    <span class="comment">// ...</span></span><br><span class="line">  ｝));</span><br></pre></td></tr></table></figure>
 <br>
 <br>
-<h1 id="ui-수정하기"><a class="markdownIt-Anchor" href="#ui-수정하기"></a> UI 수정하기</h1>
+<h2 class="md-h1" id="ui-수정하기"><a class="markdownIt-Anchor" href="#ui-수정하기"></a> UI 수정하기</h2>
 <p>이제 UI 를 수정할 차례입니다. 다음과 같이 User 컴포넌트를 분리합니다.</p>
 <p><code>src/components/App.js</code></p>
 <figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> ｛ observer ｝ <span class="keyword">from</span> <span class="string">&#x27;mobx-react&#x27;</span>;</span><br><span class="line"></span><br><span class="line"><span class="comment">//...</span></span><br><span class="line"></span><br><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">App</span> <span class="keyword">extends</span> <span class="title">React</span>.<span class="title">Component</span> ｛</span></span><br><span class="line"><span class="class">  //...</span></span><br><span class="line"><span class="class"></span></span><br><span class="line"><span class="class">  <span class="title">render</span>() ｛</span></span><br><span class="line"><span class="class">    //...</span></span><br><span class="line"><span class="class">    <span class="title">return</span> (</span></span><br><span class="line"><span class="class">      &lt;<span class="title">div</span>&gt;</span></span><br><span class="line"><span class="class">        &lt;<span class="title">h1</span> <span class="title">className</span></span>=<span class="string">&quot;App-title&quot;</span>&gt;WishList&lt;/h1&gt;</span><br><span class="line"></span><br><span class="line">        <span class="xml"><span class="tag">&lt;<span class="name">select</span> <span class="attr">onChange</span>=<span class="string">｛this.onSelectUser｝</span>&gt;</span></span></span><br><span class="line"><span class="xml">          <span class="tag">&lt;<span class="name">option</span> <span class="attr">value</span>=<span class="string">&quot;&quot;</span>&gt;</span>- Select user -<span class="tag">&lt;/<span class="name">option</span>&gt;</span></span></span><br><span class="line"><span class="xml">          ｛values(group.users).map(user =&gt; (</span></span><br><span class="line"><span class="xml">            <span class="tag">&lt;<span class="name">option</span> <span class="attr">key</span>=<span class="string">｛user.id｝</span> <span class="attr">value</span>=<span class="string">｛user.id｝</span>&gt;</span></span></span><br><span class="line"><span class="xml">              ｛user.name｝</span></span><br><span class="line"><span class="xml">            <span class="tag">&lt;/<span class="name">option</span>&gt;</span></span></span><br><span class="line"><span class="xml">          ))｝</span></span><br><span class="line"><span class="xml">        <span class="tag">&lt;/<span class="name">select</span>&gt;</span></span></span><br><span class="line">        ｛selectedUser &amp;&amp; <span class="xml"><span class="tag">&lt;<span class="name">User</span> <span class="attr">user</span>=<span class="string">｛selectedUser｝</span> /&gt;</span></span>｝</span><br><span class="line">      &lt;/div&gt;</span><br><span class="line">    );</span><br><span class="line">  ｝</span><br><span class="line"></span><br><span class="line">  <span class="comment">//...</span></span><br><span class="line">｝</span><br><span class="line"></span><br><span class="line"><span class="keyword">const</span> User = observer(<span class="function">(<span class="params">｛ user ｝</span>) =&gt;</span> (</span><br><span class="line">  <span class="xml"><span class="tag">&lt;<span class="name">div</span>&gt;</span></span></span><br><span class="line"><span class="xml">    <span class="tag">&lt;<span class="name">WishListView</span> <span class="attr">wishList</span>=<span class="string">｛user.wishList｝</span> /&gt;</span></span></span><br><span class="line"><span class="xml">    <span class="tag">&lt;<span class="name">button</span> <span class="attr">onClick</span>=<span class="string">｛user.getSuggestions｝</span>&gt;</span>Suggestions<span class="tag">&lt;/<span class="name">button</span>&gt;</span></span></span><br><span class="line"><span class="xml">    <span class="tag">&lt;<span class="name">hr</span>/&gt;</span></span></span><br><span class="line"><span class="xml">    <span class="tag">&lt;<span class="name">h2</span>&gt;</span>｛user.recipient &amp;&amp; user.recipient.name｝<span class="tag">&lt;/<span class="name">h2</span>&gt;</span></span></span><br><span class="line"><span class="xml">  <span class="tag">&lt;/<span class="name">div</span>&gt;</span></span></span><br><span class="line">));</span><br><span class="line"></span><br><span class="line"><span class="keyword">export</span> <span class="keyword">default</span> App;</span><br></pre></td></tr></table></figure>
@@ -405,7 +396,7 @@
 <br>
 **실행화면**
 <p>이제 선택박스에서 사용자를 선택하면, 선물할 사람과 그 사람의 위시 리스트를 볼수 있습니다.</p>
-<p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/XWjpkB0w-1-8ca257c2-e98b-4fda-833f-86dff5a70085.gif"></p>
+<p><img alt="[React] Mobx-state-tree 학습하기 #13 : References와 Identifiers를 사용하여 데이터에 Relationships 만들기 이미지 2" data-autoalt data-src="https://files.steempeak.com/file/steempeak/anpigon/XWjpkB0w-1-8ca257c2-e98b-4fda-833f-86dff5a70085.gif"></p>
 
 
     </div>

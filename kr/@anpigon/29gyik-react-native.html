@@ -52,18 +52,13 @@
   };
 </script>
 
-  <meta name="description" content="리액트 네이티브(React Native)에서 사용자 글꼴(Custom Fonts)를 사용하는 방법입니다. 출처: https:&#x2F;&#x2F;medium.com&#x2F;react-native-training&#x2F;react-native-custom-fonts-ccc9aacf9e5e * * * Assets에 글꼴 파일 복사하기">
+  <meta name="description" content="리액트 네이티브(React Native)에서 사용자 글꼴(Custom Fonts)를 사용하는 방법입니다. 출처: * * * Assets에 글꼴 파일 복사하기 글꼴(Fonts) 파일을 루트에 있는 assets/fonts 폴더에 복사합니다. Package.json…">
 <meta property="og:type" content="article">
 <meta property="og:title" content="[React Native] 커스텀 폰트 사용하기">
 <meta property="og:url" content="https://anpigon.github.io/kr/@anpigon/29gyik-react-native">
 <meta property="og:site_name" content="안피곤님의 블로그">
-<meta property="og:description" content="리액트 네이티브(React Native)에서 사용자 글꼴(Custom Fonts)를 사용하는 방법입니다. 출처: https:&#x2F;&#x2F;medium.com&#x2F;react-native-training&#x2F;react-native-custom-fonts-ccc9aacf9e5e * * * Assets에 글꼴 파일 복사하기">
+<meta property="og:description" content="리액트 네이티브(React Native)에서 사용자 글꼴(Custom Fonts)를 사용하는 방법입니다. 출처: * * * Assets에 글꼴 파일 복사하기 글꼴(Fonts) 파일을 루트에 있는 assets/fonts 폴더에 복사합니다. Package.json…">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://cdn.steemitimages.com/DQmcD9PEsszAzHQQv6Fs9A6FysbBbKQd67XxBB7BcfeYPhq/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85AD%EF%BC%85E1%EF%BC%8586%EF%BC%85BC%EF%BC%85E1%EF%BC%8584%EF%BC%858C%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%8520%EF%BC%85E1%EF%BC%8584%EF%BC%8580%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8586%EF%BC%85AF%EF%BC%85E1%EF%BC%8584%EF%BC%8581%EF%BC%85E1%EF%BC%8585%EF%BC%85A9%EF%BC%85E1%EF%BC%8586%EF%BC%85AF%EF%BC%8520%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85AD%EF%BC%85E1%EF%BC%8586%EF%BC%85BC%EF%BC%85E1%EF%BC%8584%EF%BC%8592%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%85E1%EF%BC%8584%EF%BC%8580%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%8520(1).png">
-<meta property="og:image" content="https://cdn.steemitimages.com/DQmQbozjBMPpjddGgmtRvKuKkfrLzT8jxrAyvw1j372q18x/2019-02-2500-9bb4f993-79ea-40cb-874f-c29d3d965576.07.01.png">
-<meta property="og:image" content="https://cdn.steemitimages.com/DQmZmnpZVGdEs7Xj8p7NWtuyw6ahrgex5JG7BRiGZm9N8pZ/Sidesync_capture_2019%EF%BC%85E1%EF%BC%8584%EF%BC%8582%EF%BC%85E1%EF%BC%8585%EF%BC%85A7%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85202%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85AF%EF%BC%85E1%EF%BC%8586%EF%BC%85AF%EF%BC%852025%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AF%EF%BC%8520%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85A9%EF%BC%85E1%EF%BC%8584%EF%BC%858C%EF%BC%85E1%EF%BC%8585%EF%BC%85A5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%852012%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%852035%EF%BC%85E1%EF%BC%8584%EF%BC%8587%EF%BC%85E1%EF%BC%8585%EF%BC%85AE%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%852044%EF%BC%85E1%EF%BC%8584%EF%BC%858E%EF%BC%85E1%EF%BC%8585%EF%BC%85A9%EF%BC%8520GMT+9.png">
-<meta property="og:image" content="https://cdn.steemitimages.com/DQmYWXraCeVvhM3udmfk4e6CmLzZybQ6gQ95uLMx8gKKNws/Simulator%EF%BC%8520Screen%EF%BC%8520Shot%EF%BC%8520-%EF%BC%8520iPhone%EF%BC%8520X%EF%BC%8520-%EF%BC%85202019-02-25%EF%BC%8520at%EF%BC%852000.54.10.png">
-<meta property="og:image" content="https://cdn.steemitimages.com/DQmeSeeGRVPCC2vxadLJg25GnzqBP3hax8SFRAFqMfWwzmB/Screenshot.png">
 <meta property="article:published_time" content="2019-02-24T07:38:36.000Z">
 <meta property="article:modified_time" content="2021-08-14T10:47:06.072Z">
 <meta property="article:author" content="안피곤">
@@ -71,6 +66,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://cdn.steemitimages.com/DQmcD9PEsszAzHQQv6Fs9A6FysbBbKQd67XxBB7BcfeYPhq/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85AD%EF%BC%85E1%EF%BC%8586%EF%BC%85BC%EF%BC%85E1%EF%BC%8584%EF%BC%858C%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%8520%EF%BC%85E1%EF%BC%8584%EF%BC%8580%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8586%EF%BC%85AF%EF%BC%85E1%EF%BC%8584%EF%BC%8581%EF%BC%85E1%EF%BC%8585%EF%BC%85A9%EF%BC%85E1%EF%BC%8586%EF%BC%85AF%EF%BC%8520%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85AD%EF%BC%85E1%EF%BC%8586%EF%BC%85BC%EF%BC%85E1%EF%BC%8584%EF%BC%8592%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%85E1%EF%BC%8584%EF%BC%8580%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%8520(1).png">
 
+<meta property="og:image" content="https://cdn.steemitimages.com/DQmcD9PEsszAzHQQv6Fs9A6FysbBbKQd67XxBB7BcfeYPhq/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85AD%EF%BC%85E1%EF%BC%8586%EF%BC%85BC%EF%BC%85E1%EF%BC%8584%EF%BC%858C%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%8520%EF%BC%85E1%EF%BC%8584%EF%BC%8580%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8586%EF%BC%85AF%EF%BC%85E1%EF%BC%8584%EF%BC%8581%EF%BC%85E1%EF%BC%8585%EF%BC%85A9%EF%BC%85E1%EF%BC%8586%EF%BC%85AF%EF%BC%8520%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85AD%EF%BC%85E1%EF%BC%8586%EF%BC%85BC%EF%BC%85E1%EF%BC%8584%EF%BC%8592%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%85E1%EF%BC%8584%EF%BC%8580%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%8520(1).png">
 <link rel="canonical" href="https://anpigon.github.io/kr/@anpigon/29gyik-react-native">
 
 
@@ -87,16 +83,7 @@
 
   <title>[React Native] 커스텀 폰트 사용하기 | 안피곤님의 블로그</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-20589042-10"></script>
-    <script pjax>
-      var host = window.location.hostname;
-      if (host !== "localhost" || !true) {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'UA-20589042-10');
-      }
-    </script>
+    <script async src="/js/analytics.js"></script>
 
 
 
@@ -135,6 +122,7 @@
 </noscript>
 
 <link rel="alternate" href="/atom.xml" title="안피곤님의 블로그" type="application/atom+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "[React Native] 커스텀 폰트 사용하기", "description": "리액트 네이티브(React Native)에서 사용자 글꼴(Custom Fonts)를 사용하는 방법입니다. 출처: * * * Assets에 글꼴 파일 복사하기 글꼴(Fonts) 파일을 루트에 있는 assets/fonts 폴더에 복사합니다. Package.json…", "datePublished": "2019-02-24T16:38:36+09:00", "dateModified": "2021-08-14T19:47:06+09:00", "inLanguage": "ko", "url": "https://anpigon.github.io/kr/@anpigon/29gyik-react-native", "mainEntityOfPage": "https://anpigon.github.io/kr/@anpigon/29gyik-react-native", "author": {"@type": "Person", "name": "안피곤", "url": "https://anpigon.github.io/about/"}, "isPartOf": {"@type": "Blog", "name": "안피곤님의 블로그", "url": "https://anpigon.github.io/"}, "image": "https://cdn.steemitimages.com/DQmcD9PEsszAzHQQv6Fs9A6FysbBbKQd67XxBB7BcfeYPhq/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85AD%EF%BC%85E1%EF%BC%8586%EF%BC%85BC%EF%BC%85E1%EF%BC%8584%EF%BC%858C%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%8520%EF%BC%85E1%EF%BC%8584%EF%BC%8580%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8586%EF%BC%85AF%EF%BC%85E1%EF%BC%8584%EF%BC%8581%EF%BC%85E1%EF%BC%8585%EF%BC%85A9%EF%BC%85E1%EF%BC%8586%EF%BC%85AF%EF%BC%8520%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85AD%EF%BC%85E1%EF%BC%8586%EF%BC%85BC%EF%BC%85E1%EF%BC%8584%EF%BC%8592%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%85E1%EF%BC%8584%EF%BC%8580%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%8520(1).png", "keywords": ["React Native"]}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -152,7 +140,7 @@
         <span class="logo-line-after"><i></i></span>
       </a>
     </div>
-        <h1 class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</h1>
+        <p class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</p>
       
   </div>
 
@@ -259,9 +247,9 @@
       <meta itemprop="name" content="안피곤님의 블로그">
     </span>
       <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
+        <h1 class="post-title" itemprop="name headline">
           [React Native] 커스텀 폰트 사용하기
-        </h2>
+        </h1>
 
         <div class="post-meta">
             <span class="post-meta-item">
@@ -342,7 +330,7 @@
               </script>
             </div>
 
-        <p><img alt data-src="https://cdn.steemitimages.com/DQmcD9PEsszAzHQQv6Fs9A6FysbBbKQd67XxBB7BcfeYPhq/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85AD%EF%BC%85E1%EF%BC%8586%EF%BC%85BC%EF%BC%85E1%EF%BC%8584%EF%BC%858C%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%8520%EF%BC%85E1%EF%BC%8584%EF%BC%8580%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8586%EF%BC%85AF%EF%BC%85E1%EF%BC%8584%EF%BC%8581%EF%BC%85E1%EF%BC%8585%EF%BC%85A9%EF%BC%85E1%EF%BC%8586%EF%BC%85AF%EF%BC%8520%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85AD%EF%BC%85E1%EF%BC%8586%EF%BC%85BC%EF%BC%85E1%EF%BC%8584%EF%BC%8592%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%85E1%EF%BC%8584%EF%BC%8580%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%8520(1).png"></p><p>리액트 네이티브(<em>React Native</em>)에서 사용자 글꼴(<em>Custom Fonts</em>)를 사용하는 방법입니다.</p><blockquote>
+        <p><img alt="[React Native] 커스텀 폰트 사용하기 이미지 1" data-autoalt data-src="https://cdn.steemitimages.com/DQmcD9PEsszAzHQQv6Fs9A6FysbBbKQd67XxBB7BcfeYPhq/%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85AD%EF%BC%85E1%EF%BC%8586%EF%BC%85BC%EF%BC%85E1%EF%BC%8584%EF%BC%858C%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%8520%EF%BC%85E1%EF%BC%8584%EF%BC%8580%EF%BC%85E1%EF%BC%8585%EF%BC%85B3%EF%BC%85E1%EF%BC%8586%EF%BC%85AF%EF%BC%85E1%EF%BC%8584%EF%BC%8581%EF%BC%85E1%EF%BC%8585%EF%BC%85A9%EF%BC%85E1%EF%BC%8586%EF%BC%85AF%EF%BC%8520%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85AD%EF%BC%85E1%EF%BC%8586%EF%BC%85BC%EF%BC%85E1%EF%BC%8584%EF%BC%8592%EF%BC%85E1%EF%BC%8585%EF%BC%85A1%EF%BC%85E1%EF%BC%8584%EF%BC%8580%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%8520(1).png"></p><p>리액트 네이티브(<em>React Native</em>)에서 사용자 글꼴(<em>Custom Fonts</em>)를 사용하는 방법입니다.</p><blockquote>
 <p>출처: <a target="_blank" rel="noopener" href="https://medium.com/react-native-training/react-native-custom-fonts-ccc9aacf9e5e">https://medium.com/react-native-training/react-native-custom-fonts-ccc9aacf9e5e</a></p>
 </blockquote><center><br>* * *<br></center><h2 id="assets에-글꼴-파일-복사하기"><a class="markdownIt-Anchor" href="#assets에-글꼴-파일-복사하기"></a> Assets에 글꼴 파일 복사하기</h2><a id="more"></a>
 
@@ -350,7 +338,7 @@
 
 
 <p>글꼴(<em>Fonts</em>) 파일을 루트에 있는 <code>assets/fonts</code> 폴더에 복사합니다.</p>
-<p><img alt data-src="https://cdn.steemitimages.com/DQmQbozjBMPpjddGgmtRvKuKkfrLzT8jxrAyvw1j372q18x/2019-02-2500-9bb4f993-79ea-40cb-874f-c29d3d965576.07.01.png"></p>
+<p><img alt="[React Native] 커스텀 폰트 사용하기 이미지 2" data-autoalt data-src="https://cdn.steemitimages.com/DQmQbozjBMPpjddGgmtRvKuKkfrLzT8jxrAyvw1j372q18x/2019-02-2500-9bb4f993-79ea-40cb-874f-c29d3d965576.07.01.png"></p>
 <h2 id="packagejson-수정하기"><a class="markdownIt-Anchor" href="#packagejson-수정하기"></a> Package.json 수정하기</h2>
 <p>이제 <strong>React Native</strong>에게 글꼴 파일이 있는 위치를 알려줘야 합니다. <code>package.json</code>파일에 <strong>rnpm</strong>을 추가하고 글꼴 파일이 있는 경로를 입력합니다.</p>
 <figure class="highlight prolog"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="string">&quot;rnpm&quot;</span>: ｛</span><br><span class="line">    <span class="string">&quot;assets&quot;</span>: [</span><br><span class="line">      <span class="string">&quot;./assets/fonts/&quot;</span></span><br><span class="line">    ]</span><br><span class="line">  ｝</span><br></pre></td></tr></table></figure>
@@ -374,13 +362,13 @@
 <tbody>
 <tr>
 <td style="text-align:center"><img alt="Android" data-src="https://cdn.steemitimages.com/DQmZmnpZVGdEs7Xj8p7NWtuyw6ahrgex5JG7BRiGZm9N8pZ/Sidesync_capture_2019%EF%BC%85E1%EF%BC%8584%EF%BC%8582%EF%BC%85E1%EF%BC%8585%EF%BC%85A7%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%85202%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85AF%EF%BC%85E1%EF%BC%8586%EF%BC%85AF%EF%BC%852025%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%85E1%EF%BC%8586%EF%BC%85AF%EF%BC%8520%EF%BC%85E1%EF%BC%8584%EF%BC%858B%EF%BC%85E1%EF%BC%8585%EF%BC%85A9%EF%BC%85E1%EF%BC%8584%EF%BC%858C%EF%BC%85E1%EF%BC%8585%EF%BC%85A5%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%852012%EF%BC%85E1%EF%BC%8584%EF%BC%8589%EF%BC%85E1%EF%BC%8585%EF%BC%85B5%EF%BC%852035%EF%BC%85E1%EF%BC%8584%EF%BC%8587%EF%BC%85E1%EF%BC%8585%EF%BC%85AE%EF%BC%85E1%EF%BC%8586%EF%BC%85AB%EF%BC%852044%EF%BC%85E1%EF%BC%8584%EF%BC%858E%EF%BC%85E1%EF%BC%8585%EF%BC%85A9%EF%BC%8520GMT+9.png"></td>
-<td style="text-align:center"><img alt data-src="https://cdn.steemitimages.com/DQmYWXraCeVvhM3udmfk4e6CmLzZybQ6gQ95uLMx8gKKNws/Simulator%EF%BC%8520Screen%EF%BC%8520Shot%EF%BC%8520-%EF%BC%8520iPhone%EF%BC%8520X%EF%BC%8520-%EF%BC%85202019-02-25%EF%BC%8520at%EF%BC%852000.54.10.png"></td>
+<td style="text-align:center"><img alt="[React Native] 커스텀 폰트 사용하기 이미지 4" data-autoalt data-src="https://cdn.steemitimages.com/DQmYWXraCeVvhM3udmfk4e6CmLzZybQ6gQ95uLMx8gKKNws/Simulator%EF%BC%8520Screen%EF%BC%8520Shot%EF%BC%8520-%EF%BC%8520iPhone%EF%BC%8520X%EF%BC%8520-%EF%BC%85202019-02-25%EF%BC%8520at%EF%BC%852000.54.10.png"></td>
 </tr>
 </tbody>
 </table>
 <h2 id="소스-코드"><a class="markdownIt-Anchor" href="#소스-코드"></a> 소스 코드</h2>
 <p>이 튜토리얼의 소스 코드는 <strong>GitLab</strong>에서 찾을 수 있습니다.<br>
-<a target="_blank" rel="noopener" href="https://gitlab.com/applification/react-native-custom-fonts"><img alt data-src="https://cdn.steemitimages.com/DQmeSeeGRVPCC2vxadLJg25GnzqBP3hax8SFRAFqMfWwzmB/Screenshot.png"></a></p>
+<a target="_blank" rel="noopener" href="https://gitlab.com/applification/react-native-custom-fonts"><img alt="[React Native] 커스텀 폰트 사용하기 이미지 5" data-autoalt data-src="https://cdn.steemitimages.com/DQmeSeeGRVPCC2vxadLJg25GnzqBP3hax8SFRAFqMfWwzmB/Screenshot.png"></a></p>
 <center><br>* * *<br></center>
 <p>앱에 폰트를 추가하면 앱 용량이 매우 커지는 단점이 있습니다. 하지만 정말 원하는 폰트가 있다면, 폰트 용량을 줄여서 사용하는 방법이 있습니다. 폰트 용량 줄이는 방법은 아래 블로그에 잘 설명되어 있습니다.</p>
 <ul>

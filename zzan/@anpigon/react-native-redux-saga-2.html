@@ -52,25 +52,13 @@
   };
 </script>
 
-  <meta name="description" content="Redux-saga를 학습하기 적당한 샘플 앱을 깃허브에서 찾았습니다. 이제 Twitter Clone 코딩을 하면서 Redux Saga에 익숙해져보겠습니다. 실제 앱에 어떻게 사용하는지를 파악하고 이론 공부를 병행하면 좀 더 쉽게 배울 수 있습니다. 혹시 이해가 안 되는 내용은 댓글에 질문하면 제가 답변하겠습니다.">
+  <meta name="description" content="Redux-saga를 학습하기 적당한 샘플 앱을 깃허브에서 찾았습니다. 이제 Twitter Clone 코딩을 하면서 Redux Saga에 익숙해져보겠습니다. 실제 앱에 어떻게 사용하는지를 파악하고 이론 공부를 병행하면 좀 더 쉽게 배울 수 있습니다. 혹시 이해가 안…">
 <meta property="og:type" content="article">
 <meta property="og:title" content="[React Native] Redux-Saga 학습하기 #2">
 <meta property="og:url" content="https://anpigon.github.io/zzan/@anpigon/react-native-redux-saga-2">
 <meta property="og:site_name" content="안피곤님의 블로그">
-<meta property="og:description" content="Redux-saga를 학습하기 적당한 샘플 앱을 깃허브에서 찾았습니다. 이제 Twitter Clone 코딩을 하면서 Redux Saga에 익숙해져보겠습니다. 실제 앱에 어떻게 사용하는지를 파악하고 이론 공부를 병행하면 좀 더 쉽게 배울 수 있습니다. 혹시 이해가 안 되는 내용은 댓글에 질문하면 제가 답변하겠습니다.">
+<meta property="og:description" content="Redux-saga를 학습하기 적당한 샘플 앱을 깃허브에서 찾았습니다. 이제 Twitter Clone 코딩을 하면서 Redux Saga에 익숙해져보겠습니다. 실제 앱에 어떻게 사용하는지를 파악하고 이론 공부를 병행하면 좀 더 쉽게 배울 수 있습니다. 혹시 이해가 안…">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/TzysIBST-E1848CE185A6E18486E185A9E186A820E1848BE185A5E186B9E18482E185B3E186AB20E18483E185B5E1848CE185A1E1848BE185B5E186AB203.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/sq8N9hdR-E18489E185B3E1848FE185B3E18485E185B5E186ABE18489E185A3E186BA202019-08-0720E1848BE185A9E1848CE185A5E186AB2012.06.45.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/B1lRVfqK-carbon201.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/JSee6Nwr-carbon202.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/oXBrpHvP-carbon203.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/FZ8KKoVc-carbon201.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/ZNzVaezJ-carbon202.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/N6G059eu-carbon203.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/QnF6ZnQV-carbon204.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/gnmbMtlx-carbon205.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/SADdpgjx-carbon206.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/WGb422nM-2019-08-082000-54-27.2019-08-082000_56_28.gif">
 <meta property="article:published_time" content="2019-08-08T17:23:18.000Z">
 <meta property="article:modified_time" content="2021-08-14T10:47:06.072Z">
 <meta property="article:author" content="안피곤">
@@ -79,6 +67,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://files.steempeak.com/file/steempeak/anpigon/TzysIBST-E1848CE185A6E18486E185A9E186A820E1848BE185A5E186B9E18482E185B3E186AB20E18483E185B5E1848CE185A1E1848BE185B5E186AB203.png">
 
+<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/TzysIBST-E1848CE185A6E18486E185A9E186A820E1848BE185A5E186B9E18482E185B3E186AB20E18483E185B5E1848CE185A1E1848BE185B5E186AB203.png">
 <link rel="canonical" href="https://anpigon.github.io/zzan/@anpigon/react-native-redux-saga-2">
 
 
@@ -95,16 +84,7 @@
 
   <title>[React Native] Redux-Saga 학습하기 #2 | 안피곤님의 블로그</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-20589042-10"></script>
-    <script pjax>
-      var host = window.location.hostname;
-      if (host !== "localhost" || !true) {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'UA-20589042-10');
-      }
-    </script>
+    <script async src="/js/analytics.js"></script>
 
 
 
@@ -143,6 +123,7 @@
 </noscript>
 
 <link rel="alternate" href="/atom.xml" title="안피곤님의 블로그" type="application/atom+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "[React Native] Redux-Saga 학습하기 #2", "description": "Redux-saga를 학습하기 적당한 샘플 앱을 깃허브에서 찾았습니다. 이제 Twitter Clone 코딩을 하면서 Redux Saga에 익숙해져보겠습니다. 실제 앱에 어떻게 사용하는지를 파악하고 이론 공부를 병행하면 좀 더 쉽게 배울 수 있습니다. 혹시 이해가 안…", "datePublished": "2019-08-09T02:23:18+09:00", "dateModified": "2021-08-14T19:47:06+09:00", "inLanguage": "ko", "url": "https://anpigon.github.io/zzan/@anpigon/react-native-redux-saga-2", "mainEntityOfPage": "https://anpigon.github.io/zzan/@anpigon/react-native-redux-saga-2", "author": {"@type": "Person", "name": "안피곤", "url": "https://anpigon.github.io/about/"}, "isPartOf": {"@type": "Blog", "name": "안피곤님의 블로그", "url": "https://anpigon.github.io/"}, "image": "https://files.steempeak.com/file/steempeak/anpigon/TzysIBST-E1848CE185A6E18486E185A9E186A820E1848BE185A5E186B9E18482E185B3E186AB20E18483E185B5E1848CE185A1E1848BE185B5E186AB203.png", "keywords": ["React Native", "Redux Saga"]}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -160,7 +141,7 @@
         <span class="logo-line-after"><i></i></span>
       </a>
     </div>
-        <h1 class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</h1>
+        <p class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</p>
       
   </div>
 
@@ -267,9 +248,9 @@
       <meta itemprop="name" content="안피곤님의 블로그">
     </span>
       <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
+        <h1 class="post-title" itemprop="name headline">
           [React Native] Redux-Saga 학습하기 #2
-        </h2>
+        </h1>
 
         <div class="post-meta">
             <span class="post-meta-item">
@@ -350,50 +331,50 @@
               </script>
             </div>
 
-        <p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/TzysIBST-E1848CE185A6E18486E185A9E186A820E1848BE185A5E186B9E18482E185B3E186AB20E18483E185B5E1848CE185A1E1848BE185B5E186AB203.png"></p><hr><p>Redux-saga를 학습하기 적당한 샘플 앱을 깃허브에서 찾았습니다. 이제 Twitter Clone 코딩을 하면서 Redux Saga에 익숙해져보겠습니다. 실제 앱에 어떻게 사용하는지를 파악하고 이론 공부를 병행하면 좀 더 쉽게 배울 수 있습니다. 혹시 이해가 안 되는 내용은 댓글에 질문하면 제가 답변하겠습니다.</p><a id="more"></a>
+        <p><img alt="[React Native] Redux-Saga 학습하기 #2 이미지 1" data-autoalt data-src="https://files.steempeak.com/file/steempeak/anpigon/TzysIBST-E1848CE185A6E18486E185A9E186A820E1848BE185A5E186B9E18482E185B3E186AB20E18483E185B5E1848CE185A1E1848BE185B5E186AB203.png"></p><hr><p>Redux-saga를 학습하기 적당한 샘플 앱을 깃허브에서 찾았습니다. 이제 Twitter Clone 코딩을 하면서 Redux Saga에 익숙해져보겠습니다. 실제 앱에 어떻게 사용하는지를 파악하고 이론 공부를 병행하면 좀 더 쉽게 배울 수 있습니다. 혹시 이해가 안 되는 내용은 댓글에 질문하면 제가 답변하겠습니다.</p><a id="more"></a>
 
 
 <ul>
 <li>Twitter Clone App 사이트: <a target="_blank" rel="noopener" href="https://startreact.com/themes/twitter-clone-app/">https://startreact.com/themes/twitter-clone-app/</a></li>
 </ul>
-<p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/sq8N9hdR-E18489E185B3E1848FE185B3E18485E185B5E186ABE18489E185A3E186BA202019-08-0720E1848BE185A9E1848CE185A5E186AB2012.06.45.png"></p>
+<p><img alt="[React Native] Redux-Saga 학습하기 #2 이미지 2" data-autoalt data-src="https://files.steempeak.com/file/steempeak/anpigon/sq8N9hdR-E18489E185B3E1848FE185B3E18485E185B5E186ABE18489E185A3E186BA202019-08-0720E1848BE185A9E1848CE185A5E186AB2012.06.45.png"></p>
 <br>
 <br>
-<h1 id="로그인-리듀서reducer-정의하기"><a class="markdownIt-Anchor" href="#로그인-리듀서reducer-정의하기"></a> 로그인 리듀서(Reducer) 정의하기</h1>
+<h2 class="md-h1" id="로그인-리듀서reducer-정의하기"><a class="markdownIt-Anchor" href="#로그인-리듀서reducer-정의하기"></a> 로그인 리듀서(Reducer) 정의하기</h2>
 <p><code>reducers.js</code>에는 로그인에 필요한 State를 설계합니다. 아래 코드를 보면, 로그인 <strong>State</strong>는 <code>username</code>, <code>password</code>, <code>loginStatus</code>, <code>user(Object)</code> 데이터를 관리합니다.</p>
-<p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/B1lRVfqK-carbon201.png"></p>
+<p><img alt="[React Native] Redux-Saga 학습하기 #2 이미지 3" data-autoalt data-src="https://files.steempeak.com/file/steempeak/anpigon/B1lRVfqK-carbon201.png"></p>
 <br>
 <p>그리고 나서 Reducer를 추가합니다. Reducer는 이전 상태와 액션을 받아서 다음 상태를 반환하는 함수입니다. Reducer 함수의 기본 구조는 <code>(previousState, action) =&gt; newState</code> 입니다. 아래와 같이 사용자ID 입력, 패스워드 입력, 로그인 요청, 로그인 성공, 로그인 실패에 대한 액션을 각각 정의합니다.</p>
-<p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/JSee6Nwr-carbon202.png"></p>
+<p><img alt="[React Native] Redux-Saga 학습하기 #2 이미지 4" data-autoalt data-src="https://files.steempeak.com/file/steempeak/anpigon/JSee6Nwr-carbon202.png"></p>
 <p><code>reducer(state = initialState)</code>와 같이 초기 State를 initialState로 초기화합니다. 이 기능은 ES6에서 추가된 <a target="_blank" rel="noopener" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/default_parameters">Default Parameters Syntax</a>입니다. 그리고 리듀서에서 반환하는 Object <code>｛ ...state, username: action.payload ｝</code>는 ES7의 <a target="_blank" rel="noopener" href="https://github.com/tc39/proposal-object-rest-spread">Object Rest/Spread Syntax</a>을 사용했습니다. 만약 ES6를 사용한다면 <code>Object.assign(state, ｛ username: action.payload ｝)</code>로 작성하면됩니다.</p>
 <br>
 <br>
-<h1 id="redux-saga-액션action-정의하기"><a class="markdownIt-Anchor" href="#redux-saga-액션action-정의하기"></a> Redux Saga 액션(Action) 정의하기</h1>
+<h2 class="md-h1" id="redux-saga-액션action-정의하기"><a class="markdownIt-Anchor" href="#redux-saga-액션action-정의하기"></a> Redux Saga 액션(Action) 정의하기</h2>
 <p><code>sagas.js</code>에는 Redux Saga에서 수행할 액션을 정의합니다.</p>
-<p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/oXBrpHvP-carbon203.png"></p>
+<p><img alt="[React Native] Redux-Saga 학습하기 #2 이미지 5" data-autoalt data-src="https://files.steempeak.com/file/steempeak/anpigon/oXBrpHvP-carbon203.png"></p>
 <br>
 그 다음 `sagas.js`에 액션에 대한 watch를 추가합니다. watch는 Store로 dispatch되는 모든 액션들을 잡아내서 처리할 것입니다.
-<p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/FZ8KKoVc-carbon201.png"></p>
+<p><img alt="[React Native] Redux-Saga 학습하기 #2 이미지 6" data-autoalt data-src="https://files.steempeak.com/file/steempeak/anpigon/FZ8KKoVc-carbon201.png"></p>
 <br>
 <p>parallel로 처리하기 위해서 watch를 모두 <code>all</code> 함수에 담아 export 합니다. 여기에 사용된 <code>all</code>은 <code>Promise.all</code>과 비슷합니다.</p>
-<p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/ZNzVaezJ-carbon202.png"></p>
+<p><img alt="[React Native] Redux-Saga 학습하기 #2 이미지 7" data-autoalt data-src="https://files.steempeak.com/file/steempeak/anpigon/ZNzVaezJ-carbon202.png"></p>
 <br>
 <br>
-<h1 id="리듀서reducer-store-정의하기"><a class="markdownIt-Anchor" href="#리듀서reducer-store-정의하기"></a> 리듀서(Reducer) Store 정의하기</h1>
+<h2 class="md-h1" id="리듀서reducer-store-정의하기"><a class="markdownIt-Anchor" href="#리듀서reducer-store-정의하기"></a> 리듀서(Reducer) Store 정의하기</h2>
 <p>마지막으로 <code>store.js</code>에 store를 생성합니다. 그리고 sagaMiddleware를 생성하여 store에 추가합니다. 그다음 rootSaga를 실행합니다.</p>
-<p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/N6G059eu-carbon203.png"></p>
+<p><img alt="[React Native] Redux-Saga 학습하기 #2 이미지 8" data-autoalt data-src="https://files.steempeak.com/file/steempeak/anpigon/N6G059eu-carbon203.png"></p>
 <br>
 <br>
-<h1 id="redux-saga-사용하기"><a class="markdownIt-Anchor" href="#redux-saga-사용하기"></a> Redux-saga 사용하기</h1>
+<h2 class="md-h1" id="redux-saga-사용하기"><a class="markdownIt-Anchor" href="#redux-saga-사용하기"></a> Redux-saga 사용하기</h2>
 <p><code>App.js</code>에서는 앞에서 생성한 Store를 import 합니다. 그리고 Provider를 사용하여 Store를 App에 주입합니다.</p>
-<p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/QnF6ZnQV-carbon204.png"></p>
+<p><img alt="[React Native] Redux-Saga 학습하기 #2 이미지 9" data-autoalt data-src="https://files.steempeak.com/file/steempeak/anpigon/QnF6ZnQV-carbon204.png"></p>
 <p><br>그리고 로그인 화면 <code>screens/login.js</code>을 생성합니다.</p>
-<p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/gnmbMtlx-carbon205.png"></p>
+<p><img alt="[React Native] Redux-Saga 학습하기 #2 이미지 10" data-autoalt data-src="https://files.steempeak.com/file/steempeak/anpigon/gnmbMtlx-carbon205.png"></p>
 <p><br>마지막으로 LoginScreen 컴포넌트를 Reducer에 연결(connect) 합니다.</p>
-<p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/SADdpgjx-carbon206.png"></p>
+<p><img alt="[React Native] Redux-Saga 학습하기 #2 이미지 11" data-autoalt data-src="https://files.steempeak.com/file/steempeak/anpigon/SADdpgjx-carbon206.png"></p>
 <p>이렇게 Resux-saga를 사용하여 action, state, view를 분리하였습니다. 로그인 기능 하나 만드는게 많은 파일과 코드를 생성해야합니다. 다음에 같은 기능을 mobx나 apollo-graphql 로도 구현해봐야겠습니다.</p>
 <br>
-<p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/WGb422nM-2019-08-082000-54-27.2019-08-082000_56_28.gif"></p>
+<p><img alt="[React Native] Redux-Saga 학습하기 #2 이미지 12" data-autoalt data-src="https://files.steempeak.com/file/steempeak/anpigon/WGb422nM-2019-08-082000-54-27.2019-08-082000_56_28.gif"></p>
 
 
     </div>

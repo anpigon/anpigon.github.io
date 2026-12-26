@@ -52,16 +52,13 @@
   };
 </script>
 
-  <meta name="description" content="안녕하세요. 안피곤입니다.카카오톡 로그인으로 스팀잇을 사용할 수 있다면 “일반 사용자가 쉽게 접근할 수 있지 않을까?” 생각했습니다. 카카오톡 로그인을 시작으로 가능하면 구글, 페이스북, 트위터 로그인도 구현하고 싶어요.카카오톡 로그인 API는 공식적으로 리액트 네이티브를 지원하지 않습니다. 그래서 사용하려면 안드로이드 또는 iOS 코드를 조금 수정해야합니">
+  <meta name="description" content="안녕하세요. 안피곤입니다. 카카오톡 로그인으로 스팀잇을 사용할 수 있다면 “일반 사용자가 쉽게 접근할 수 있지 않을까?” 생각했습니다. 카카오톡 로그인을 시작으로 가능하면 구글, 페이스북, 트위터 로그인도 구현하고 싶어요. 카카오톡 로그인 API는 공식적으로 리액트…">
 <meta property="og:type" content="article">
 <meta property="og:title" content="[React Native] 리액트 네이티브에 카카오 로그인 구현하기 #1">
 <meta property="og:url" content="https://anpigon.github.io/zzan/@anpigon/6np73q-react-native">
 <meta property="og:site_name" content="안피곤님의 블로그">
-<meta property="og:description" content="안녕하세요. 안피곤입니다.카카오톡 로그인으로 스팀잇을 사용할 수 있다면 “일반 사용자가 쉽게 접근할 수 있지 않을까?” 생각했습니다. 카카오톡 로그인을 시작으로 가능하면 구글, 페이스북, 트위터 로그인도 구현하고 싶어요.카카오톡 로그인 API는 공식적으로 리액트 네이티브를 지원하지 않습니다. 그래서 사용하려면 안드로이드 또는 iOS 코드를 조금 수정해야합니">
+<meta property="og:description" content="안녕하세요. 안피곤입니다. 카카오톡 로그인으로 스팀잇을 사용할 수 있다면 “일반 사용자가 쉽게 접근할 수 있지 않을까?” 생각했습니다. 카카오톡 로그인을 시작으로 가능하면 구글, 페이스북, 트위터 로그인도 구현하고 싶어요. 카카오톡 로그인 API는 공식적으로 리액트…">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/zRw9wME7-E1848CE185A6E18486E185A9E186A820E1848EE185AEE18480E185A1.png">
-<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/WxZ9wIAy-20190809_220444.2019-08-092022_11_04.gif">
-<meta property="og:image" content="https://developers.kakao.com/assets/images/android/a_006.png">
 <meta property="article:published_time" content="2019-08-10T01:20:51.000Z">
 <meta property="article:modified_time" content="2021-08-14T10:47:06.072Z">
 <meta property="article:author" content="안피곤">
@@ -70,6 +67,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://files.steempeak.com/file/steempeak/anpigon/zRw9wME7-E1848CE185A6E18486E185A9E186A820E1848EE185AEE18480E185A1.png">
 
+<meta property="og:image" content="https://files.steempeak.com/file/steempeak/anpigon/zRw9wME7-E1848CE185A6E18486E185A9E186A820E1848EE185AEE18480E185A1.png">
 <link rel="canonical" href="https://anpigon.github.io/zzan/@anpigon/6np73q-react-native">
 
 
@@ -86,16 +84,7 @@
 
   <title>[React Native] 리액트 네이티브에 카카오 로그인 구현하기 #1 | 안피곤님의 블로그</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-20589042-10"></script>
-    <script pjax>
-      var host = window.location.hostname;
-      if (host !== "localhost" || !true) {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'UA-20589042-10');
-      }
-    </script>
+    <script async src="/js/analytics.js"></script>
 
 
 
@@ -134,6 +123,7 @@
 </noscript>
 
 <link rel="alternate" href="/atom.xml" title="안피곤님의 블로그" type="application/atom+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "[React Native] 리액트 네이티브에 카카오 로그인 구현하기 #1", "description": "안녕하세요. 안피곤입니다. 카카오톡 로그인으로 스팀잇을 사용할 수 있다면 “일반 사용자가 쉽게 접근할 수 있지 않을까?” 생각했습니다. 카카오톡 로그인을 시작으로 가능하면 구글, 페이스북, 트위터 로그인도 구현하고 싶어요. 카카오톡 로그인 API는 공식적으로 리액트…", "datePublished": "2019-08-10T10:20:51+09:00", "dateModified": "2021-08-14T19:47:06+09:00", "inLanguage": "ko", "url": "https://anpigon.github.io/zzan/@anpigon/6np73q-react-native", "mainEntityOfPage": "https://anpigon.github.io/zzan/@anpigon/6np73q-react-native", "author": {"@type": "Person", "name": "안피곤", "url": "https://anpigon.github.io/about/"}, "isPartOf": {"@type": "Blog", "name": "안피곤님의 블로그", "url": "https://anpigon.github.io/"}, "image": "https://files.steempeak.com/file/steempeak/anpigon/zRw9wME7-E1848CE185A6E18486E185A9E186A820E1848EE185AEE18480E185A1.png", "keywords": ["React Native", "카카오 로그인"]}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -151,7 +141,7 @@
         <span class="logo-line-after"><i></i></span>
       </a>
     </div>
-        <h1 class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</h1>
+        <p class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</p>
       
   </div>
 
@@ -258,9 +248,9 @@
       <meta itemprop="name" content="안피곤님의 블로그">
     </span>
       <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
+        <h1 class="post-title" itemprop="name headline">
           [React Native] 리액트 네이티브에 카카오 로그인 구현하기 #1
-        </h2>
+        </h1>
 
         <div class="post-meta">
             <span class="post-meta-item">
@@ -341,7 +331,7 @@
               </script>
             </div>
 
-        <p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/zRw9wME7-E1848CE185A6E18486E185A9E186A820E1848EE185AEE18480E185A1.png"></p><p>안녕하세요. 안피곤입니다.</p><p>카카오톡 로그인으로 스팀잇을 사용할 수 있다면 “일반 사용자가 쉽게 접근할 수 있지 않을까?” 생각했습니다. 카카오톡 로그인을 시작으로 가능하면 구글, 페이스북, 트위터 로그인도 구현하고 싶어요.</p><p>카카오톡 로그인 API는 공식적으로 리액트 네이티브를 지원하지 않습니다. 그래서 사용하려면 안드로이드 또는 iOS 코드를 조금 수정해야합니다. 저는 안드로이드 앱만 개발할 생각이라서 안드로이드만 살펴봤습니다.</p><a id="more"></a>
+        <p><img alt="[React Native] 리액트 네이티브에 카카오 로그인 구현하기 #1 이미지 1" data-autoalt data-src="https://files.steempeak.com/file/steempeak/anpigon/zRw9wME7-E1848CE185A6E18486E185A9E186A820E1848EE185AEE18480E185A1.png"></p><p>안녕하세요. 안피곤입니다.</p><p>카카오톡 로그인으로 스팀잇을 사용할 수 있다면 “일반 사용자가 쉽게 접근할 수 있지 않을까?” 생각했습니다. 카카오톡 로그인을 시작으로 가능하면 구글, 페이스북, 트위터 로그인도 구현하고 싶어요.</p><p>카카오톡 로그인 API는 공식적으로 리액트 네이티브를 지원하지 않습니다. 그래서 사용하려면 안드로이드 또는 iOS 코드를 조금 수정해야합니다. 저는 안드로이드 앱만 개발할 생각이라서 안드로이드만 살펴봤습니다.</p><a id="more"></a>
 
 
 
@@ -353,18 +343,18 @@
 <a target="_blank" rel="noopener" href="https://github.com/react-native-seoul/react-native-kakao-logins">https://github.com/react-native-seoul/react-native-kakao-logins</a></p>
 <hr>
 <br>
-<h1 id="react-native-kakao-logins-모듈-설치하기"><a class="markdownIt-Anchor" href="#react-native-kakao-logins-모듈-설치하기"></a> react-native-kakao-logins 모듈 설치하기</h1>
+<h2 class="md-h1" id="react-native-kakao-logins-모듈-설치하기"><a class="markdownIt-Anchor" href="#react-native-kakao-logins-모듈-설치하기"></a> react-native-kakao-logins 모듈 설치하기</h2>
 <p><code>npm install</code>로 모듈을 설치하고 <code>react-native link</code>를 실행합니다.</p>
 <figure class="highlight livescript"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ <span class="built_in">npm</span> install react-<span class="keyword">native</span>-kakao-logins --save</span><br><span class="line">$ react-<span class="keyword">native</span> link react-<span class="keyword">native</span>-kakao-logins</span><br></pre></td></tr></table></figure>
 <br>
-<h1 id="안드로이드-gradle-환경-설정하기"><a class="markdownIt-Anchor" href="#안드로이드-gradle-환경-설정하기"></a> 안드로이드 Gradle 환경 설정하기</h1>
+<h2 class="md-h1" id="안드로이드-gradle-환경-설정하기"><a class="markdownIt-Anchor" href="#안드로이드-gradle-환경-설정하기"></a> 안드로이드 Gradle 환경 설정하기</h2>
 <p><code>android/build.gradle</code> 파일에 다음 내용을 추가합니다.</p>
 <figure class="highlight gradle"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">subprojects</span> ｛</span><br><span class="line">    <span class="keyword">repositories</span> ｛</span><br><span class="line">        mavenCentral()</span><br><span class="line">        maven ｛ url <span class="string">&#x27;http://devrepo.kakao.com:8088/nexus/content/groups/public/&#x27;</span> ｝</span><br><span class="line">    ｝</span><br><span class="line">｝</span><br></pre></td></tr></table></figure>
 <br>
 <p>혹시 프로가드를 사용한다면 <code>android/app/proguard-rules.pro</code> 에 다음 내용도 추가합니다.</p>
 <figure class="highlight haml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">-<span class="ruby">keep <span class="class"><span class="keyword">class</span> <span class="title">com</span>.<span class="title">kakao</span>.** ｛ *;</span> ｝</span></span><br><span class="line"><span class="ruby"></span>-<span class="ruby">keepattributes Signature</span></span><br><span class="line"><span class="ruby"></span>-<span class="ruby">keepclassmembers <span class="class"><span class="keyword">class</span> * ｛</span></span></span><br><span class="line"><span class="ruby"></span>  public static &lt;fields&gt;;</span><br><span class="line">  public *;</span><br><span class="line">｝</span><br><span class="line">-<span class="ruby">dontwarn android.support.v4.**,org.slf4j.**,com.google.android.gms.**</span></span><br></pre></td></tr></table></figure>
 <br>
-<h1 id="앱-설정하기"><a class="markdownIt-Anchor" href="#앱-설정하기"></a> 앱 설정하기</h1>
+<h2 class="md-h1" id="앱-설정하기"><a class="markdownIt-Anchor" href="#앱-설정하기"></a> 앱 설정하기</h2>
 <p><code>android/app/src/main/res/values/kakao_strings.xml</code> 파일을 생성하고 아래 내용 입력합니다. 앱생성시 발급된 네이티브 앱키를 <code>kakao_app_key</code> 이름으로 정의하고 등록합니다.</p>
 <figure class="highlight xml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">resources</span>&gt;</span></span><br><span class="line">    <span class="tag">&lt;<span class="name">string</span> <span class="attr">name</span>=<span class="string">&quot;kakao_app_key&quot;</span>&gt;</span>AAAAAAAAAAAAAAAAAAAAAA<span class="tag">&lt;/<span class="name">string</span>&gt;</span></span><br><span class="line"><span class="tag">&lt;/<span class="name">resources</span>&gt;</span></span><br></pre></td></tr></table></figure>
 <blockquote>
@@ -376,7 +366,7 @@
 <figure class="highlight routeros"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line">&lt;application</span><br><span class="line">  android:<span class="attribute">name</span>=<span class="string">&quot;.MainApplication&quot;</span></span><br><span class="line">  android:<span class="attribute">label</span>=<span class="string">&quot;@string/app_name&quot;</span></span><br><span class="line">  android:<span class="attribute">icon</span>=<span class="string">&quot;@mipmap/ic_launcher&quot;</span></span><br><span class="line">  android:<span class="attribute">roundIcon</span>=<span class="string">&quot;@mipmap/ic_launcher_round&quot;</span></span><br><span class="line">  android:<span class="attribute">allowBackup</span>=<span class="string">&quot;true&quot;</span></span><br><span class="line">  android:<span class="attribute">theme</span>=<span class="string">&quot;@style/AppTheme&quot;</span>&gt;</span><br><span class="line"></span><br><span class="line">  &lt;! --  com.kakao.sdk.AppKey 이름으로 앱키를 등록 --&gt;</span><br><span class="line">  &lt;meta-data</span><br><span class="line">    android:<span class="attribute">name</span>=<span class="string">&quot;com.kakao.sdk.AppKey&quot;</span></span><br><span class="line">    android:<span class="attribute">value</span>=<span class="string">&quot;@string/kakao_app_key&quot;</span> /&gt;</span><br><span class="line"></span><br><span class="line">  &lt;activity</span><br><span class="line">      …</span><br></pre></td></tr></table></figure>
 <br>
 <br>
-<h1 id="로그인-화면-개발하기"><a class="markdownIt-Anchor" href="#로그인-화면-개발하기"></a> 로그인 화면 개발하기</h1>
+<h2 class="md-h1" id="로그인-화면-개발하기"><a class="markdownIt-Anchor" href="#로그인-화면-개발하기"></a> 로그인 화면 개발하기</h2>
 <p><code>src/screens/login.js</code> 파일을 수정합니다.</p>
 <figure class="highlight scala"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> <span class="type">RNKakaoLogins</span> from <span class="symbol">&#x27;react</span>-native-kakao-logins&#x27;;</span><br><span class="line"></span><br><span class="line">…</span><br><span class="line"></span><br><span class="line"><span class="class"><span class="keyword">class</span> <span class="title">LoginScreen</span> <span class="keyword">extends</span> <span class="title">Component</span> <span class="title">｛</span></span></span><br><span class="line"></span><br><span class="line">    …</span><br><span class="line"></span><br><span class="line">    <span class="comment">// 카카오 로그인 하기</span></span><br><span class="line">    kakaoLogin = () =&gt; ｛</span><br><span class="line">        <span class="type">RNKakaoLogins</span>.login((err, result) =&gt; ｛</span><br><span class="line">          <span class="keyword">if</span> (err) ｛</span><br><span class="line">            <span class="type">Alert</span>.alert(<span class="symbol">&#x27;erro</span>r&#x27;, err.toString());</span><br><span class="line">            <span class="keyword">return</span>;</span><br><span class="line">          ｝/<span class="type">Users</span>/anpigon/<span class="type">ReactNative</span>/steewitter/src/screens/login.example.js</span><br><span class="line">          <span class="type">Alert</span>.alert(<span class="symbol">&#x27;resul</span>t&#x27;, <span class="type">JSON</span>.stringify(result));</span><br><span class="line">        ｝);</span><br><span class="line">      ｝;</span><br><span class="line"></span><br><span class="line">      render() ｛</span><br><span class="line">         <span class="keyword">return</span> (</span><br><span class="line"></span><br><span class="line">             …</span><br><span class="line"></span><br><span class="line">            &lt;<span class="type">Button</span></span><br><span class="line">                block</span><br><span class="line">                style=｛｛ backgroundColor: &#x27;#<span class="type">F7E314</span>&#x27; ｝｝</span><br><span class="line">                onPress=｛() =&gt; <span class="keyword">this</span>.kakaoLogin()｝&gt;</span><br><span class="line">                &lt;<span class="type">Text</span> style=｛｛ color: &#x27;#<span class="number">3</span>C1E1E&#x27;, fontWeight: <span class="symbol">&#x27;bol</span>d&#x27; ｝｝&gt;</span><br><span class="line">                  카카오 로그인</span><br><span class="line">                &lt;/<span class="type">Text</span>&gt;</span><br><span class="line">              &lt;/<span class="type">Button</span>&gt;</span><br></pre></td></tr></table></figure>
 <br>
@@ -385,11 +375,11 @@
 <p>access_token은 발급 받은 후 12시간-24시간(정책에 따라 변동 가능)동안 유효합니다. 안드로이드의 경우에는 sdk내에서 토큰이 만료되면 알아서 필요한 시점에 갱신을 해주고 있습니다.</p>
 </blockquote>
 <br>
-<h1 id="구현-결과"><a class="markdownIt-Anchor" href="#구현-결과"></a> 구현 결과</h1>
-<p><img alt data-src="https://files.steempeak.com/file/steempeak/anpigon/WxZ9wIAy-20190809_220444.2019-08-092022_11_04.gif"></p>
+<h2 class="md-h1" id="구현-결과"><a class="markdownIt-Anchor" href="#구현-결과"></a> 구현 결과</h2>
+<p><img alt="[React Native] 리액트 네이티브에 카카오 로그인 구현하기 #1 이미지 2" data-autoalt data-src="https://files.steempeak.com/file/steempeak/anpigon/WxZ9wIAy-20190809_220444.2019-08-092022_11_04.gif"></p>
 <br>
 <p>원래 처음 로그인시 아래와 같이 사용자 동의 화면이 나타납니다. 그런데 위 예제 화면에서는 제가 이미 동의해서 바로 로그인 되네요. ㅋ</p>
-<p><img alt data-src="https://developers.kakao.com/assets/images/android/a_006.png"></p>
+<p><img alt="[React Native] 리액트 네이티브에 카카오 로그인 구현하기 #1 이미지 3" data-autoalt data-src="https://developers.kakao.com/assets/images/android/a_006.png"></p>
 <p><br>다음 번에는 사용자 관리를 위한 서버를 개발할 생각입니다. 그리고 사용자 인증에는 google firebase auth를 사용할 것입니다.</p>
 
 

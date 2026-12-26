@@ -52,12 +52,12 @@
   };
 </script>
 
-  <meta name="description" content="이더리움 클라이언트 중 하나인 geth를 맥에 설치하여 사용하는 방법을 알아보겠습니다. brew 설치brew는 Mac용 패키지 관리자입니다.1&#x2F;usr&#x2F;bin&#x2F;ruby -e &quot;$(curl -fsSL https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;Homebrew&#x2F;install&#x2F;master&#x2F;install)&quot;">
+  <meta name="description" content="이더리움 클라이언트 중 하나인 geth를 맥에 설치하여 사용하는 방법을 알아보겠습니다. brew 설치 brew는 Mac용 패키지 관리자입니다. Go 설치 Go 공식 웹 사이트에 가서 Mac OSX 용 패키지를 다운로드 받아 설치합니다. 본 글에서는 1.10.2 을…">
 <meta property="og:type" content="article">
 <meta property="og:title" content="이더리움 클라이언트 geth 맥에 설치하기">
-<meta property="og:url" content="https://anpigon.github.io/%EA%B0%9C%EB%B0%9C%20%EC%9D%B4%EC%95%BC%EA%B8%B0/%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8/2018-7-1-ethereum-geth-install-for-mac-md/index.html">
+<meta property="og:url" content="https://anpigon.github.io/%EA%B0%9C%EB%B0%9C%20%EC%9D%B4%EC%95%BC%EA%B8%B0/%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8/2018-7-1-ethereum-geth-install-for-mac-md/">
 <meta property="og:site_name" content="안피곤님의 블로그">
-<meta property="og:description" content="이더리움 클라이언트 중 하나인 geth를 맥에 설치하여 사용하는 방법을 알아보겠습니다. brew 설치brew는 Mac용 패키지 관리자입니다.1&#x2F;usr&#x2F;bin&#x2F;ruby -e &quot;$(curl -fsSL https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;Homebrew&#x2F;install&#x2F;master&#x2F;install)&quot;">
+<meta property="og:description" content="이더리움 클라이언트 중 하나인 geth를 맥에 설치하여 사용하는 방법을 알아보겠습니다. brew 설치 brew는 Mac용 패키지 관리자입니다. Go 설치 Go 공식 웹 사이트에 가서 Mac OSX 용 패키지를 다운로드 받아 설치합니다. 본 글에서는 1.10.2 을…">
 <meta property="og:locale" content="ko_KR">
 <meta property="article:published_time" content="2018-06-30T15:00:00.000Z">
 <meta property="article:modified_time" content="2021-08-14T10:47:06.080Z">
@@ -66,6 +66,8 @@
 <meta property="article:tag" content="이더리움">
 <meta name="twitter:card" content="summary">
 
+<meta property="og:image" content="https://anpigon.github.io/images/me.jpg">
+<meta name="twitter:image" content="https://anpigon.github.io/images/me.jpg">
 <link rel="canonical" href="https://anpigon.github.io/%EA%B0%9C%EB%B0%9C%20%EC%9D%B4%EC%95%BC%EA%B8%B0/%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8/2018-7-1-ethereum-geth-install-for-mac-md/">
 
 
@@ -82,16 +84,7 @@
 
   <title>이더리움 클라이언트 geth 맥에 설치하기 | 안피곤님의 블로그</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-20589042-10"></script>
-    <script pjax>
-      var host = window.location.hostname;
-      if (host !== "localhost" || !true) {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'UA-20589042-10');
-      }
-    </script>
+    <script async src="/js/analytics.js"></script>
 
 
 
@@ -130,6 +123,7 @@
 </noscript>
 
 <link rel="alternate" href="/atom.xml" title="안피곤님의 블로그" type="application/atom+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "이더리움 클라이언트 geth 맥에 설치하기", "description": "이더리움 클라이언트 중 하나인 geth를 맥에 설치하여 사용하는 방법을 알아보겠습니다. brew 설치 brew는 Mac용 패키지 관리자입니다. Go 설치 Go 공식 웹 사이트에 가서 Mac OSX 용 패키지를 다운로드 받아 설치합니다. 본 글에서는 1.10.2 을…", "datePublished": "2018-07-01T00:00:00+09:00", "dateModified": "2021-08-14T19:47:06+09:00", "inLanguage": "ko", "url": "https://anpigon.github.io/%EA%B0%9C%EB%B0%9C%20%EC%9D%B4%EC%95%BC%EA%B8%B0/%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8/2018-7-1-ethereum-geth-install-for-mac-md/", "mainEntityOfPage": "https://anpigon.github.io/%EA%B0%9C%EB%B0%9C%20%EC%9D%B4%EC%95%BC%EA%B8%B0/%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8/2018-7-1-ethereum-geth-install-for-mac-md/", "author": {"@type": "Person", "name": "안피곤", "url": "https://anpigon.github.io/about/"}, "isPartOf": {"@type": "Blog", "name": "안피곤님의 블로그", "url": "https://anpigon.github.io/"}, "keywords": ["블록체인", "이더리움"]}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -147,7 +141,7 @@
         <span class="logo-line-after"><i></i></span>
       </a>
     </div>
-        <h1 class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</h1>
+        <p class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</p>
       
   </div>
 
@@ -254,9 +248,9 @@
       <meta itemprop="name" content="안피곤님의 블로그">
     </span>
       <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
+        <h1 class="post-title" itemprop="name headline">
           이더리움 클라이언트 geth 맥에 설치하기
-        </h2>
+        </h1>
 
         <div class="post-meta">
             <span class="post-meta-item">

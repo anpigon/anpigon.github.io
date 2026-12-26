@@ -52,22 +52,21 @@
   };
 </script>
 
-  <meta name="description" content="맥(Mac)에는 기본적으로 Python 2가 설치되어있다. Python 2를 그대로 두고, Python 3를 설치하여 사용하고 싶다면, 가상환경을 구성해서 Python 3를 사용할 수 있다. VirtualenvVirtualenv는 분리된 Python 환경을 만들어 주는 도구이다. 이 도구를 이용하면 개별 환경에 각각 다른 Python 버전을 구성할 수 있다">
+  <meta name="description" content="맥(Mac)에는 기본적으로 Python 2가 설치되어있다. Python 2를 그대로 두고, Python 3를 설치하여 사용하고 싶다면, 가상환경을 구성해서 Python 3를 사용할 수 있다. Virtualenv Virtualenv는 분리된 Python 환경을 만들어…">
 <meta property="og:type" content="article">
 <meta property="og:title" content="[파이썬] 가상 환경(Virtualenv)으로 파이썬(Python) 버전 관리하기">
 <meta property="og:url" content="https://anpigon.github.io/kr/@anpigon/-virtualenv-python--1546840427366">
 <meta property="og:site_name" content="안피곤님의 블로그">
-<meta property="og:description" content="맥(Mac)에는 기본적으로 Python 2가 설치되어있다. Python 2를 그대로 두고, Python 3를 설치하여 사용하고 싶다면, 가상환경을 구성해서 Python 3를 사용할 수 있다. VirtualenvVirtualenv는 분리된 Python 환경을 만들어 주는 도구이다. 이 도구를 이용하면 개별 환경에 각각 다른 Python 버전을 구성할 수 있다">
+<meta property="og:description" content="맥(Mac)에는 기본적으로 Python 2가 설치되어있다. Python 2를 그대로 두고, Python 3를 설치하여 사용하고 싶다면, 가상환경을 구성해서 Python 3를 사용할 수 있다. Virtualenv Virtualenv는 분리된 Python 환경을 만들어…">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://ipfs.busy.org/ipfs/QmUp7sagdkm4gjdqdJr4eE4qKYHTkCP7uWqq5gYzKeJJWj">
-<meta property="og:image" content="https://user-images.githubusercontent.com/3969643/50750662-3a555080-1289-11e9-8508-4f04840a63a8.png">
 <meta property="article:published_time" content="2019-01-06T20:53:48.000Z">
 <meta property="article:modified_time" content="2021-08-14T10:47:06.084Z">
 <meta property="article:author" content="안피곤">
 <meta property="article:tag" content="Python">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://ipfs.busy.org/ipfs/QmUp7sagdkm4gjdqdJr4eE4qKYHTkCP7uWqq5gYzKeJJWj">
+<meta name="twitter:image" content="https://user-images.githubusercontent.com/3969643/50750662-3a555080-1289-11e9-8508-4f04840a63a8.png">
 
+<meta property="og:image" content="https://user-images.githubusercontent.com/3969643/50750662-3a555080-1289-11e9-8508-4f04840a63a8.png">
 <link rel="canonical" href="https://anpigon.github.io/kr/@anpigon/-virtualenv-python--1546840427366">
 
 
@@ -84,16 +83,7 @@
 
   <title>[파이썬] 가상 환경(Virtualenv)으로 파이썬(Python) 버전 관리하기 | 안피곤님의 블로그</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-20589042-10"></script>
-    <script pjax>
-      var host = window.location.hostname;
-      if (host !== "localhost" || !true) {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'UA-20589042-10');
-      }
-    </script>
+    <script async src="/js/analytics.js"></script>
 
 
 
@@ -132,6 +122,7 @@
 </noscript>
 
 <link rel="alternate" href="/atom.xml" title="안피곤님의 블로그" type="application/atom+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "[파이썬] 가상 환경(Virtualenv)으로 파이썬(Python) 버전 관리하기", "description": "맥(Mac)에는 기본적으로 Python 2가 설치되어있다. Python 2를 그대로 두고, Python 3를 설치하여 사용하고 싶다면, 가상환경을 구성해서 Python 3를 사용할 수 있다. Virtualenv Virtualenv는 분리된 Python 환경을 만들어…", "datePublished": "2019-01-07T05:53:48+09:00", "dateModified": "2021-08-14T19:47:06+09:00", "inLanguage": "ko", "url": "https://anpigon.github.io/kr/@anpigon/-virtualenv-python--1546840427366", "mainEntityOfPage": "https://anpigon.github.io/kr/@anpigon/-virtualenv-python--1546840427366", "author": {"@type": "Person", "name": "안피곤", "url": "https://anpigon.github.io/about/"}, "isPartOf": {"@type": "Blog", "name": "안피곤님의 블로그", "url": "https://anpigon.github.io/"}, "image": "https://user-images.githubusercontent.com/3969643/50750662-3a555080-1289-11e9-8508-4f04840a63a8.png", "keywords": ["Python"]}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -149,7 +140,7 @@
         <span class="logo-line-after"><i></i></span>
       </a>
     </div>
-        <h1 class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</h1>
+        <p class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</p>
       
   </div>
 
@@ -256,9 +247,9 @@
       <meta itemprop="name" content="안피곤님의 블로그">
     </span>
       <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
+        <h1 class="post-title" itemprop="name headline">
           [파이썬] 가상 환경(Virtualenv)으로 파이썬(Python) 버전 관리하기
-        </h2>
+        </h1>
 
         <div class="post-meta">
             <span class="post-meta-item">
@@ -339,7 +330,7 @@
               </script>
             </div>
 
-        <p><img alt data-src="https://ipfs.busy.org/ipfs/QmUp7sagdkm4gjdqdJr4eE4qKYHTkCP7uWqq5gYzKeJJWj"></p><p>맥(Mac)에는 기본적으로 <strong>Python 2</strong>가 설치되어있다. <strong>Python 2</strong>를 그대로 두고, <strong>Python 3</strong>를 설치하여 사용하고 싶다면, 가상환경을 구성해서 <strong>Python 3</strong>를 사용할 수 있다.</p><br><h1 id="virtualenv"><a class="markdownIt-Anchor" href="#virtualenv"></a> Virtualenv</h1><p><a target="_blank" rel="noopener" href="https://virtualenv.pypa.io">Virtualenv</a>는 분리된 Python 환경을 만들어 주는 도구이다. 이 도구를 이용하면 개별 환경에 각각 다른 Python 버전을 구성할 수 있다. 그래서 Python 개발할 때는 virtualenv를 사용하는 것이 매우 권장된다. 설치 방법은 <a target="_blank" rel="noopener" href="https://virtualenv.pypa.io/en/latest/installation/">virtualenv 설치 가이드 문서</a>를 참고하였다.</p><a id="more"></a>
+        <p><img alt="[파이썬] 가상 환경(Virtualenv)으로 파이썬(Python) 버전 관리하기 이미지 1" data-autoalt data-src="https://ipfs.busy.org/ipfs/QmUp7sagdkm4gjdqdJr4eE4qKYHTkCP7uWqq5gYzKeJJWj"></p><p>맥(Mac)에는 기본적으로 <strong>Python 2</strong>가 설치되어있다. <strong>Python 2</strong>를 그대로 두고, <strong>Python 3</strong>를 설치하여 사용하고 싶다면, 가상환경을 구성해서 <strong>Python 3</strong>를 사용할 수 있다.</p><br><h2 class="md-h1" id="virtualenv"><a class="markdownIt-Anchor" href="#virtualenv"></a> Virtualenv</h2><p><a target="_blank" rel="noopener" href="https://virtualenv.pypa.io">Virtualenv</a>는 분리된 Python 환경을 만들어 주는 도구이다. 이 도구를 이용하면 개별 환경에 각각 다른 Python 버전을 구성할 수 있다. 그래서 Python 개발할 때는 virtualenv를 사용하는 것이 매우 권장된다. 설치 방법은 <a target="_blank" rel="noopener" href="https://virtualenv.pypa.io/en/latest/installation/">virtualenv 설치 가이드 문서</a>를 참고하였다.</p><a id="more"></a>
 
 
 
@@ -378,7 +369,7 @@
 <h2 id="virtualenv-가상환경-사용하기"><a class="markdownIt-Anchor" href="#virtualenv-가상환경-사용하기"></a> virtualenv 가상환경 사용하기</h2>
 <p><code>virtualenv</code> 가상환경을 활성화하려면 다음 명령어를 입력한다.</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ <span class="built_in">source</span> venv/bin/activate</span><br></pre></td></tr></table></figure>
-<p><img alt data-src="https://user-images.githubusercontent.com/3969643/50750662-3a555080-1289-11e9-8508-4f04840a63a8.png"></p>
+<p><img alt="[파이썬] 가상 환경(Virtualenv)으로 파이썬(Python) 버전 관리하기 이미지 2" data-autoalt data-src="https://user-images.githubusercontent.com/3969643/50750662-3a555080-1289-11e9-8508-4f04840a63a8.png"></p>
 <p>터미널 프롬프트의 시작 부분에 <code>virtualenv</code>에서 작업 중임을 나타내는 <code>(venv)</code>가 나타나야 한다. 이제 설치되는 모든 패키지는 <code>venv/</code> 폴더에 설치되며 다른 프로젝트와 충돌하지 않는다.</p>
 <p><br>그리고 가상환경에서 나오려면 다음 명령어를 입력한다.</p>
 <figure class="highlight elixir"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="variable">$ </span>deactivate</span><br></pre></td></tr></table></figure>

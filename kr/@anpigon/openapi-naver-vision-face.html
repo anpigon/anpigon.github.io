@@ -52,18 +52,13 @@
   };
 </script>
 
-  <meta name="description" content="안녕하세요. @anpigon입니다.최근에 @codingart님의 OpenCV를 이용한 얼굴 인식 시리즈를 읽고나서 얼굴 인식에 관심이 생겼습니다. OpenCV로 얼굴인식 구현하는게 어려워서 인터넷을 찾아봤는데, 네이버에서 얼굴 인식 API를 제공하는 것을 알게 되었습니다. 네이버 Clova Face Recognition API를 이용해서 얼굴인식 하는 것을">
+  <meta name="description" content="안녕하세요. @anpigon입니다. 최근에 @codingart님의 OpenCV를 이용한 얼굴 인식 시리즈를 읽고나서 얼굴 인식에 관심이 생겼습니다. OpenCV로 얼굴인식 구현하는게 어려워서 인터넷을 찾아봤는데, 네이버에서 얼굴 인식 API를 제공하는 것을 알게…">
 <meta property="og:type" content="article">
 <meta property="og:title" content="[머신러닝] 네이버 API를 이용한 얼굴 인식하기 - 닮은 유명인 찾기">
 <meta property="og:url" content="https://anpigon.github.io/kr/@anpigon/openapi-naver-vision-face">
 <meta property="og:site_name" content="안피곤님의 블로그">
-<meta property="og:description" content="안녕하세요. @anpigon입니다.최근에 @codingart님의 OpenCV를 이용한 얼굴 인식 시리즈를 읽고나서 얼굴 인식에 관심이 생겼습니다. OpenCV로 얼굴인식 구현하는게 어려워서 인터넷을 찾아봤는데, 네이버에서 얼굴 인식 API를 제공하는 것을 알게 되었습니다. 네이버 Clova Face Recognition API를 이용해서 얼굴인식 하는 것을">
+<meta property="og:description" content="안녕하세요. @anpigon입니다. 최근에 @codingart님의 OpenCV를 이용한 얼굴 인식 시리즈를 읽고나서 얼굴 인식에 관심이 생겼습니다. OpenCV로 얼굴인식 구현하는게 어려워서 인터넷을 찾아봤는데, 네이버에서 얼굴 인식 API를 제공하는 것을 알게…">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://imgur.com/LkmOsmk.png">
-<meta property="og:image" content="https://imgur.com/RIsbouZ.png">
-<meta property="og:image" content="https://imgur.com/5npUiz5.png">
-<meta property="og:image" content="https://imgur.com/5pjJFva.png">
-<meta property="og:image" content="https://imgur.com/siLnhc5.png">
 <meta property="article:published_time" content="2018-10-04T22:42:54.000Z">
 <meta property="article:modified_time" content="2021-08-14T10:47:06.080Z">
 <meta property="article:author" content="안피곤">
@@ -72,6 +67,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://imgur.com/LkmOsmk.png">
 
+<meta property="og:image" content="https://imgur.com/LkmOsmk.png">
 <link rel="canonical" href="https://anpigon.github.io/kr/@anpigon/openapi-naver-vision-face">
 
 
@@ -88,16 +84,7 @@
 
   <title>[머신러닝] 네이버 API를 이용한 얼굴 인식하기 - 닮은 유명인 찾기 | 안피곤님의 블로그</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-20589042-10"></script>
-    <script pjax>
-      var host = window.location.hostname;
-      if (host !== "localhost" || !true) {
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'UA-20589042-10');
-      }
-    </script>
+    <script async src="/js/analytics.js"></script>
 
 
 
@@ -136,6 +123,7 @@
 </noscript>
 
 <link rel="alternate" href="/atom.xml" title="안피곤님의 블로그" type="application/atom+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "[머신러닝] 네이버 API를 이용한 얼굴 인식하기 - 닮은 유명인 찾기", "description": "안녕하세요. @anpigon입니다. 최근에 @codingart님의 OpenCV를 이용한 얼굴 인식 시리즈를 읽고나서 얼굴 인식에 관심이 생겼습니다. OpenCV로 얼굴인식 구현하는게 어려워서 인터넷을 찾아봤는데, 네이버에서 얼굴 인식 API를 제공하는 것을 알게…", "datePublished": "2018-10-05T07:42:54+09:00", "dateModified": "2021-08-14T19:47:06+09:00", "inLanguage": "ko", "url": "https://anpigon.github.io/kr/@anpigon/openapi-naver-vision-face", "mainEntityOfPage": "https://anpigon.github.io/kr/@anpigon/openapi-naver-vision-face", "author": {"@type": "Person", "name": "안피곤", "url": "https://anpigon.github.io/about/"}, "isPartOf": {"@type": "Blog", "name": "안피곤님의 블로그", "url": "https://anpigon.github.io/"}, "image": "https://imgur.com/LkmOsmk.png", "keywords": ["머신러닝", "얼굴인식"]}</script>
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
@@ -153,7 +141,7 @@
         <span class="logo-line-after"><i></i></span>
       </a>
     </div>
-        <h1 class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</h1>
+        <p class="site-subtitle" itemprop="description">코딩, 독서, 여행, 영화, 맛집</p>
       
   </div>
 
@@ -260,9 +248,9 @@
       <meta itemprop="name" content="안피곤님의 블로그">
     </span>
       <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
+        <h1 class="post-title" itemprop="name headline">
           [머신러닝] 네이버 API를 이용한 얼굴 인식하기 - 닮은 유명인 찾기
-        </h2>
+        </h1>
 
         <div class="post-meta">
             <span class="post-meta-item">
@@ -345,7 +333,7 @@
 
         <p>안녕하세요. @anpigon입니다.</p><p>최근에 @codingart님의 <a target="_blank" rel="noopener" href="https://steemit.com/kr/@codingart/6-6-stretch-3-opencv3-3-x-files-face-eye">OpenCV를 이용한 얼굴 인식</a> 시리즈를 읽고나서 얼굴 인식에 관심이 생겼습니다. OpenCV로 얼굴인식 구현하는게 어려워서 인터넷을 찾아봤는데, 네이버에서 얼굴 인식 API를 제공하는 것을 알게 되었습니다. <a target="_blank" rel="noopener" href="https://developers.naver.com/products/clova/face/">네이버 Clova Face Recognition API</a>를 이용해서 얼굴인식 하는 것을 간단하게 만들어 보겠습니다.</p><a id="more"></a>
 
-<p><img alt data-src="https://imgur.com/LkmOsmk.png"></p>
+<p><img alt="[머신러닝] 네이버 API를 이용한 얼굴 인식하기 - 닮은 유명인 찾기 이미지 1" data-autoalt data-src="https://imgur.com/LkmOsmk.png"></p>
 <p>우선 네이버에서 **“오픈 API 이용 신청”**을 하여 키를 발급받았습니다. 처리한도가 하루에 1,000건 이네요. 이 정도면 테스트하는데 문제 없을 것 같습니다.</p>
 <p><br><hr><br></p>
 <p><br>아래는 네이버에서 제공하는 파이썬 구현 예제 소스입니다. 그냥 복사&amp;붙여넣기 했습니다.</p>
@@ -360,22 +348,22 @@
 <p><br><hr><br></p>
 <p>네이버 CFR API를 이용하여 얼굴 인식 결과를 받아보겠습니다.</p>
 <figure class="highlight routeros"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">files = ｛<span class="string">&#x27;image&#x27;</span>: open(file_name, <span class="string">&#x27;rb&#x27;</span>)｝</span><br><span class="line">url = <span class="string">&quot;https://openapi.naver.com/v1/vision/face&quot;</span> # 얼굴감지</span><br><span class="line">headers = ｛<span class="string">&#x27;X-Naver-Client-Id&#x27;</span>: client_id, <span class="string">&#x27;X-Naver-Client-Secret&#x27;</span>: client_secret ｝</span><br><span class="line">response = requests.post(url,  <span class="attribute">files</span>=files, <span class="attribute">headers</span>=headers)</span><br><span class="line">rescode = response.status_code</span><br><span class="line"><span class="keyword">if</span>(<span class="attribute">rescode</span>==200):</span><br><span class="line">    <span class="builtin-name">print</span> (response.text)</span><br></pre></td></tr></table></figure>
-<p><img alt data-src="https://imgur.com/RIsbouZ.png"><br>
+<p><img alt="[머신러닝] 네이버 API를 이용한 얼굴 인식하기 - 닮은 유명인 찾기 이미지 2" data-autoalt data-src="https://imgur.com/RIsbouZ.png"><br>
 얼굴 인식 결과가 나왔습니다. 하지만 JSON 형태의 데이터라서 읽기 힘듭니다. 보기 쉽게 출력해보겠습니다.</p>
 <p><br><hr><br></p>
 <p><a target="_blank" rel="noopener" href="https://developers.naver.com/docs/clova/api/CFR/API_Guide.md#APIReference">CFR API 가이드 문서</a>를 읽어보면 <code>faces[].roi</code> 에 감지된 얼굴의 좌표와 크기 정보가 있다고 합니다. 이 데이터를 사용하여 사진에 얼굴 영역을 표시해봅시다.</p>
 <figure class="highlight stylus"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">import json</span><br><span class="line"></span><br><span class="line">json_data = json<span class="selector-class">.loads</span>(response.text)</span><br><span class="line">x, y, w, h = json_data<span class="selector-attr">[<span class="string">&#x27;faces&#x27;</span>]</span><span class="selector-attr">[0]</span><span class="selector-attr">[<span class="string">&#x27;roi&#x27;</span>]</span><span class="selector-class">.values</span>()</span><br><span class="line"></span><br><span class="line">target_image = Image<span class="selector-class">.open</span>(file_name)</span><br><span class="line">draw = ImageDraw<span class="selector-class">.Draw</span>(target_image)</span><br><span class="line">draw<span class="selector-class">.rectangle</span>(((x,y), (x+w,y+h)), <span class="attribute">outline</span>=<span class="string">&quot;red&quot;</span>)</span><br><span class="line">target_image</span><br></pre></td></tr></table></figure>
-<p><img alt data-src="https://imgur.com/5npUiz5.png"><br>
+<p><img alt="[머신러닝] 네이버 API를 이용한 얼굴 인식하기 - 닮은 유명인 찾기 이미지 3" data-autoalt data-src="https://imgur.com/5npUiz5.png"><br>
 감지된 얼굴 영역에 붉은 박스가 표시되었습니다.</p>
 <p><br><hr><br></p>
 <p>마지막으로 성별, 나이, 감정, 얼굴방향을 읽기 쉽게 출력합니다.</p>
 <figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br></pre></td><td class="code"><pre><span class="line">gender, gen_confidence = json_data[<span class="string">&#x27;faces&#x27;</span>][<span class="number">0</span>][<span class="string">&#x27;gender&#x27;</span>].values() <span class="comment"># 성별</span></span><br><span class="line">age, age_confidence = json_data[<span class="string">&#x27;faces&#x27;</span>][<span class="number">0</span>][<span class="string">&#x27;age&#x27;</span>].values() <span class="comment"># 나이</span></span><br><span class="line">emotion, emotion_confidence = json_data[<span class="string">&#x27;faces&#x27;</span>][<span class="number">0</span>][<span class="string">&#x27;emotion&#x27;</span>].values() <span class="comment"># 감정</span></span><br><span class="line">pose, pose_confidence = json_data[<span class="string">&#x27;faces&#x27;</span>][<span class="number">0</span>][<span class="string">&#x27;pose&#x27;</span>].values() <span class="comment"># 얼굴 방향</span></span><br><span class="line"></span><br><span class="line">result = <span class="string">&quot;&quot;&quot;</span></span><br><span class="line"><span class="string">성별: ％s (％s)</span></span><br><span class="line"><span class="string">나이: ％s (％s)</span></span><br><span class="line"><span class="string">감정: ％s (％s)</span></span><br><span class="line"><span class="string">방향: ％s (％s)</span></span><br><span class="line"><span class="string">&quot;&quot;&quot;</span> ％ (</span><br><span class="line">    gender, gen_confidence,</span><br><span class="line">    age, age_confidence,</span><br><span class="line">    emotion, emotion_confidence,</span><br><span class="line">    pose, pose_confidence</span><br><span class="line">)</span><br><span class="line"><span class="built_in">print</span>(result)</span><br></pre></td></tr></table></figure>
-<p><img alt data-src="https://imgur.com/5pjJFva.png"><br>
+<p><img alt="[머신러닝] 네이버 API를 이용한 얼굴 인식하기 - 닮은 유명인 찾기 이미지 4" data-autoalt data-src="https://imgur.com/5pjJFva.png"><br>
 성별은 남성. 그리고 나이는 25 ~ 29세가 나왔습니다. 네드형님 나이가 이게 맞나요? 앞으로 네드동생이라고 불러야겠네요.ㅋ</p>
 <p><br><hr><br></p>
 <p>하는 김에 네드형님과 닮은 유명인도 찾아보았습니다.</p>
 <figure class="highlight routeros"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">files = ｛<span class="string">&#x27;image&#x27;</span>: open(file_name, <span class="string">&#x27;rb&#x27;</span>)｝</span><br><span class="line">url = <span class="string">&quot;https://openapi.naver.com/v1/vision/celebrity&quot;</span> # 유명인 얼굴인식</span><br><span class="line">headers = ｛<span class="string">&#x27;X-Naver-Client-Id&#x27;</span>: client_id, <span class="string">&#x27;X-Naver-Client-Secret&#x27;</span>: client_secret ｝</span><br><span class="line">response = requests.post(url,  <span class="attribute">files</span>=files, <span class="attribute">headers</span>=headers)</span><br><span class="line">rescode = response.status_code</span><br><span class="line"><span class="keyword">if</span>(<span class="attribute">rescode</span>==200):</span><br><span class="line">    <span class="builtin-name">print</span> (response.text)</span><br></pre></td></tr></table></figure>
-<p><img alt data-src="https://imgur.com/siLnhc5.png"><br>
+<p><img alt="[머신러닝] 네이버 API를 이용한 얼굴 인식하기 - 닮은 유명인 찾기 이미지 5" data-autoalt data-src="https://imgur.com/siLnhc5.png"><br>
 이동욱과 <strong>42.86％</strong> 일치한다는 결과가 나왔습니다. 이 정도면 이동욱과 형제라고 해도 되겠습니다.</p>
 <p><br><hr><br></p>
 <p>네이버에 샘플 소스가 있어서 금방 구현했네요. <s>그리고 이 포스팅에는 봇을 구현해서 달아볼 생각입니다. 적용되면 알려드릴께요.ㅋ</s></p>
